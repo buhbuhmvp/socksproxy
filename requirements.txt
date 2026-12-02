@@ -1,0 +1,7 @@
+# Generated from the project's actual imports.
+# Versions are intentionally unpinned: pin them once the
+# project has been tested against specific releases.
+PyQt5
+colorsys
+ipaddress
+tkinter

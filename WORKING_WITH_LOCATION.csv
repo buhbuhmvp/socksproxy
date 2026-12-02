@@ -1,0 +1,4341 @@
+proxy,country,city,source,latency_ms,uptime_pct
+45.74.31.42:6426,US,Eygelshoven,hproxy,11733,5.4
+45.74.31.46:5309,US,Eygelshoven,hproxy,8661,13.1
+45.74.31.42:9443,NL,Eygelshoven,ip-api,,
+45.74.31.42:6458,US,Eygelshoven,hproxy,8198,14.0
+31.76.110.221:1080,GB,Amsterdam,hproxy,9668,66.9
+45.74.31.42:4058,NL,Eygelshoven,ip-api,,
+160.30.204.24:50035,VN,Vinhomes Smart City,hproxy,4021,38.2
+91.92.155.207:1080,CH,Zurich,hproxy,19406,23.5
+45.140.165.128:40001,FR,Marseille,hproxy,2218,80.0
+51.195.102.121:10084,FR,,hproxy,1004,3.4
+160.187.0.89:1080,VN,Tây Hồ,hproxy,2664,85.5
+178.252.74.29:1081,RU,St Petersburg,hproxy,1127,87.2
+195.209.208.53:1080,RU,Moscow,hproxy,2545,59.0
+45.74.31.46:8081,NL,Eygelshoven,ip-api,,
+116.104.251.199:1111,VN,Thanh Hoa,hproxy,2612,91.5
+118.107.1.232:11080,SG,,hproxy,5470,88.3
+155.103.158.243:1080,US,Kwun Tong,hproxy,2585,93.1
+45.74.31.46:5083,US,Eygelshoven,hproxy,8231,9.6
+146.19.143.200:1080,EE,Tallinn,ip-api,,
+4.255.114.124:3000,US,Washington,hproxy,7038,100.0
+45.74.31.46:10051,US,Eygelshoven,hproxy,3493,11.8
+116.104.251.199:1100,VN,Thanh Hoa,hproxy,4728,85.0
+45.74.31.42:4812,NL,Eygelshoven,ip-api,,
+20.121.252.238:3000,US,Washington,hproxy,1104,98.8
+45.74.31.42:12306,US,Eygelshoven,hproxy,8265,10.2
+166.0.22.78:40001,US,,hproxy,743,76.5
+116.104.251.199:1041,VN,Thanh Hoa,hproxy,3035,100.0
+45.74.31.46:5156,US,Eygelshoven,hproxy,5268,13.2
+171.232.51.177:5000,VN,Ho Chi Minh City,hproxy,1305,100.0
+103.81.70.71:1080,BD,Dhaka,hproxy,3006,19.5
+121.46.226.221:10808,CN,Beijing,hproxy,2708,98.8
+45.74.31.46:13471,NL,Eygelshoven,ip-api,,
+45.74.31.46:4945,US,Eygelshoven,hproxy,9513,24.2
+42.112.52.60:20001,VN,Hanoi,hproxy,2385,65.2
+52.128.241.108:1080,HK,Minkler,hproxy,1596,53.1
+43.245.199.34:1080,HK,Hong Kong,hproxy,1649,98.5
+45.74.31.40:5777,US,Eygelshoven,hproxy,7591,14.1
+42.112.52.54:20001,VN,Hanoi,hproxy,8416,64.1
+185.182.110.74:1080,RU,St Petersburg,hproxy,1214,4.2
+130.193.165.54:1080,IQ,Erbil,hproxy,1993,50.8
+84.21.166.105:1080,RU,Voronezh,ip-api,,
+14.32.24.79:1080,KR,Seocho-gu,hproxy,1761,83.6
+42.112.52.62:20001,VN,Hanoi,hproxy,8445,63.8
+45.74.31.42:5798,NL,Eygelshoven,ip-api,,
+116.104.251.199:1059,VN,Thanh Hoa,hproxy,2775,96.3
+45.74.31.46:7030,NL,Eygelshoven,ip-api,,
+47.80.86.165:10808,PH,Manila,hproxy,1082,57.2
+45.74.31.46:4814,US,Eygelshoven,hproxy,5109,35.9
+45.74.31.46:4051,US,Eygelshoven,hproxy,4236,16.1
+183.106.215.208:1080,KR,Gyeongju,hproxy,1440,97.5
+8.215.25.3:2080,ID,Jakarta,hproxy,1145,40.1
+45.74.31.46:4613,US,Eygelshoven,hproxy,2289,10.1
+45.74.31.46:8114,US,Eygelshoven,hproxy,3623,6.6
+45.74.31.42:16988,US,Eygelshoven,hproxy,12815,43.5
+42.112.52.40:20001,VN,Hanoi,hproxy,2217,62.6
+45.74.31.46:10168,US,Eygelshoven,hproxy,3880,5.9
+138.199.25.13:3909,SG,Singapore,hproxy,2060,6.5
+45.74.31.46:4847,US,Eygelshoven,hproxy,4728,11.9
+45.74.31.40:14358,US,Eygelshoven,hproxy,10873,36.0
+195.239.55.171:1080,RU,Moscow,hproxy,2002,6.7
+31.76.58.136:1080,GB,Helsinki,hproxy,3913,56.7
+89.208.232.117:1080,RU,Moscow,hproxy,1860,14.8
+34.125.234.138:40001,US,Las Vegas,hproxy,704,100.0
+45.74.31.46:10044,US,Eygelshoven,hproxy,5020,27.8
+45.74.31.42:4140,US,Eygelshoven,hproxy,4491,10.5
+31.129.107.119:443,RU,St Petersburg,hproxy,1536,74.4
+45.74.31.46:6518,US,Eygelshoven,hproxy,7558,31.9
+45.74.31.42:14595,US,Eygelshoven,hproxy,8418,12.9
+43.156.118.60:9050,SG,Singapore,ip-api,,
+49.65.112.11:10800,CN,,hproxy,5971,95.7
+45.74.31.46:6473,US,Eygelshoven,hproxy,6032,14.0
+45.74.31.46:5319,US,Eygelshoven,hproxy,1319,21.2
+121.169.46.116:1090,KR,Hwaseong-si,hproxy,4294,80.7
+45.74.31.46:4479,US,Eygelshoven,hproxy,5848,15.6
+88.204.14.4:1080,RU,Tomsk,ip-api,,
+45.74.31.46:7261,US,Eygelshoven,hproxy,6722,32.1
+43.156.154.226:12345,SG,Singapore,ip-api,,
+45.74.31.46:5441,US,Eygelshoven,hproxy,2929,19.0
+45.74.31.46:13708,NL,Eygelshoven,ip-api,,
+64.83.14.6:555,US,Los Angeles,hproxy,5368,97.2
+45.74.31.46:7412,US,Eygelshoven,hproxy,5311,14.7
+45.74.31.40:12309,US,Eygelshoven,hproxy,10414,26.1
+91.243.98.96:2080,RU,Rostov-on-Don,hproxy,1384,29.3
+45.74.31.46:5631,US,Eygelshoven,hproxy,7599,21.1
+45.74.31.46:4519,US,Eygelshoven,hproxy,7998,17.8
+45.74.31.46:6740,US,Eygelshoven,hproxy,6839,24.2
+45.74.31.42:15820,NL,Eygelshoven,ip-api,,
+45.74.31.46:5599,US,Eygelshoven,hproxy,8258,11.9
+185.17.1.218:1080,RU,Hanoi,hproxy,2583,49.0
+45.74.31.46:11052,US,Eygelshoven,hproxy,5056,14.7
+45.74.31.40:14275,US,Eygelshoven,hproxy,9758,14.3
+45.74.31.40:7246,US,Eygelshoven,hproxy,7219,27.0
+45.74.31.40:11913,US,Eygelshoven,hproxy,4669,11.8
+45.74.31.40:7392,US,Eygelshoven,hproxy,2647,7.4
+45.74.31.42:6507,US,Eygelshoven,hproxy,5684,5.0
+45.74.31.42:4657,NL,Eygelshoven,ip-api,,
+45.74.31.46:5308,US,Eygelshoven,hproxy,2873,23.6
+45.74.31.46:9738,US,Eygelshoven,hproxy,7425,19.7
+46.17.43.219:7890,RU,Moscow,hproxy,3091,47.7
+172.247.27.29:11080,US,,hproxy,2020,98.5
+45.74.31.46:7860,NL,Eygelshoven,ip-api,,
+45.74.31.40:12612,NL,Eygelshoven,ip-api,,
+45.74.31.46:9301,US,Eygelshoven,hproxy,8111,17.8
+45.74.31.40:8396,US,Eygelshoven,hproxy,5735,11.5
+45.74.31.46:9158,US,Eygelshoven,hproxy,4396,39.1
+45.74.31.42:4350,NL,Eygelshoven,ip-api,,
+45.192.198.50:40001,HK,Hong Kong,hproxy,2479,51.2
+45.74.31.46:4024,NL,Eygelshoven,ip-api,,
+45.74.31.40:26562,US,Eygelshoven,hproxy,8919,14.2
+45.74.31.40:6162,US,Eygelshoven,hproxy,10205,8.7
+45.74.31.42:7315,NL,Eygelshoven,ip-api,,
+45.74.31.46:17998,NL,Eygelshoven,ip-api,,
+45.74.31.46:4891,US,Eygelshoven,hproxy,3922,15.2
+45.74.31.40:8578,US,Eygelshoven,hproxy,5556,12.5
+45.74.31.40:12069,US,Eygelshoven,hproxy,4344,68.4
+45.74.31.40:12788,US,Eygelshoven,hproxy,3732,8.3
+125.141.133.49:5566,KR,Gwanak-gu,ip-api,,
+199.116.114.11:4145,US,,hproxy,679,98.0
+45.74.31.40:9237,US,Eygelshoven,hproxy,4774,13.7
+8.211.194.78:5060,GB,London,ip-api,,
+47.76.144.139:3128,HK,Hong Kong,ip-api,,
+72.195.34.58:4145,US,,hproxy,1067,99.1
+149.129.255.179:7890,ID,Jakarta,ip-api,,
+47.238.60.156:18081,HK,Hong Kong,ip-api,,
+49.13.22.249:10805,DE,Falkenstein,hproxy,2076,72.3
+45.74.31.47:6233,NL,Eygelshoven,ip-api,,
+68.1.210.189:4145,US,San Diego,hproxy,543,99.2
+45.74.31.41:11438,US,Eygelshoven,hproxy,9456,48.8
+47.74.46.81:3128,JP,Tokyo,ip-api,,
+149.129.226.9:100,ID,Jakarta,ip-api,,
+72.207.109.5:4145,US,Houston,hproxy,1255,99.3
+45.74.31.41:6046,US,Eygelshoven,hproxy,5362,22.3
+185.73.113.87:2080,NL,Amsterdam,hproxy,1286,42.7
+8.215.15.163:8443,ID,Jakarta,ip-api,,
+47.74.46.81:8081,JP,Tokyo,ip-api,,
+199.58.185.9:4145,US,Marietta,hproxy,685,98.6
+54.249.222.116:443,JP,Tokyo,hproxy,1783,88.9
+8.213.134.213:18080,KR,Seoul,ip-api,,
+184.178.172.18:15280,US,Roanoke,hproxy,731,99.6
+8.221.141.88:8081,JP,Tokyo,ip-api,,
+8.213.156.191:50,KR,Seoul,ip-api,,
+45.74.31.40:5978,US,Eygelshoven,hproxy,6895,18.5
+8.213.134.213:9080,KR,Seoul,ip-api,,
+47.91.89.3:9080,DE,Frankfurt am Main,ip-api,,
+98.188.47.150:4145,US,Atlanta,hproxy,1857,99.2
+47.89.159.212:3128,US,Charlottesville,ip-api,,
+47.254.36.213:8080,US,Minkler,ip-api,,
+47.99.112.148:8080,CN,Hangzhou,ip-api,,
+142.54.228.193:4145,US,Marietta,hproxy,1433,98.0
+47.121.182.88:8443,CN,Shenzhen,ip-api,,
+45.74.31.41:13179,US,Eygelshoven,hproxy,6684,17.8
+192.111.130.2:4145,US,Hialeah,hproxy,1401,98.6
+98.182.147.97:4145,US,Las Vegas,hproxy,1372,99.3
+195.135.255.98:1080,LV,Riga,hproxy,1278,51.8
+68.71.252.38:4145,US,,hproxy,500,97.8
+195.123.166.125:9050,PS,,hproxy,1765,15.5
+45.74.31.41:13088,US,Eygelshoven,hproxy,4095,37.7
+45.74.31.41:8840,US,Eygelshoven,hproxy,9057,13.8
+45.74.31.47:8437,US,Eygelshoven,hproxy,4886,11.4
+45.74.31.41:10871,US,Eygelshoven,hproxy,8184,34.4
+45.74.31.46:4899,US,Eygelshoven,hproxy,9901,23.2
+45.74.31.42:7720,NL,Eygelshoven,ip-api,,
+45.74.31.42:19526,US,Eygelshoven,hproxy,9568,6.7
+45.74.31.42:18862,NL,Eygelshoven,ip-api,,
+47.252.18.37:1000,US,Charlottesville,ip-api,,
+184.178.172.26:4145,US,Roanoke,hproxy,844,99.4
+45.74.31.41:5427,US,Eygelshoven,hproxy,10267,9.1
+193.25.215.182:22222,US,,hproxy,1678,93.2
+45.74.31.40:7829,US,Eygelshoven,hproxy,6076,18.1
+107.181.168.145:4145,US,Miami,hproxy,1734,97.8
+45.74.31.41:11002,US,Eygelshoven,hproxy,6378,40.6
+47.250.159.65:8443,MY,Kuala Lumpur,ip-api,,
+47.250.159.65:6969,MY,Kuala Lumpur,ip-api,,
+45.74.31.47:4887,US,Eygelshoven,hproxy,7021,11.7
+47.250.159.65:13,MY,Kuala Lumpur,ip-api,,
+184.182.240.12:4145,US,Atlanta,hproxy,1293,99.1
+45.61.188.134:44499,US,Miami,hproxy,483,87.0
+8.215.12.103:144,ID,Jakarta,ip-api,,
+45.74.31.47:5738,NL,Eygelshoven,ip-api,,
+47.76.144.139:9080,HK,Hong Kong,ip-api,,
+3.38.225.200:40000,KR,Incheon,hproxy,2121,100.0
+45.74.31.41:5594,NL,Eygelshoven,ip-api,,
+45.74.31.42:11281,NL,Eygelshoven,ip-api,,
+45.74.31.41:4311,US,Eygelshoven,hproxy,8767,16.0
+8.215.12.103:8010,ID,Jakarta,ip-api,,
+45.74.31.40:9098,US,Eygelshoven,hproxy,5819,17.0
+198.8.94.170:4145,US,Marietta,hproxy,1255,98.5
+45.74.31.47:7187,US,Eygelshoven,hproxy,4838,13.2
+45.74.31.40:14270,US,Eygelshoven,hproxy,6564,12.6
+192.252.209.158:4145,US,,hproxy,1266,98.4
+184.182.240.211:4145,US,Atlanta,hproxy,1676,99.4
+65.21.252.66:10813,FI,Helsinki,hproxy,12180,63.6
+47.90.167.27:100,US,Charlottesville,ip-api,,
+45.74.31.47:5056,US,Eygelshoven,hproxy,4932,9.7
+184.181.217.194:4145,US,Atlanta,hproxy,802,99.5
+47.91.110.148:69,AE,Dubai,ip-api,,
+47.91.89.3:8040,DE,Frankfurt am Main,ip-api,,
+45.74.31.42:5866,US,Eygelshoven,hproxy,3991,11.2
+45.74.31.47:11376,US,Eygelshoven,hproxy,5603,21.9
+47.250.177.202:8083,MY,Kuala Lumpur,hproxy,7883,6.0
+45.74.31.42:9507,US,Eygelshoven,hproxy,12343,6.6
+47.251.74.38:8445,US,Minkler,ip-api,,
+45.74.31.41:13120,US,Eygelshoven,hproxy,5224,45.5
+192.111.139.162:4145,US,Hialeah,hproxy,525,98.3
+192.111.129.145:16894,US,Hialeah,hproxy,645,98.3
+65.21.252.66:10802,FI,Helsinki,hproxy,1775,69.4
+45.74.31.40:19498,US,Eygelshoven,hproxy,7713,17.7
+8.211.200.183:9098,GB,London,ip-api,,
+45.74.31.40:6354,US,Eygelshoven,hproxy,6884,23.2
+213.199.47.140:1080,FR,Lauterbourg,hproxy,1508,84.5
+132.243.168.30:9150,EE,Tallinn,hproxy,9572,52.9
+174.75.211.222:4145,US,Atlanta,hproxy,661,99.2
+159.203.61.169:1080,CA,Toronto,hproxy,432,90.6
+98.178.72.21:10919,US,Tulsa,hproxy,1234,99.6
+8.213.195.191:3128,TH,Bangkok,ip-api,,
+8.210.17.35:100,HK,Hong Kong,ip-api,,
+216.105.130.131:4145,US,Greenville,hproxy,822,99.5
+142.54.231.38:4145,US,,hproxy,871,97.6
+72.37.217.3:4145,US,Syracuse,hproxy,553,97.7
+68.71.247.130:4145,US,,hproxy,745,97.3
+8.211.194.78:8080,GB,London,ip-api,,
+72.207.113.97:4145,US,Houston,hproxy,1174,99.2
+47.251.73.54:4145,US,Minkler,ip-api,,
+45.74.31.41:7897,US,Eygelshoven,hproxy,26508,24.1
+47.91.29.151:33427,JP,Tokyo,ip-api,,
+49.13.22.249:10806,DE,Falkenstein,hproxy,2353,53.5
+45.74.31.41:6025,US,Eygelshoven,hproxy,5137,13.5
+72.194.42.131:4145,US,San Diego,hproxy,766,99.8
+72.206.74.126:4145,US,Fairfax,hproxy,1776,99.5
+45.74.31.47:15230,US,Eygelshoven,hproxy,3452,30.3
+45.74.31.40:15481,US,Eygelshoven,hproxy,9578,27.8
+45.74.31.42:14381,US,Eygelshoven,hproxy,6410,16.9
+81.0.49.104:18500,ES,,hproxy,6684,25.6
+47.76.144.139:4145,HK,Hong Kong,ip-api,,
+216.68.128.121:4145,US,Cincinnati,hproxy,734,99.0
+8.213.134.213:5060,KR,Seoul,ip-api,,
+8.211.51.115:1036,DE,Frankfurt am Main,ip-api,,
+199.102.105.242:4145,US,Beverly Hills,hproxy,1553,98.0
+70.166.65.160:4145,US,Roanoke,hproxy,1210,99.0
+8.211.200.183:8081,GB,London,ip-api,,
+123.58.219.171:10808,HK,Hong Kong,hproxy,1993,84.8
+47.238.128.246:100,HK,Hong Kong,ip-api,,
+8.211.49.86:2000,DE,Frankfurt am Main,ip-api,,
+45.74.31.47:12207,US,Eygelshoven,hproxy,5114,20.1
+8.220.204.215:80,KR,Seoul,ip-api,,
+8.213.195.191:9191,TH,Bangkok,ip-api,,
+39.102.208.23:8008,CN,Beijing,ip-api,,
+45.74.31.40:8771,US,Eygelshoven,hproxy,9211,22.8
+171.25.158.95:1080,SE,Vaxjo,hproxy,2318,84.7
+47.91.29.151:8080,JP,Tokyo,ip-api,,
+116.104.251.199:1060,VN,Thanh Hoa,hproxy,2085,40.2
+45.179.145.12:6080,BR,Brasilia,hproxy,2723,21.6
+72.207.33.64:4145,US,Chula Vista,hproxy,585,99.4
+199.58.184.97:4145,US,Marietta,hproxy,901,98.5
+45.74.31.46:10280,US,Eygelshoven,hproxy,6520,21.6
+8.211.200.183:1720,GB,London,ip-api,,
+192.252.220.89:4145,US,Los Angeles,hproxy,556,97.7
+8.213.195.191:8095,TH,Bangkok,ip-api,,
+8.211.195.139:8080,GB,London,ip-api,,
+184.178.172.17:4145,US,Roanoke,hproxy,1060,99.3
+89.208.104.77:1080,NL,Amsterdam,hproxy,4093,87.7
+47.238.60.156:3128,HK,Hong Kong,ip-api,,
+209.97.150.167:1080,US,Clifton,hproxy,718,90.9
+47.238.128.246:8081,HK,Hong Kong,ip-api,,
+47.251.87.74:8443,US,Minkler,ip-api,,
+68.1.210.163:4145,US,San Diego,hproxy,1058,99.2
+47.92.82.167:8443,CN,Beijing,ip-api,,
+70.166.167.55:57745,US,,hproxy,631,99.3
+98.181.137.80:4145,US,North Las Vegas,hproxy,1019,99.3
+47.91.89.3:8080,DE,Frankfurt am Main,ip-api,,
+155.103.69.127:1314,US,New York,hproxy,4010,98.2
+45.74.31.41:12598,US,Eygelshoven,hproxy,8318,26.7
+142.54.229.249:4145,US,,hproxy,379,97.8
+192.111.137.35:4145,US,Hialeah,hproxy,769,98.4
+91.234.183.79:1080,RU,,hproxy,4028,14.6
+47.251.73.54:8888,US,Minkler,ip-api,,
+8.220.204.92:8008,KR,Seoul,ip-api,,
+8.221.141.88:50,JP,Tokyo,ip-api,,
+47.92.152.43:8089,CN,Beijing,ip-api,,
+184.178.172.13:15311,US,Roanoke,hproxy,524,99.6
+64.176.221.15:1080,US,Piscataway,hproxy,2025,93.3
+47.90.167.27:9080,US,Charlottesville,ip-api,,
+82.162.57.129:1080,RU,Vladivostok,hproxy,7147,20.3
+8.211.49.86:8080,DE,Frankfurt am Main,ip-api,,
+8.220.204.215:808,KR,Seoul,ip-api,,
+8.211.194.78:1081,GB,London,ip-api,,
+45.74.31.41:8746,US,Eygelshoven,hproxy,5176,34.3
+98.188.47.132:4145,US,,hproxy,2009,99.3
+45.74.31.47:14969,US,Eygelshoven,hproxy,7173,28.9
+8.211.195.139:8001,GB,London,ip-api,,
+104.200.135.46:4145,US,Los Angeles,hproxy,958,97.6
+47.251.74.38:6379,US,Minkler,ip-api,,
+8.219.245.123:1080,SG,Singapore,hproxy,2176,87.3
+47.238.134.126:9098,HK,Hong Kong,ip-api,,
+67.201.58.190:4145,US,,hproxy,794,97.9
+8.148.24.225:8081,CN,Hangzhou,ip-api,,
+107.174.30.92:1080,US,Dallas,hproxy,995,99.8
+192.252.216.81:4145,US,Marietta,hproxy,1180,98.4
+162.253.68.97:4145,US,Marietta,hproxy,645,97.8
+5.255.123.162:1080,NL,Dronten,hproxy,10242,86.0
+47.238.134.126:80,HK,Hong Kong,ip-api,,
+45.74.31.41:13280,US,Eygelshoven,hproxy,2092,17.3
+184.181.217.210:4145,US,,hproxy,1140,99.4
+8.213.197.208:8080,TH,Bangkok,ip-api,,
+152.70.156.142:1080,US,Phoenix,hproxy,3691,34.6
+199.102.104.70:4145,US,Beverly Hills,hproxy,749,97.9
+74.119.144.60:4145,US,,hproxy,2293,98.0
+47.250.155.254:8004,MY,Kuala Lumpur,ip-api,,
+209.50.255.91:1080,US,Manassas,hproxy,1513,85.3
+45.74.31.47:9191,NL,Eygelshoven,ip-api,,
+192.252.215.2:4145,US,Marietta,hproxy,766,98.7
+74.119.147.209:4145,US,,hproxy,1013,98.6
+8.213.222.157:100,TH,Bangkok,ip-api,,
+199.102.107.145:4145,US,Beverly Hills,hproxy,971,98.1
+45.74.31.46:8987,US,Eygelshoven,hproxy,3174,26.0
+47.238.128.246:3128,HK,Hong Kong,ip-api,,
+98.178.72.30:4145,US,Tulsa,hproxy,831,99.5
+194.182.178.90:1080,BG,Sofia,hproxy,2835,20.6
+45.140.165.142:40001,FR,Marseille,hproxy,3263,67.4
+45.74.31.40:16753,US,Eygelshoven,hproxy,4355,18.2
+223.165.5.118:10888,PK,Islamabad,hproxy,1330,59.2
+8.213.222.247:8443,TH,Bangkok,ip-api,,
+72.195.34.41:4145,US,Atlanta,hproxy,693,99.2
+45.74.31.40:5282,US,Eygelshoven,hproxy,9935,14.1
+184.181.217.220:4145,US,Atlanta,hproxy,630,99.4
+47.251.74.38:8008,US,Minkler,ip-api,,
+45.74.31.41:7076,US,Eygelshoven,hproxy,11158,34.0
+68.71.245.206:4145,US,,hproxy,726,97.7
+174.77.111.197:4145,US,Tulsa,hproxy,1317,99.3
+199.66.182.243:4145,US,Jonesboro,hproxy,851,99.5
+47.89.159.212:8081,US,Charlottesville,ip-api,,
+212.77.75.25:1088,IT,Empoli,hproxy,9579,92.9
+45.74.31.40:13611,NL,Eygelshoven,ip-api,,
+45.74.31.46:6124,US,Eygelshoven,hproxy,4081,5.2
+45.74.31.40:5378,NL,Eygelshoven,ip-api,,
+72.194.42.156:4145,US,San Diego,hproxy,767,99.9
+142.54.237.38:4145,US,,hproxy,753,98.0
+45.74.31.41:6033,US,Eygelshoven,hproxy,10732,13.4
+72.205.0.93:4145,US,Las Vegas,hproxy,800,99.2
+199.187.210.54:4145,US,Los Angeles,hproxy,877,97.9
+192.252.214.17:4145,US,Marietta,hproxy,1188,98.5
+45.74.31.47:5923,NL,Eygelshoven,ip-api,,
+45.74.31.41:10980,US,Eygelshoven,hproxy,5642,24.4
+45.74.31.46:5790,NL,Eygelshoven,ip-api,,
+45.74.31.41:11869,US,Eygelshoven,hproxy,1448,13.0
+98.191.0.47:4145,US,Tempe,hproxy,1770,99.5
+45.74.31.41:20768,NL,Eygelshoven,ip-api,,
+192.111.130.5:17002,US,Hialeah,hproxy,822,98.5
+45.74.31.41:12119,NL,Eygelshoven,ip-api,,
+98.170.57.231:4145,US,,hproxy,501,99.5
+45.74.31.40:5284,US,Eygelshoven,hproxy,10148,7.7
+111.206.4.163:18888,CN,,hproxy,2800,99.7
+45.74.31.40:5662,US,Eygelshoven,hproxy,8830,10.2
+69.61.200.104:36181,US,Cincinnati,hproxy,992,99.5
+72.49.49.11:31034,US,Cincinnati,hproxy,884,99.5
+45.74.31.47:11955,US,Eygelshoven,hproxy,3558,37.6
+45.74.31.42:11018,NL,Eygelshoven,ip-api,,
+45.74.31.41:13398,US,Eygelshoven,hproxy,4924,12.7
+24.249.199.12:4145,US,Spring Valley,hproxy,1549,99.3
+68.71.242.118:4145,US,,hproxy,864,97.7
+45.61.129.165:9050,US,Las Vegas,hproxy,2227,63.9
+192.111.134.10:4145,US,Los Angeles,hproxy,742,97.8
+98.190.239.3:4145,US,Tulsa,hproxy,550,99.4
+72.205.0.67:4145,US,Las Vegas,hproxy,580,99.4
+184.181.217.206:4145,US,Atlanta,hproxy,1178,99.4
+45.74.31.47:5157,US,Eygelshoven,hproxy,8560,13.5
+45.74.31.40:7393,US,Eygelshoven,hproxy,5264,15.9
+174.64.199.79:4145,US,,hproxy,922,99.4
+8.219.122.8:9999,SG,Singapore,hproxy,2643,82.4
+45.74.31.42:7992,US,Eygelshoven,hproxy,8241,12.4
+45.74.31.46:4340,NL,Eygelshoven,ip-api,,
+57.128.249.250:9052,PL,Warsaw,hproxy,1546,48.0
+45.74.31.47:16350,US,Eygelshoven,hproxy,7133,32.3
+45.74.31.46:4525,US,Eygelshoven,hproxy,8083,13.5
+45.74.31.46:4071,US,Eygelshoven,hproxy,8576,19.4
+45.74.31.46:4267,NL,Eygelshoven,ip-api,,
+98.191.0.37:4145,US,Tempe,hproxy,998,99.4
+38.49.210.79:40000,CA,Montreal,hproxy,519,72.8
+45.74.31.46:5966,NL,Eygelshoven,ip-api,,
+45.74.31.40:9979,NL,Eygelshoven,ip-api,,
+45.74.31.46:6075,US,Eygelshoven,hproxy,10226,20.0
+192.252.214.20:15864,US,Marietta,hproxy,1034,98.7
+45.74.31.42:10091,US,Eygelshoven,hproxy,7035,14.9
+45.74.31.40:14038,US,Eygelshoven,hproxy,6805,9.0
+72.195.114.169:4145,US,,hproxy,722,99.3
+45.74.31.46:4603,US,Eygelshoven,hproxy,2924,21.4
+192.111.135.17:18302,US,Atlanta,hproxy,936,98.9
+45.74.31.41:10983,US,Eygelshoven,hproxy,18197,24.4
+70.166.167.38:57728,US,,hproxy,1081,99.5
+45.74.31.40:13193,US,Eygelshoven,hproxy,9707,10.1
+72.214.108.67:4145,US,Irvine,hproxy,1128,99.3
+45.74.31.47:16199,US,Eygelshoven,hproxy,7355,46.0
+45.74.31.46:5634,US,Eygelshoven,hproxy,6179,18.1
+45.74.31.47:12589,US,Eygelshoven,hproxy,8911,13.0
+45.74.31.47:10599,US,Eygelshoven,hproxy,7458,24.0
+45.74.31.40:15041,US,Eygelshoven,hproxy,6543,20.5
+192.252.210.233:4145,US,Marietta,hproxy,476,98.6
+45.74.31.41:10926,US,Eygelshoven,hproxy,4099,23.2
+45.74.31.47:12305,US,Eygelshoven,hproxy,5464,27.3
+45.74.31.46:6093,US,Eygelshoven,hproxy,1433,27.1
+45.74.31.40:5650,US,Eygelshoven,hproxy,2179,16.2
+45.74.31.47:12573,US,Eygelshoven,hproxy,6502,39.6
+45.74.31.47:4273,US,Eygelshoven,hproxy,10587,7.2
+45.74.31.47:14006,US,Eygelshoven,hproxy,6913,45.0
+144.24.111.128:1088,IN,Mumbai,hproxy,2582,98.6
+144.126.203.139:10000,GB,Slough,hproxy,856,20.0
+45.74.31.41:13547,NL,Eygelshoven,ip-api,,
+45.74.31.47:5297,NL,Eygelshoven,ip-api,,
+45.74.31.47:6120,US,Eygelshoven,hproxy,9162,8.4
+5.75.133.113:10813,DE,Nuremberg,hproxy,1685,63.9
+184.185.2.12:4145,US,Fort Walton Beach,hproxy,668,99.6
+45.74.31.47:11044,US,Eygelshoven,hproxy,2759,19.3
+45.74.31.47:4811,US,Eygelshoven,hproxy,5268,9.6
+116.104.251.199:1058,VN,Hanoi,ip-api,,
+45.74.31.41:4909,US,Eygelshoven,hproxy,7468,23.0
+101.32.94.127:8089,SG,Yokohama,hproxy,3314,97.5
+192.252.211.193:4145,US,Marietta,hproxy,1331,98.2
+184.178.172.5:15303,US,Roanoke,hproxy,529,99.6
+192.252.209.155:14455,US,Marietta,hproxy,926,98.4
+68.71.251.134:4145,US,,hproxy,917,97.8
+45.74.31.47:9945,US,Eygelshoven,hproxy,8554,13.5
+45.74.31.41:12643,US,Eygelshoven,hproxy,8320,13.0
+45.74.31.47:16171,US,Eygelshoven,hproxy,8364,35.0
+120.133.82.62:44027,CN,Chaowai,hproxy,10536,20.9
+45.74.31.41:10793,US,Eygelshoven,hproxy,10507,21.3
+72.195.34.35:27360,US,,hproxy,646,99.5
+45.74.31.46:5808,US,Eygelshoven,hproxy,7621,26.4
+45.74.31.41:5870,US,Eygelshoven,hproxy,7949,20.4
+67.201.35.145:4145,US,,hproxy,1703,97.7
+45.74.31.47:13222,US,Eygelshoven,hproxy,6547,30.2
+45.74.31.47:11474,US,Eygelshoven,hproxy,6742,50.0
+45.74.31.41:12286,NL,Eygelshoven,ip-api,,
+159.195.62.125:9050,DE,Nuremberg,hproxy,7438,8.0
+8.130.54.67:8081,CN,Beijing,ip-api,,
+45.74.31.41:6016,NL,Eygelshoven,ip-api,,
+45.74.31.46:8143,US,Eygelshoven,hproxy,2924,12.0
+45.74.31.40:15089,US,Eygelshoven,hproxy,5914,22.5
+45.74.31.47:14935,US,Eygelshoven,hproxy,6927,23.4
+192.252.216.86:4145,US,,hproxy,1421,98.0
+67.201.59.70:4145,US,,hproxy,516,97.8
+45.74.31.41:15433,US,Eygelshoven,hproxy,5624,12.2
+45.74.31.42:16931,US,Eygelshoven,hproxy,8997,6.6
+45.74.31.47:4918,US,Eygelshoven,hproxy,2141,10.2
+184.181.217.213:4145,US,Atlanta,hproxy,815,99.5
+45.74.31.41:10434,US,Eygelshoven,hproxy,11054,30.7
+45.74.31.40:15050,US,Eygelshoven,hproxy,6517,24.7
+45.74.31.41:7752,US,Eygelshoven,hproxy,8322,30.1
+45.74.31.47:16211,US,Eygelshoven,hproxy,8284,32.9
+174.64.199.82:4145,US,,hproxy,900,99.4
+45.74.31.41:5654,US,Eygelshoven,hproxy,9888,16.2
+192.111.139.163:19404,US,Hialeah,hproxy,663,98.9
+45.74.31.42:7633,NL,Eygelshoven,ip-api,,
+45.74.31.40:13020,US,Eygelshoven,hproxy,10507,20.0
+45.74.31.46:8029,US,Eygelshoven,hproxy,6331,17.9
+66.42.224.229:41679,US,Cincinnati,hproxy,812,99.4
+199.66.182.232:4145,US,Jonesboro,hproxy,1278,99.4
+45.74.31.42:21656,US,Eygelshoven,hproxy,8272,14.2
+45.74.31.40:4996,US,Eygelshoven,hproxy,2821,14.0
+45.74.31.40:5180,US,Eygelshoven,hproxy,7154,11.5
+45.74.31.47:4904,US,Eygelshoven,hproxy,5478,9.3
+47.251.73.54:9098,US,Minkler,ip-api,,
+49.13.22.249:10813,DE,Falkenstein,hproxy,9039,62.4
+45.74.31.41:7732,US,Eygelshoven,hproxy,1704,14.6
+64.112.42.97:20000,US,,hproxy,4950,51.5
+45.74.31.40:15577,US,Eygelshoven,hproxy,9795,16.1
+45.74.31.47:7943,US,Eygelshoven,hproxy,3213,20.7
+104.37.135.145:4145,US,,hproxy,1253,98.0
+43.160.245.155:8080,SG,Singapore,hproxy,16551,96.0
+45.74.31.40:12833,NL,Eygelshoven,ip-api,,
+45.74.31.47:4950,US,Eygelshoven,hproxy,5015,7.7
+143.198.90.221:1088,SG,Singapore,hproxy,1782,98.3
+45.74.31.41:6218,US,Eygelshoven,hproxy,8689,19.3
+161.97.140.69:9060,FR,Lauterbourg,ip-api,,
+142.54.232.6:4145,US,,hproxy,662,97.6
+45.74.31.40:14422,US,Eygelshoven,hproxy,8578,11.9
+45.74.31.47:12199,US,Eygelshoven,hproxy,4049,24.9
+103.88.234.239:40016,MX,Mexico City,hproxy,636,88.6
+45.74.31.46:4179,US,Eygelshoven,hproxy,8316,9.4
+45.74.31.47:13851,US,Eygelshoven,hproxy,3420,13.5
+45.74.31.40:16652,US,Eygelshoven,hproxy,9071,16.7
+184.178.172.25:15291,US,Roanoke,hproxy,554,99.7
+216.105.143.146:4145,US,Greenville,hproxy,1218,99.6
+45.74.31.42:5234,NL,Eygelshoven,ip-api,,
+45.74.31.47:12663,NL,Eygelshoven,ip-api,,
+45.74.31.47:4767,US,Eygelshoven,hproxy,4125,17.6
+45.74.31.41:5989,US,Eygelshoven,hproxy,9113,13.1
+47.250.11.111:69,MY,Kuala Lumpur,ip-api,,
+45.74.31.46:5213,US,Eygelshoven,hproxy,6727,16.1
+45.74.31.42:38640,US,Eygelshoven,hproxy,5150,10.1
+45.74.31.47:14711,US,Eygelshoven,hproxy,9912,30.8
+45.74.31.46:4231,US,Eygelshoven,hproxy,6496,6.6
+192.111.139.165:4145,US,Hialeah,hproxy,3327,98.7
+45.74.31.40:9255,NL,Eygelshoven,ip-api,,
+45.74.31.47:4914,US,Eygelshoven,hproxy,7921,9.0
+192.252.211.197:14921,US,,hproxy,735,98.3
+47.237.113.119:4145,SG,Singapore,ip-api,,
+47.237.113.119:9000,SG,Singapore,ip-api,,
+8.210.17.35:312,HK,Hong Kong,hproxy,5909,5.5
+8.210.17.35:5060,HK,Hong Kong,ip-api,,
+8.212.151.166:6379,PH,Manila,ip-api,,
+149.129.226.9:81,ID,Jakarta,ip-api,,
+45.74.31.41:10151,NL,Eygelshoven,ip-api,,
+149.129.226.9:8080,ID,Jakarta,ip-api,,
+8.212.168.170:20,PH,Manila,ip-api,,
+45.74.31.47:6186,NL,Eygelshoven,ip-api,,
+45.74.31.41:9187,US,Eygelshoven,hproxy,6888,29.3
+45.74.31.41:17930,US,Eygelshoven,hproxy,8320,24.5
+45.74.31.41:6922,US,Eygelshoven,hproxy,1745,32.8
+45.74.31.47:14013,US,Eygelshoven,hproxy,8555,19.1
+45.74.31.41:13439,US,Eygelshoven,hproxy,4698,12.0
+98.181.137.83:4145,US,North Las Vegas,hproxy,954,99.4
+45.74.31.47:14370,US,Eygelshoven,hproxy,3014,37.2
+45.74.31.40:15347,US,Eygelshoven,hproxy,29086,17.2
+45.74.31.40:7287,US,Eygelshoven,hproxy,4190,15.6
+45.74.31.42:20372,NL,Eygelshoven,ip-api,,
+8.212.168.170:9080,PH,Manila,ip-api,,
+64.181.247.193:443,US,San Jose,hproxy,1858,98.1
+45.74.31.42:15496,US,Eygelshoven,hproxy,9763,15.9
+43.163.219.10:20000,JP,Tokyo,hproxy,1510,17.4
+45.74.31.42:6109,US,Eygelshoven,hproxy,9682,6.2
+142.54.235.9:4145,US,,hproxy,542,97.7
+45.74.31.47:8852,US,Eygelshoven,hproxy,2449,28.6
+45.74.31.42:39986,US,Eygelshoven,hproxy,5290,17.6
+45.74.31.47:4440,US,Eygelshoven,hproxy,5392,14.2
+174.77.111.198:49547,US,Tulsa,hproxy,1267,99.4
+8.212.168.170:9098,PH,Manila,ip-api,,
+45.74.31.47:14883,US,Eygelshoven,hproxy,3698,33.9
+45.74.31.47:4098,US,Eygelshoven,hproxy,5006,13.3
+72.195.34.42:4145,US,,hproxy,1857,99.3
+45.74.31.46:9163,US,Eygelshoven,hproxy,2470,5.4
+45.74.31.41:5633,US,Eygelshoven,hproxy,5836,23.1
+45.74.31.47:13848,US,Eygelshoven,hproxy,5269,14.5
+68.71.249.158:4145,US,Los Angeles,hproxy,638,97.8
+45.74.31.41:11576,US,Eygelshoven,hproxy,5244,17.4
+45.74.31.47:13164,US,Eygelshoven,hproxy,8103,21.6
+8.209.96.245:55443,DE,Frankfurt am Main,ip-api,,
+47.250.51.110:9080,MY,Kuala Lumpur,ip-api,,
+45.74.31.41:7162,US,Eygelshoven,hproxy,6259,7.9
+98.170.57.241:4145,US,Atlanta,hproxy,1574,99.3
+8.220.141.8:999,PH,Manila,ip-api,,
+45.74.31.47:5944,NL,Eygelshoven,ip-api,,
+45.74.31.47:5060,US,Eygelshoven,hproxy,10663,12.0
+68.71.243.14:4145,US,Beverly Hills,hproxy,473,97.9
+8.213.222.247:3129,TH,Bangkok,ip-api,,
+8.220.141.8:89,PH,Manila,ip-api,,
+72.195.34.60:27391,US,Atlanta,hproxy,513,99.5
+45.74.31.42:8174,NL,Eygelshoven,ip-api,,
+45.74.31.41:10224,US,Eygelshoven,hproxy,7228,16.4
+8.209.96.245:999,DE,Frankfurt am Main,ip-api,,
+192.252.220.92:17328,US,,hproxy,551,97.8
+45.74.31.42:7649,US,Eygelshoven,hproxy,7400,11.6
+184.178.172.23:4145,US,Roanoke,hproxy,1236,99.5
+192.111.135.18:18301,US,Atlanta,hproxy,1751,98.5
+45.74.31.46:7078,US,Eygelshoven,hproxy,5561,19.9
+45.74.31.41:7233,US,Eygelshoven,hproxy,4187,32.7
+45.74.31.42:5304,NL,Eygelshoven,ip-api,,
+72.195.114.184:4145,US,Atlanta,hproxy,1551,99.4
+45.74.31.47:4917,US,Eygelshoven,hproxy,5636,11.9
+45.74.31.42:4521,US,Eygelshoven,hproxy,8031,4.1
+45.74.31.41:6064,US,Eygelshoven,hproxy,8580,17.7
+45.74.31.40:8379,US,Eygelshoven,hproxy,9579,9.5
+8.209.96.245:8081,DE,Frankfurt am Main,ip-api,,
+45.74.31.41:6301,US,Eygelshoven,hproxy,22451,5.8
+45.74.31.47:5678,US,Eygelshoven,hproxy,13342,5.1
+45.74.31.42:28251,US,Eygelshoven,hproxy,5540,9.7
+51.15.253.45:8080,FR,Paris,hproxy,2010,62.0
+45.74.31.47:5103,US,Eygelshoven,hproxy,6257,15.1
+47.89.159.212:1081,US,Charlottesville,ip-api,,
+45.74.31.42:17477,US,Eygelshoven,hproxy,7551,17.0
+72.37.216.68:4145,US,Beverly Hills,hproxy,501,97.9
+45.74.31.41:7807,US,Eygelshoven,hproxy,4991,18.9
+45.74.31.42:10483,NL,Eygelshoven,ip-api,,
+45.74.31.42:6185,NL,Eygelshoven,ip-api,,
+67.201.33.10:25283,US,El Segundo,hproxy,937,97.4
+45.74.31.41:9242,US,Eygelshoven,hproxy,5205,25.8
+45.74.31.47:10376,US,Eygelshoven,hproxy,4219,36.6
+45.74.31.42:4751,NL,Eygelshoven,ip-api,,
+45.74.31.40:5840,US,Eygelshoven,hproxy,12367,31.1
+45.74.31.40:6666,NL,Eygelshoven,ip-api,,
+184.170.248.5:4145,US,,hproxy,1255,98.2
+45.74.31.47:8569,US,Eygelshoven,hproxy,6072,30.0
+109.111.79.212:2080,RU,Ivanovo,hproxy,5299,24.3
+45.74.31.42:17782,US,Eygelshoven,hproxy,7345,19.0
+31.77.19.92:443,GB,,hproxy,1993,94.3
+45.74.31.41:7920,US,Eygelshoven,hproxy,4285,15.7
+184.170.245.148:4145,US,,hproxy,686,98.6
+104.200.152.30:4145,US,Los Angeles,hproxy,895,97.9
+45.74.31.41:7149,US,Eygelshoven,hproxy,13836,17.6
+45.74.31.42:4099,NL,Eygelshoven,ip-api,,
+45.74.31.46:9401,US,Eygelshoven,hproxy,5528,27.6
+45.74.31.41:10590,US,Eygelshoven,hproxy,5606,24.0
+45.74.31.41:8130,US,Eygelshoven,hproxy,6216,29.0
+47.252.18.37:100,US,Charlottesville,ip-api,,
+39.102.209.163:8443,CN,Beijing,ip-api,,
+2.29.110.194:1080,DE,Helsinki,hproxy,928,95.9
+45.74.31.47:5197,US,Eygelshoven,hproxy,5678,25.1
+47.254.36.213:123,US,Minkler,ip-api,,
+45.74.31.41:9853,US,Eygelshoven,hproxy,11470,14.6
+8.220.204.215:443,KR,Seoul,ip-api,,
+8.213.222.157:8119,TH,Bangkok,ip-api,,
+144.217.107.25:1080,CA,Beauharnois,hproxy,5418,73.7
+188.113.182.218:1080,RU,Yuzhno-Sakhalinsk,hproxy,2144,18.4
+8.220.205.172:3128,KR,Seoul,ip-api,,
+43.248.173.115:888,SG,,hproxy,11296,100.0
+8.211.195.173:9080,GB,London,ip-api,,
+47.238.134.126:100,HK,Hong Kong,ip-api,,
+8.215.12.103:8448,ID,Jakarta,ip-api,,
+8.211.195.173:2873,GB,London,ip-api,,
+47.238.60.156:100,HK,Hong Kong,ip-api,,
+68.71.240.210:4145,US,,hproxy,1590,97.7
+8.211.194.85:8081,GB,London,ip-api,,
+47.121.129.129:8008,CN,Shenzhen,ip-api,,
+47.245.165.201:1080,DE,Frankfurt am Main,hproxy,26610,82.8
+206.220.175.2:4145,US,,hproxy,515,98.0
+134.195.196.161:40000,CA,Toronto,hproxy,726,67.7
+8.211.49.86:10801,DE,Frankfurt am Main,ip-api,,
+45.74.31.47:5144,US,Eygelshoven,hproxy,8492,18.3
+45.74.31.47:10184,NL,Eygelshoven,ip-api,,
+47.252.11.233:3128,US,Charlottesville,ip-api,,
+199.102.106.94:4145,US,Beverly Hills,hproxy,530,98.1
+8.148.4.166:17947,CN,Hangzhou,ip-api,,
+8.221.138.111:8072,JP,Tokyo,ip-api,,
+138.68.60.8:1080,US,Santa Clara,hproxy,685,90.9
+192.111.137.34:18765,US,Hialeah,hproxy,610,98.4
+8.221.139.222:4002,JP,Tokyo,ip-api,,
+45.74.31.41:12172,NL,Eygelshoven,ip-api,,
+8.211.194.85:3129,GB,London,ip-api,,
+45.74.31.42:37819,US,Eygelshoven,hproxy,7832,14.4
+8.213.197.208:18080,TH,Bangkok,ip-api,,
+8.221.139.222:3129,JP,Tokyo,ip-api,,
+8.211.195.139:80,GB,London,ip-api,,
+45.74.31.41:8618,US,Eygelshoven,hproxy,2953,13.4
+103.100.158.115:10809,JP,Chiyoda City,hproxy,2574,97.7
+184.178.172.3:4145,US,Roanoke,hproxy,698,99.5
+35.78.212.217:32053,JP,Tokyo,ip-api,,
+45.74.31.41:15731,US,Eygelshoven,hproxy,1294,6.7
+47.252.18.37:9080,US,Charlottesville,ip-api,,
+47.238.130.212:8008,HK,Hong Kong,ip-api,,
+45.74.31.41:6124,US,Eygelshoven,hproxy,1598,30.9
+45.74.31.46:12619,US,Eygelshoven,hproxy,7672,27.8
+8.211.194.85:8008,GB,London,ip-api,,
+184.178.172.11:4145,US,Roanoke,hproxy,1019,99.5
+47.104.27.165:8443,CN,Qingdao,ip-api,,
+68.71.249.153:48606,US,Los Angeles,hproxy,717,97.8
+47.92.82.167:9098,CN,Beijing,ip-api,,
+8.138.149.37:8080,CN,Guangzhou,ip-api,,
+8.211.42.167:8081,DE,Frankfurt am Main,ip-api,,
+45.74.31.40:5609,US,Eygelshoven,hproxy,13879,10.4
+98.170.57.249:4145,US,,hproxy,1175,99.4
+8.213.222.157:4145,TH,Bangkok,ip-api,,
+45.74.31.47:8097,NL,Eygelshoven,ip-api,,
+39.102.210.176:8008,CN,Beijing,ip-api,,
+43.157.224.190:40001,ID,Jakarta,hproxy,8342,79.9
+45.74.31.41:7542,US,Eygelshoven,hproxy,8368,21.0
+156.239.53.19:1080,SC,Hong Kong,hproxy,5035,80.0
+47.90.149.238:3128,US,Charlottesville,ip-api,,
+45.74.31.41:7479,US,Eygelshoven,hproxy,5243,13.7
+47.90.149.238:41,US,Charlottesville,ip-api,,
+45.74.31.47:14967,US,Eygelshoven,hproxy,10416,30.3
+184.178.172.14:4145,US,Roanoke,hproxy,824,99.5
+192.111.129.150:4145,US,Hialeah,hproxy,506,98.2
+49.13.22.249:10803,DE,Falkenstein,hproxy,2225,68.8
+45.74.31.41:18956,US,Eygelshoven,hproxy,3800,16.1
+47.251.87.74:8000,US,Minkler,ip-api,,
+198.8.84.3:4145,US,,hproxy,611,98.0
+8.211.42.167:1080,DE,Frankfurt am Main,ip-api,,
+45.74.31.42:4008,NL,Eygelshoven,ip-api,,
+192.111.138.29:4145,US,Hialeah,hproxy,918,98.7
+147.93.172.241:5555,DE,,hproxy,8670,51.8
+8.211.51.115:4022,DE,Frankfurt am Main,ip-api,,
+8.220.204.92:81,KR,Seoul,ip-api,,
+199.66.183.251:4145,US,Jonesboro,hproxy,517,99.6
+107.173.230.93:40000,US,Buffalo,hproxy,5021,35.1
+194.59.183.138:1080,DE,Limburg an der Lahn,hproxy,6336,11.8
+47.92.82.167:8081,CN,Beijing,ip-api,,
+45.74.31.47:12122,US,Eygelshoven,hproxy,11866,22.4
+139.224.186.221:9080,CN,Shanghai,ip-api,,
+47.74.46.81:80,JP,Tokyo,ip-api,,
+8.221.138.111:8081,JP,Tokyo,ip-api,,
+161.35.70.249:1080,DE,Frankfurt am Main,hproxy,799,90.8
+47.237.92.86:104,SG,Singapore,ip-api,,
+113.249.111.67:1080,CN,Chongqing,hproxy,2310,96.9
+8.213.197.208:8001,TH,Bangkok,ip-api,,
+45.74.31.42:12903,US,Eygelshoven,hproxy,14254,4.5
+101.36.104.239:10808,JP,Tokyo,hproxy,2100,92.4
+39.102.213.3:3128,CN,Beijing,ip-api,,
+112.169.210.64:1080,KR,Songpa-gu,hproxy,3930,45.1
+45.74.31.46:5422,US,Eygelshoven,hproxy,5847,20.4
+45.74.31.46:6941,US,Eygelshoven,hproxy,14005,10.7
+45.74.31.40:17587,US,Eygelshoven,hproxy,9359,19.7
+182.16.30.130:1080,HK,Hong Kong,hproxy,2678,52.4
+47.99.112.148:8081,CN,Hangzhou,ip-api,,
+47.91.29.151:91,JP,Tokyo,ip-api,,
+47.91.120.190:9091,AE,Dubai,ip-api,,
+67.201.39.14:4145,US,,hproxy,379,97.9
+184.181.217.201:4145,US,Atlanta,hproxy,900,99.6
+142.54.237.34:4145,US,Marietta,hproxy,518,98.2
+68.71.254.6:4145,US,,hproxy,778,97.7
+47.250.51.110:8081,MY,Kuala Lumpur,ip-api,,
+184.170.249.65:4145,US,,hproxy,616,98.5
+45.74.31.40:4014,NL,Eygelshoven,ip-api,,
+47.119.22.92:80,CN,Shenzhen,ip-api,,
+47.238.130.212:8002,HK,Hong Kong,ip-api,,
+72.195.34.59:4145,US,Atlanta,hproxy,1629,99.3
+8.148.20.126:80,CN,Hangzhou,ip-api,,
+198.8.94.174:39078,US,,hproxy,765,98.2
+47.251.87.199:8008,US,Minkler,ip-api,,
+8.213.215.187:30000,TH,Bangkok,ip-api,,
+45.74.31.47:7080,NL,Eygelshoven,ip-api,,
+199.229.254.129:4145,US,,hproxy,599,98.3
+98.175.31.195:4145,US,Norfolk,hproxy,749,99.5
+45.74.31.40:17283,US,Eygelshoven,hproxy,4133,17.4
+47.104.27.249:9098,CN,Qingdao,ip-api,,
+23.95.226.15:1080,US,Buffalo,hproxy,301,46.7
+192.252.215.5:16137,US,,hproxy,717,98.8
+35.178.51.34:3128,GB,London,ip-api,,
+212.46.215.90:1080,RU,Moscow,hproxy,2655,14.3
+47.99.112.148:8008,CN,Hangzhou,ip-api,,
+47.251.87.74:8081,US,Minkler,ip-api,,
+45.74.31.41:10119,US,Eygelshoven,hproxy,10400,38.3
+8.137.38.48:8080,CN,Chengdu,ip-api,,
+47.91.109.17:67,AE,Dubai,ip-api,,
+45.74.31.41:4138,US,Eygelshoven,hproxy,12702,5.3
+45.74.31.42:14592,NL,Eygelshoven,ip-api,,
+8.220.205.172:5060,KR,Seoul,ip-api,,
+8.220.205.172:1080,KR,Seoul,ip-api,,
+47.237.2.245:9050,SG,Singapore,ip-api,,
+8.212.151.166:9098,PH,Manila,ip-api,,
+8.130.74.114:8080,CN,Beijing,ip-api,,
+193.43.104.208:1080,DE,Limburg,ip-api,,
+47.87.97.94:1080,TH,Bangkok,hproxy,1921,99.2
+45.74.31.41:10358,US,Eygelshoven,hproxy,4746,28.6
+45.74.31.40:4024,NL,Eygelshoven,ip-api,,
+45.74.31.42:22774,NL,Eygelshoven,ip-api,,
+45.74.31.42:10862,US,Eygelshoven,hproxy,4374,16.0
+72.195.101.99:4145,US,,hproxy,893,99.3
+47.250.177.202:5060,MY,Kuala Lumpur,ip-api,,
+142.54.236.97:4145,US,,hproxy,594,97.8
+45.74.31.47:9742,US,Eygelshoven,hproxy,16211,21.9
+47.238.130.212:80,HK,Hong Kong,ip-api,,
+174.77.111.196:4145,US,Tulsa,hproxy,1110,99.4
+95.143.111.49:8888,FI,Helsinki,hproxy,1041,5.5
+47.90.149.238:80,US,Charlottesville,ip-api,,
+24.249.199.4:4145,US,Spring Valley,hproxy,784,99.4
+68.71.241.33:4145,US,,hproxy,544,97.7
+107.181.161.81:4145,US,Los Angeles,hproxy,652,98.0
+156.225.20.83:1080,SC,Tseung Kwan O,hproxy,9353,74.4
+47.252.11.233:82,US,Charlottesville,ip-api,,
+8.134.149.133:3128,CN,Guangzhou,ip-api,,
+45.74.31.41:9936,US,Eygelshoven,hproxy,4115,24.1
+8.215.15.163:4145,ID,Jakarta,ip-api,,
+199.66.183.226:4145,US,Jonesboro,hproxy,693,99.6
+47.116.126.57:8443,CN,Shanghai,ip-api,,
+120.26.104.146:8081,CN,Hangzhou,ip-api,,
+45.74.31.41:15179,US,Eygelshoven,hproxy,10471,26.3
+121.43.109.88:8008,CN,Hangzhou,ip-api,,
+47.254.36.213:3128,US,Minkler,ip-api,,
+184.178.172.28:15294,US,Roanoke,hproxy,1008,99.5
+47.237.92.86:3129,SG,Singapore,ip-api,,
+39.102.208.236:8081,CN,Beijing,ip-api,,
+45.74.31.47:12173,NL,Eygelshoven,ip-api,,
+45.74.31.42:6942,US,Eygelshoven,hproxy,9437,13.5
+58.89.82.209:1080,JP,Tokyo,hproxy,2989,52.3
+192.252.208.67:14287,US,,hproxy,1121,98.4
+45.74.31.41:6217,US,Eygelshoven,hproxy,7030,26.2
+192.252.208.70:14282,US,,hproxy,936,98.5
+47.92.152.43:9080,CN,Beijing,ip-api,,
+185.47.55.110:1080,RU,St Petersburg,ip-api,,
+184.181.178.33:4145,US,Atlanta,hproxy,1241,99.4
+45.74.31.42:18914,NL,Eygelshoven,ip-api,,
+80.65.211.149:8888,FR,Lauterbourg,hproxy,3407,82.3
+45.74.31.46:5196,US,Eygelshoven,hproxy,6632,13.2
+142.54.226.214:4145,US,Beverly Hills,hproxy,686,97.6
+8.138.133.207:8081,CN,Guangzhou,ip-api,,
+54.249.155.111:443,JP,Tokyo,hproxy,2038,89.3
+208.102.51.6:58208,US,Alexandria,hproxy,1362,99.3
+142.54.239.1:4145,US,Marietta,hproxy,571,98.0
+192.111.137.37:18762,US,Hialeah,hproxy,894,98.4
+8.213.215.187:20002,TH,Bangkok,ip-api,,
+47.251.87.199:1081,US,Minkler,ip-api,,
+45.74.31.41:6229,US,Eygelshoven,hproxy,19103,25.6
+47.104.28.135:3128,CN,Qingdao,ip-api,,
+45.74.31.42:6488,US,Eygelshoven,hproxy,28526,14.5
+8.221.139.222:1029,JP,Tokyo,ip-api,,
+8.213.215.187:1081,TH,Bangkok,ip-api,,
+67.207.92.87:1088,US,North Bergen,hproxy,631,67.7
+220.158.232.118:1080,KH,Phnom Penh,hproxy,13963,91.1
+45.74.31.41:5942,US,Eygelshoven,hproxy,10022,8.6
+107.174.30.94:1080,US,Dallas,hproxy,162,87.5
+5.181.158.54:1080,MD,Chisinau,hproxy,25974,45.7
+8.130.54.67:8800,CN,Beijing,ip-api,,
+45.74.31.47:16214,US,Eygelshoven,hproxy,6515,24.0
+46.62.236.59:1080,FI,Helsinki,hproxy,5807,100.0
+173.249.24.121:1080,FR,Lauterbourg,hproxy,3025,20.5
+5.255.99.75:1080,NL,Dronten,hproxy,2204,74.6
+5.188.206.94:995,BG,Saint Petersburg,hproxy,12138,4.7
+45.74.31.46:6463,NL,Eygelshoven,ip-api,,
+45.74.31.46:5564,US,Eygelshoven,hproxy,4270,16.0
+45.74.31.40:4372,US,Eygelshoven,hproxy,8130,17.7
+45.74.31.42:40182,NL,Eygelshoven,ip-api,,
+45.74.31.41:6067,US,Eygelshoven,hproxy,5232,19.0
+45.74.31.47:14107,US,Eygelshoven,hproxy,5755,13.8
+45.74.31.46:10935,US,Eygelshoven,hproxy,3564,16.7
+45.74.31.46:4686,US,Eygelshoven,hproxy,9588,16.6
+45.74.31.42:9276,NL,Eygelshoven,ip-api,,
+45.74.31.40:4622,US,Eygelshoven,hproxy,4997,18.0
+148.251.68.232:8888,DE,Falkenstein,hproxy,2208,70.3
+45.74.31.42:22269,NL,Eygelshoven,ip-api,,
+45.74.31.47:4125,US,Eygelshoven,hproxy,3446,15.8
+45.74.31.46:15146,US,Eygelshoven,hproxy,8606,4.0
+45.74.31.41:14285,US,Eygelshoven,hproxy,4146,18.4
+45.74.31.42:6058,NL,Eygelshoven,ip-api,,
+45.74.31.47:5082,US,Eygelshoven,hproxy,9998,12.1
+45.74.31.42:11406,US,Eygelshoven,hproxy,6641,6.7
+8.212.165.164:5000,PH,Manila,ip-api,,
+8.212.165.164:51,PH,Manila,ip-api,,
+8.212.165.164:41890,PH,Manila,ip-api,,
+45.74.31.47:5710,US,Eygelshoven,hproxy,4489,9.8
+45.74.31.47:12789,US,Eygelshoven,hproxy,8722,12.0
+45.74.31.40:8990,US,Eygelshoven,hproxy,8585,17.4
+45.74.31.46:6457,US,Eygelshoven,hproxy,3309,19.2
+45.74.31.47:7246,US,Eygelshoven,hproxy,5196,14.0
+45.74.31.42:39959,US,Eygelshoven,hproxy,7494,10.3
+45.74.31.41:7564,US,Eygelshoven,hproxy,7597,32.7
+199.116.112.6:4145,US,Marietta,hproxy,678,98.4
+47.251.87.199:2012,US,Minkler,ip-api,,
+45.74.31.41:10046,US,Eygelshoven,hproxy,10199,18.6
+45.74.31.42:5928,US,Eygelshoven,hproxy,4119,9.0
+45.74.31.42:9403,NL,Eygelshoven,ip-api,,
+45.74.31.47:10635,US,Eygelshoven,hproxy,7711,30.6
+45.74.31.46:9282,US,Eygelshoven,hproxy,9833,23.6
+45.74.31.41:16435,US,Eygelshoven,hproxy,5450,11.4
+45.74.31.47:5167,NL,Eygelshoven,ip-api,,
+45.74.31.46:10622,US,Eygelshoven,hproxy,7356,11.0
+45.74.31.42:9773,US,Eygelshoven,hproxy,9043,8.1
+45.74.31.47:12005,US,Eygelshoven,hproxy,2917,20.0
+45.74.31.41:13923,US,Eygelshoven,hproxy,1557,30.8
+45.74.31.41:4500,US,Eygelshoven,hproxy,6885,7.5
+45.74.31.47:9095,US,Eygelshoven,hproxy,5958,18.9
+45.74.31.41:8134,US,Eygelshoven,hproxy,5532,39.8
+45.74.31.46:5832,US,Eygelshoven,hproxy,7650,10.9
+45.74.31.41:6198,NL,Eygelshoven,ip-api,,
+45.74.31.46:9059,US,Eygelshoven,hproxy,7736,7.1
+45.74.31.41:14202,US,Eygelshoven,hproxy,4540,15.1
+45.74.31.47:8996,US,Eygelshoven,hproxy,3278,14.6
+45.74.31.47:9305,US,Eygelshoven,hproxy,7698,18.2
+45.74.31.41:10070,US,Eygelshoven,hproxy,2985,16.8
+45.74.31.40:8399,US,Eygelshoven,hproxy,4799,21.0
+47.250.155.254:8085,MY,Kuala Lumpur,ip-api,,
+65.21.252.66:10811,FI,Helsinki,hproxy,3665,67.6
+45.74.31.42:5636,US,Eygelshoven,hproxy,11552,10.0
+45.74.31.46:9365,US,Eygelshoven,hproxy,3836,25.8
+45.74.31.41:5913,US,Eygelshoven,hproxy,4369,11.5
+174.75.211.193:4145,US,Atlanta,hproxy,712,99.4
+45.74.31.41:10986,US,Eygelshoven,hproxy,6963,25.4
+45.74.31.46:11576,US,Eygelshoven,hproxy,3329,9.3
+45.74.31.42:16626,NL,Eygelshoven,ip-api,,
+107.152.98.5:4145,US,,hproxy,576,98.1
+45.74.31.41:13181,US,Eygelshoven,hproxy,8454,12.1
+59.6.191.48:1080,KR,Mapo-gu,hproxy,4225,20.3
+45.74.31.40:8087,US,Eygelshoven,hproxy,1060,11.9
+45.74.31.46:5226,US,Eygelshoven,hproxy,7530,7.1
+45.74.31.47:21874,NL,Eygelshoven,ip-api,,
+45.74.31.42:5162,NL,Eygelshoven,ip-api,,
+5.75.133.113:10814,DE,Nuremberg,hproxy,2352,68.8
+45.74.31.47:11998,US,Eygelshoven,hproxy,4329,22.7
+45.74.31.40:6912,US,Eygelshoven,hproxy,6053,14.6
+47.237.107.41:20,SG,Singapore,ip-api,,
+45.74.31.42:11037,NL,Eygelshoven,ip-api,,
+213.176.74.119:1080,NL,Amsterdam,hproxy,3558,67.8
+43.108.46.4:9050,KR,Seoul,hproxy,3639,22.1
+45.74.31.42:14548,NL,Eygelshoven,ip-api,,
+162.120.16.210:1080,US,New York,hproxy,849,58.0
+45.74.31.47:10575,US,Eygelshoven,hproxy,7100,12.4
+45.74.31.47:14746,US,Eygelshoven,hproxy,4360,15.7
+45.74.31.41:7791,US,Eygelshoven,hproxy,7582,41.5
+45.74.31.41:12543,US,Eygelshoven,hproxy,6159,15.8
+45.74.31.40:15483,US,Eygelshoven,hproxy,1799,17.5
+45.74.31.41:5832,US,Eygelshoven,hproxy,3876,13.3
+45.74.31.47:14524,US,Eygelshoven,hproxy,6891,57.7
+45.74.31.42:12384,US,Eygelshoven,hproxy,4858,10.6
+49.13.22.249:10808,DE,Falkenstein,hproxy,3272,61.6
+45.74.31.42:20510,NL,Eygelshoven,ip-api,,
+45.74.31.40:11058,NL,Eygelshoven,ip-api,,
+47.252.11.233:8090,US,Charlottesville,ip-api,,
+45.74.31.40:10488,US,Eygelshoven,hproxy,6837,25.3
+45.74.31.42:4029,NL,Eygelshoven,ip-api,,
+45.74.31.42:8041,US,Eygelshoven,hproxy,8871,12.4
+45.74.31.42:14525,US,Eygelshoven,hproxy,10819,11.0
+45.74.31.42:16524,US,Eygelshoven,hproxy,4640,16.0
+45.74.31.40:9518,US,Eygelshoven,hproxy,6857,14.6
+45.74.31.47:5534,US,Eygelshoven,hproxy,8195,10.2
+45.74.31.41:18624,US,Eygelshoven,hproxy,4493,11.1
+47.91.115.179:3129,AE,Dubai,ip-api,,
+45.74.31.41:4835,NL,Eygelshoven,ip-api,,
+45.74.31.42:22251,US,Eygelshoven,hproxy,3748,10.5
+45.74.31.47:5620,US,Eygelshoven,hproxy,18665,22.3
+45.74.31.40:6886,US,Eygelshoven,hproxy,3726,23.4
+45.74.31.47:9296,US,Eygelshoven,hproxy,3191,16.1
+45.74.31.47:13883,US,Eygelshoven,hproxy,4877,33.0
+119.148.7.10:22122,BD,Dhaka,hproxy,5135,26.4
+45.74.31.41:6073,US,Eygelshoven,hproxy,6449,33.5
+45.74.31.40:8652,US,Eygelshoven,hproxy,5616,14.1
+45.74.31.41:10220,US,Eygelshoven,hproxy,7474,49.5
+45.74.31.41:6778,US,Eygelshoven,hproxy,9146,13.0
+45.74.31.46:15780,US,Eygelshoven,hproxy,2619,5.8
+45.74.31.42:5708,NL,Eygelshoven,ip-api,,
+47.250.155.254:8000,MY,Kuala Lumpur,ip-api,,
+45.74.31.40:12370,NL,Eygelshoven,ip-api,,
+45.74.31.40:4660,US,Eygelshoven,hproxy,7348,11.8
+45.74.31.42:9734,NL,Eygelshoven,ip-api,,
+45.74.31.42:8167,US,Eygelshoven,hproxy,5042,8.9
+45.74.31.47:7965,US,Eygelshoven,hproxy,8547,30.1
+45.74.31.40:14833,US,Eygelshoven,hproxy,2709,17.0
+45.74.31.47:7714,US,Eygelshoven,hproxy,3996,11.9
+45.74.31.42:17836,NL,Eygelshoven,ip-api,,
+45.74.31.42:27730,US,Eygelshoven,hproxy,4311,9.5
+47.91.109.17:5060,AE,Dubai,ip-api,,
+121.43.109.88:80,CN,Hangzhou,ip-api,,
+45.74.31.42:5276,NL,Eygelshoven,ip-api,,
+45.74.31.41:16409,US,Eygelshoven,hproxy,5514,13.7
+47.237.113.119:6379,SG,Singapore,ip-api,,
+47.109.83.196:3128,CN,Chengdu,ip-api,,
+8.219.229.53:80,SG,Singapore,ip-api,,
+8.215.3.250:4002,ID,Jakarta,ip-api,,
+39.104.27.89:8001,CN,Beijing,ip-api,,
+47.116.181.146:3128,CN,Shanghai,ip-api,,
+121.43.109.88:8081,CN,Hangzhou,ip-api,,
+8.130.90.177:8080,CN,Beijing,ip-api,,
+47.119.22.156:9098,CN,Shenzhen,ip-api,,
+39.104.27.89:8004,CN,Beijing,ip-api,,
+47.237.2.245:9080,SG,Singapore,ip-api,,
+106.14.91.83:8443,CN,Shanghai,ip-api,,
+47.109.83.196:8080,CN,Chengdu,ip-api,,
+8.130.54.67:8008,CN,Beijing,ip-api,,
+45.74.31.41:7251,US,Eygelshoven,hproxy,3668,10.8
+45.74.31.47:4292,NL,Eygelshoven,ip-api,,
+45.74.31.41:8995,US,Eygelshoven,hproxy,4658,22.2
+45.74.31.40:10655,US,Eygelshoven,hproxy,8027,10.7
+45.74.31.46:4870,US,Eygelshoven,hproxy,7923,14.0
+45.74.31.40:8576,NL,Eygelshoven,ip-api,,
+45.74.31.40:8938,NL,Eygelshoven,ip-api,,
+38.76.212.39:8181,US,Hong Kong,hproxy,9093,76.6
+140.238.28.230:10808,KR,Seoul,hproxy,2964,17.6
+45.74.31.41:5588,US,Eygelshoven,hproxy,3696,14.9
+124.220.148.234:1145,CN,Shanghai,ip-api,,
+45.74.31.47:14433,US,Eygelshoven,hproxy,5784,11.1
+45.74.31.47:7049,US,Eygelshoven,hproxy,4449,19.8
+45.74.31.41:6517,US,Eygelshoven,hproxy,4339,23.4
+45.74.31.41:16601,NL,Eygelshoven,ip-api,,
+45.74.31.41:6132,US,Eygelshoven,hproxy,4530,10.0
+149.129.255.179:1111,ID,Jakarta,ip-api,,
+45.74.31.47:4565,NL,Eygelshoven,ip-api,,
+45.74.31.46:13480,US,Eygelshoven,hproxy,2885,10.3
+47.92.219.102:8085,CN,Beijing,ip-api,,
+37.9.4.101:1088,RU,St Petersburg,hproxy,1213,17.0
+45.74.31.41:6898,US,Eygelshoven,hproxy,4744,17.7
+158.101.23.103:40001,US,Phoenix,hproxy,2589,22.5
+120.133.82.62:44097,CN,Chaowai,hproxy,4913,23.7
+45.74.31.42:12622,NL,Eygelshoven,ip-api,,
+45.74.31.41:8316,US,Eygelshoven,hproxy,3461,8.9
+45.74.31.42:8859,NL,Eygelshoven,ip-api,,
+45.74.31.47:11587,US,Eygelshoven,hproxy,3698,31.4
+45.74.31.47:11659,US,Eygelshoven,hproxy,6792,11.3
+47.237.2.245:6379,SG,Singapore,ip-api,,
+45.74.31.41:5572,US,Eygelshoven,hproxy,8026,16.5
+2.28.105.45:8888,GB,Glasgow,hproxy,4280,74.6
+45.74.31.47:9318,US,Eygelshoven,hproxy,9383,38.6
+45.74.31.40:12549,US,Eygelshoven,hproxy,8369,16.0
+45.74.31.47:12267,US,Eygelshoven,hproxy,7692,26.0
+45.74.31.41:8756,US,Eygelshoven,hproxy,9093,24.1
+45.74.31.47:11228,US,Eygelshoven,hproxy,5932,20.4
+45.74.31.41:8688,US,Eygelshoven,hproxy,8632,12.0
+45.74.31.47:10088,US,Eygelshoven,hproxy,5232,10.3
+164.215.66.139:1080,RU,Krasnoyarsk,ip-api,,
+45.74.31.42:4511,US,Eygelshoven,hproxy,7625,6.4
+45.74.31.41:7221,US,Eygelshoven,hproxy,8904,35.4
+45.74.31.42:9254,NL,Eygelshoven,ip-api,,
+45.74.31.42:7591,NL,Eygelshoven,ip-api,,
+45.74.31.41:5875,NL,Eygelshoven,ip-api,,
+45.74.31.47:4827,NL,Eygelshoven,ip-api,,
+45.74.31.47:14485,US,Eygelshoven,hproxy,5344,11.7
+107.174.181.67:1100,US,Santa Clara,hproxy,17966,20.3
+45.74.31.41:13518,US,Eygelshoven,hproxy,6800,14.1
+45.74.31.46:14763,NL,Eygelshoven,ip-api,,
+45.74.31.42:4613,NL,Eygelshoven,ip-api,,
+107.174.181.67:1111,US,Santa Clara,ip-api,,
+45.74.31.47:11726,NL,Eygelshoven,ip-api,,
+45.74.31.41:8445,NL,Eygelshoven,ip-api,,
+45.74.31.42:4113,NL,Eygelshoven,ip-api,,
+45.74.31.42:6981,NL,Eygelshoven,ip-api,,
+45.74.31.41:8622,US,Eygelshoven,hproxy,3946,23.6
+45.74.31.40:7055,US,Eygelshoven,hproxy,4762,13.1
+45.74.31.47:9863,US,Eygelshoven,hproxy,6160,10.8
+45.74.31.47:7692,US,Eygelshoven,hproxy,5719,5.0
+45.74.31.40:10703,US,Eygelshoven,hproxy,8980,11.9
+45.74.31.47:11266,NL,Eygelshoven,ip-api,,
+45.74.31.47:9755,NL,Eygelshoven,ip-api,,
+45.74.31.42:7099,US,Eygelshoven,hproxy,4173,5.1
+45.74.31.40:9523,US,Eygelshoven,hproxy,3651,11.9
+45.74.31.41:8782,US,Eygelshoven,hproxy,3177,17.9
+45.74.31.47:7333,NL,Eygelshoven,ip-api,,
+45.74.31.42:13915,NL,Eygelshoven,ip-api,,
+45.74.31.46:6846,NL,Eygelshoven,ip-api,,
+45.74.31.42:7598,NL,Eygelshoven,ip-api,,
+45.74.31.40:8887,NL,Eygelshoven,ip-api,,
+45.74.31.42:7512,NL,Eygelshoven,ip-api,,
+45.74.31.42:5090,NL,Eygelshoven,ip-api,,
+45.74.31.40:5996,US,Eygelshoven,hproxy,1950,7.6
+45.74.31.42:13552,NL,Eygelshoven,ip-api,,
+45.74.31.40:9376,NL,Eygelshoven,ip-api,,
+45.74.31.47:9421,NL,Eygelshoven,ip-api,,
+45.74.31.42:6825,US,Eygelshoven,hproxy,11155,7.0
+45.74.31.42:17721,NL,Eygelshoven,ip-api,,
+45.74.31.40:11660,US,Eygelshoven,hproxy,14686,14.3
+45.74.31.47:9453,US,Eygelshoven,hproxy,5621,26.9
+45.74.31.40:6830,NL,Eygelshoven,ip-api,,
+45.74.31.47:4163,US,Eygelshoven,hproxy,10466,10.2
+45.74.31.40:11252,NL,Eygelshoven,ip-api,,
+45.74.31.47:15705,NL,Eygelshoven,ip-api,,
+45.74.31.47:12259,NL,Eygelshoven,ip-api,,
+45.74.31.41:14575,NL,Eygelshoven,ip-api,,
+45.74.31.40:6986,NL,Eygelshoven,ip-api,,
+45.74.31.42:8697,NL,Eygelshoven,ip-api,,
+62.60.186.226:1080,SE,Stockholm,ip-api,,
+45.74.31.47:6604,US,Eygelshoven,hproxy,3070,17.0
+45.74.31.40:6736,US,Eygelshoven,hproxy,6369,10.0
+120.133.82.62:44106,CN,Chaowai,hproxy,6043,22.7
+120.133.82.62:44151,CN,Chaowai,hproxy,15624,12.5
+45.74.31.40:11474,US,Eygelshoven,hproxy,4015,3.3
+120.133.82.62:44042,CN,Chaowai,hproxy,8449,14.9
+120.133.82.62:44230,CN,Chaowai,hproxy,11300,21.1
+120.133.82.62:44015,CN,Chaowai,hproxy,15442,14.9
+45.74.31.41:5372,NL,Eygelshoven,ip-api,,
+120.133.82.62:44047,CN,Chaowai,hproxy,12985,16.5
+45.74.31.41:4020,US,Eygelshoven,hproxy,9480,15.5
+45.74.31.40:11009,NL,Eygelshoven,ip-api,,
+45.74.31.40:4106,NL,Eygelshoven,ip-api,,
+120.133.82.62:44065,CN,Chaowai,hproxy,20074,15.0
+98.175.31.222:4145,US,Norfolk,hproxy,741,99.3
+45.74.31.42:13059,US,Eygelshoven,hproxy,4147,5.1
+45.74.31.42:6816,NL,Eygelshoven,ip-api,,
+118.69.32.171:20000,VN,Ho Chi Minh City,ip-api,,
+45.74.31.40:4050,US,Eygelshoven,hproxy,6095,11.7
+45.74.31.40:10894,NL,Eygelshoven,ip-api,,
+45.74.31.42:13060,NL,Eygelshoven,ip-api,,
+45.74.31.42:23769,US,Eygelshoven,hproxy,5510,9.1
+45.74.31.41:13422,NL,Eygelshoven,ip-api,,
+45.74.31.42:15097,NL,Eygelshoven,ip-api,,
+45.74.31.41:4151,US,Eygelshoven,hproxy,7525,9.7
+175.27.252.26:1080,CN,Nanjing,hproxy,1053,9.5
+45.74.31.42:17766,NL,Eygelshoven,ip-api,,
+45.74.31.40:9114,US,Eygelshoven,hproxy,9221,33.9
+45.74.31.40:10896,NL,Eygelshoven,ip-api,,
+47.91.121.127:5060,AE,Dubai,ip-api,,
+47.91.121.127:9098,AE,Dubai,ip-api,,
+45.74.31.42:17933,NL,Eygelshoven,ip-api,,
+139.162.78.109:1080,JP,Tokyo,hproxy,995,90.9
+45.74.31.42:15480,NL,Eygelshoven,ip-api,,
+160.30.113.24:1080,VN,Quận Ba,hproxy,6885,21.2
+45.74.31.41:5027,NL,Eygelshoven,ip-api,,
+95.217.167.252:11113,FI,Helsinki,ip-api,,
+45.74.31.47:6912,US,Eygelshoven,hproxy,14828,12.1
+8.215.3.250:80,ID,Jakarta,ip-api,,
+45.74.31.40:10148,NL,Eygelshoven,ip-api,,
+45.74.31.42:7979,NL,Eygelshoven,ip-api,,
+47.91.115.179:1081,AE,Dubai,ip-api,,
+47.91.115.179:10250,AE,Dubai,ip-api,,
+47.250.11.111:10000,MY,Kuala Lumpur,ip-api,,
+45.74.31.47:5524,US,Eygelshoven,hproxy,14354,20.0
+47.237.107.41:8096,SG,Singapore,ip-api,,
+45.74.31.41:12931,US,Eygelshoven,hproxy,11093,47.9
+45.74.31.40:7156,US,Eygelshoven,hproxy,3538,19.0
+45.74.31.40:7355,NL,Eygelshoven,ip-api,,
+45.74.31.42:16836,NL,Eygelshoven,ip-api,,
+45.74.31.41:6061,US,Eygelshoven,hproxy,2849,10.2
+45.74.31.41:21032,NL,Eygelshoven,ip-api,,
+45.74.31.42:4258,NL,Eygelshoven,ip-api,,
+89.163.206.215:9050,DE,Düsseldorf,ip-api,,
+45.74.31.42:13210,US,Eygelshoven,hproxy,11056,8.0
+45.74.31.41:4019,US,Eygelshoven,hproxy,4149,12.1
+45.74.31.41:4641,US,Eygelshoven,hproxy,8154,14.7
+45.74.31.42:5061,US,Eygelshoven,hproxy,15411,13.8
+45.74.31.42:14581,US,Eygelshoven,hproxy,10061,2.7
+45.74.31.40:6150,NL,Eygelshoven,ip-api,,
+45.74.31.40:7971,US,Eygelshoven,hproxy,12675,11.0
+47.92.152.43:8008,CN,Beijing,ip-api,,
+45.74.31.40:13129,US,Eygelshoven,hproxy,15202,23.5
+47.100.130.127:3129,CN,Shanghai,ip-api,,
+45.74.31.41:10314,US,Eygelshoven,hproxy,10275,16.8
+39.102.209.163:9080,CN,Beijing,ip-api,,
+45.74.31.46:9372,US,Eygelshoven,hproxy,4965,25.5
+8.137.38.48:4000,CN,Chengdu,ip-api,,
+46.242.39.152:1080,RU,Balashikha,hproxy,1688,7.2
+149.129.255.179:119,ID,Jakarta,ip-api,,
+8.220.141.8:8123,PH,Manila,ip-api,,
+45.74.31.40:10103,NL,Eygelshoven,ip-api,,
+45.74.31.42:10303,NL,Eygelshoven,ip-api,,
+45.74.31.47:4368,US,Eygelshoven,hproxy,2955,22.5
+45.74.31.47:10818,US,Eygelshoven,hproxy,6596,18.8
+45.74.31.41:8912,US,Eygelshoven,hproxy,6357,23.3
+45.74.31.41:6897,US,Eygelshoven,hproxy,4746,23.6
+45.74.31.40:7006,NL,Eygelshoven,ip-api,,
+91.107.179.68:10809,DE,Falkenstein,hproxy,2306,76.7
+45.77.80.6:1080,US,Miami,hproxy,4661,88.1
+45.74.31.42:7541,US,Eygelshoven,hproxy,8855,6.2
+45.74.31.40:8306,NL,Eygelshoven,ip-api,,
+45.74.31.42:8471,US,Eygelshoven,hproxy,4994,13.6
+184.170.251.30:11288,US,,hproxy,539,98.3
+52.128.241.107:1080,HK,Minkler,hproxy,458,51.6
+45.74.31.41:11604,US,Eygelshoven,hproxy,7725,19.0
+8.137.38.48:7890,CN,Chengdu,ip-api,,
+45.74.31.47:8077,US,Eygelshoven,hproxy,10003,11.4
+45.74.31.46:8790,US,Eygelshoven,hproxy,4417,14.4
+47.121.183.107:8443,CN,Shenzhen,ip-api,,
+45.74.31.47:4028,NL,Eygelshoven,ip-api,,
+154.221.24.92:1080,HK,Hong Kong,hproxy,3199,9.7
+54.169.33.176:1080,SG,Singapore,hproxy,2233,100.0
+39.102.214.152:8080,CN,Beijing,ip-api,,
+65.21.252.66:10805,FI,Helsinki,hproxy,2957,72.9
+45.74.31.40:6179,US,Eygelshoven,hproxy,4525,13.5
+98.159.107.17:1080,US,Salt Lake City,hproxy,9567,15.0
+59.6.108.215:1080,KR,Dongdaemun,hproxy,3409,18.1
+217.142.236.180:1080,JP,Osaka,hproxy,1383,96.4
+45.74.31.41:5960,US,Eygelshoven,hproxy,6348,24.0
+45.74.31.42:7372,US,Eygelshoven,hproxy,1975,9.2
+45.74.31.47:15841,US,Eygelshoven,hproxy,9702,22.7
+45.74.31.47:5386,NL,Eygelshoven,ip-api,,
+45.74.31.47:11426,US,Eygelshoven,hproxy,4282,14.6
+185.28.85.34:10888,RU,Moscow,hproxy,17685,71.4
+45.74.31.46:6834,US,Eygelshoven,hproxy,7774,22.2
+45.74.31.47:10760,US,Eygelshoven,hproxy,8831,29.8
+45.74.31.47:4355,NL,Eygelshoven,ip-api,,
+45.74.31.47:7715,US,Eygelshoven,hproxy,6803,26.1
+39.102.210.222:8888,CN,Beijing,ip-api,,
+49.13.22.249:10801,DE,Falkenstein,hproxy,1785,70.1
+45.74.31.41:13343,US,Eygelshoven,hproxy,9600,41.2
+45.74.31.46:6877,US,Eygelshoven,hproxy,6907,17.2
+8.215.3.250:3128,ID,Jakarta,ip-api,,
+39.102.208.189:80,CN,Beijing,ip-api,,
+8.130.71.75:8008,CN,Beijing,ip-api,,
+39.102.210.222:8080,CN,Beijing,ip-api,,
+45.74.31.47:4745,US,Eygelshoven,hproxy,5454,10.2
+39.102.209.121:3128,CN,Beijing,ip-api,,
+45.74.31.42:6347,NL,Eygelshoven,ip-api,,
+138.199.25.13:3906,SG,Singapore,hproxy,7410,8.2
+43.106.60.21:1080,SG,Singapore,hproxy,2658,27.8
+45.74.31.47:8834,US,Eygelshoven,hproxy,6991,11.0
+45.74.31.47:12453,US,Eygelshoven,hproxy,4551,35.2
+5.75.133.113:10803,DE,Nuremberg,hproxy,1953,69.5
+46.241.57.29:1080,RU,Barnaul,hproxy,1587,18.5
+47.90.167.27:8081,US,Charlottesville,ip-api,,
+77.239.96.194:1081,DE,Frankfurt am Main,hproxy,6145,17.3
+45.114.60.178:1080,NL,Amsterdam,hproxy,2517,39.3
+130.255.95.177:4080,IQ,Erbil,hproxy,3761,32.4
+37.18.73.60:5566,RU,,hproxy,1479,72.1
+130.94.0.176:1080,US,Istanbul,hproxy,1397,53.9
+45.74.31.40:4018,US,Eygelshoven,hproxy,12251,9.1
+39.102.213.213:8081,CN,Beijing,ip-api,,
+103.88.234.239:40002,MX,Mexico City,hproxy,409,82.1
+45.74.31.47:15149,US,Eygelshoven,hproxy,3543,18.1
+45.74.31.46:10099,US,Eygelshoven,hproxy,4297,21.6
+45.74.31.47:4239,US,Eygelshoven,hproxy,6638,9.6
+49.13.22.249:10802,DE,Falkenstein,hproxy,1689,77.6
+47.91.121.127:9080,AE,Dubai,ip-api,,
+45.74.31.41:4906,NL,Eygelshoven,ip-api,,
+116.118.147.196:1080,TW,Taichung,hproxy,2399,15.6
+103.178.121.234:1080,PK,Jhang Sadar,hproxy,7761,40.0
+45.74.31.47:11457,US,Eygelshoven,hproxy,10449,32.9
+45.74.31.40:10225,US,Eygelshoven,hproxy,1386,14.1
+185.73.115.109:2080,NL,Amsterdam,hproxy,1226,41.8
+111.118.179.98:1080,IN,Noida,hproxy,2621,39.3
+45.74.31.42:16298,US,Eygelshoven,hproxy,4069,7.4
+185.254.198.251:1080,UA,Kyiv,ip-api,,
+47.250.51.110:1081,MY,Kuala Lumpur,ip-api,,
+47.121.183.107:8080,CN,Shenzhen,ip-api,,
+164.77.99.83:1080,CL,Santiago,hproxy,11527,16.2
+39.170.29.226:10800,CN,Hangzhou,ip-api,,
+45.74.31.42:11058,NL,Eygelshoven,ip-api,,
+45.74.31.47:6547,NL,Eygelshoven,ip-api,,
+45.74.31.41:8642,US,Eygelshoven,hproxy,10471,18.5
+45.74.31.46:4014,US,Eygelshoven,hproxy,1630,9.5
+45.74.31.42:41085,US,Eygelshoven,hproxy,3340,6.1
+45.74.31.47:11744,US,Eygelshoven,hproxy,4602,28.4
+128.199.202.122:1080,SG,Singapore,hproxy,889,90.8
+45.74.31.41:6109,NL,Eygelshoven,ip-api,,
+45.74.31.47:9551,US,Eygelshoven,hproxy,5183,16.5
+47.250.177.202:808,MY,Kuala Lumpur,ip-api,,
+45.74.31.40:9487,US,Eygelshoven,hproxy,10802,17.4
+45.74.31.42:5910,US,Eygelshoven,hproxy,10926,11.3
+45.74.31.40:4234,US,Eygelshoven,hproxy,12071,8.6
+45.74.31.46:4053,US,Eygelshoven,hproxy,6586,18.3
+45.74.31.47:4495,US,Eygelshoven,hproxy,6629,27.5
+45.74.31.40:10562,US,Eygelshoven,hproxy,2888,23.3
+8.219.94.23:7890,SG,Singapore,hproxy,4213,20.1
+5.75.133.113:10806,DE,Nuremberg,hproxy,1140,58.2
+45.74.31.46:5987,US,Eygelshoven,hproxy,1456,16.0
+45.74.31.47:4114,US,Eygelshoven,hproxy,5746,11.4
+45.74.31.42:8896,US,Eygelshoven,hproxy,5100,14.4
+45.74.31.47:6403,US,Eygelshoven,hproxy,8898,10.1
+45.74.31.40:10711,US,Eygelshoven,hproxy,6228,9.4
+45.74.31.41:9063,US,Eygelshoven,hproxy,3774,33.1
+45.92.217.106:1080,DE,Frankfurt am Main,hproxy,6729,36.9
+45.74.31.41:9048,US,Eygelshoven,hproxy,1672,21.6
+45.74.31.40:6964,NL,Eygelshoven,ip-api,,
+45.74.31.47:5118,US,Eygelshoven,hproxy,1507,11.8
+45.74.31.42:7062,NL,Eygelshoven,ip-api,,
+45.74.31.42:6852,US,Eygelshoven,hproxy,9185,15.3
+45.74.31.41:8013,US,Eygelshoven,hproxy,2280,15.2
+45.74.31.41:11459,US,Eygelshoven,hproxy,8173,7.8
+45.74.31.41:8009,US,Eygelshoven,hproxy,5706,10.9
+45.74.31.41:10709,NL,Eygelshoven,ip-api,,
+45.74.31.42:14443,NL,Eygelshoven,ip-api,,
+152.67.22.144:1080,IN,Mumbai,hproxy,1174,26.0
+45.74.31.46:7537,US,Eygelshoven,hproxy,2896,29.5
+210.76.195.120:7893,CN,Beijing,ip-api,,
+178.128.26.157:10000,SG,Singapore,hproxy,11370,69.5
+8.137.13.191:8081,CN,Chengdu,ip-api,,
+39.102.214.152:80,CN,Beijing,ip-api,,
+45.74.31.47:4669,US,Eygelshoven,hproxy,2517,20.5
+45.74.31.41:5472,NL,Eygelshoven,ip-api,,
+185.236.9.157:1080,DE,Potsdam,hproxy,2505,77.5
+45.74.31.47:7992,US,Eygelshoven,hproxy,11674,12.0
+47.121.183.107:4006,CN,Shenzhen,ip-api,,
+139.177.151.66:1080,US,Dallas,ip-api,,
+45.74.31.47:8149,US,Eygelshoven,hproxy,6644,28.9
+65.21.252.66:10803,FI,Helsinki,hproxy,1989,64.2
+5.75.133.113:10802,DE,Nuremberg,hproxy,3621,74.0
+45.74.31.42:4064,NL,Eygelshoven,ip-api,,
+139.59.1.14:1080,IN,Bengaluru,hproxy,1047,90.8
+182.16.30.132:1080,HK,Hong Kong,hproxy,1935,54.4
+134.209.29.120:1080,GB,Slough,hproxy,1256,90.6
+39.102.211.64:8008,CN,Beijing,ip-api,,
+202.4.123.220:9090,BD,,hproxy,3399,36.6
+47.121.129.129:3128,CN,Shenzhen,ip-api,,
+39.102.209.163:8080,CN,Beijing,ip-api,,
+178.92.72.205:1080,IN,Mumbai,hproxy,1834,37.8
+45.74.31.41:10048,US,Eygelshoven,hproxy,3727,29.0
+8.138.131.110:8080,CN,Guangzhou,ip-api,,
+45.74.31.46:7244,US,Eygelshoven,hproxy,10093,14.9
+52.128.241.109:1080,HK,Minkler,hproxy,1284,52.4
+39.102.213.213:8443,CN,Beijing,ip-api,,
+150.136.234.139:1080,US,Ashburn,hproxy,2765,94.3
+45.74.31.42:5707,US,Eygelshoven,hproxy,10579,5.8
+45.74.31.42:9997,NL,Eygelshoven,ip-api,,
+118.179.205.159:9090,BD,Ishwardi,hproxy,3410,23.8
+116.104.251.199:1119,VN,Thanh Hoa,hproxy,8176,71.8
+116.104.251.199:1085,VN,Hanoi,ip-api,,
+45.74.31.41:5933,NL,Eygelshoven,ip-api,,
+47.237.92.86:115,SG,Singapore,ip-api,,
+45.74.31.41:13099,US,Eygelshoven,hproxy,9419,23.0
+45.74.31.41:4649,US,Eygelshoven,hproxy,13396,24.4
+45.74.31.46:4271,US,Eygelshoven,hproxy,4989,14.5
+45.74.31.42:8361,US,Eygelshoven,hproxy,7329,21.6
+45.74.31.46:6668,US,Eygelshoven,hproxy,1940,39.1
+45.74.31.47:12471,US,Eygelshoven,hproxy,18038,35.6
+45.74.31.42:5690,US,Eygelshoven,hproxy,8090,8.4
+45.74.31.41:16583,US,Eygelshoven,hproxy,10972,17.6
+45.74.31.47:5421,US,Eygelshoven,hproxy,22820,17.3
+45.74.31.42:8183,US,Eygelshoven,hproxy,10940,6.5
+45.74.31.46:8155,US,Eygelshoven,hproxy,8605,12.8
+45.74.31.42:16053,US,Eygelshoven,hproxy,8026,4.9
+116.104.251.199:1075,VN,Hanoi,ip-api,,
+45.74.31.40:11410,US,Eygelshoven,hproxy,3363,14.9
+45.74.31.46:7572,US,Eygelshoven,hproxy,6833,7.0
+116.104.251.199:1080,VN,Thanh Hoa,hproxy,2140,93.7
+45.74.31.46:17049,US,Eygelshoven,hproxy,9124,9.6
+45.74.31.40:7989,US,Eygelshoven,hproxy,5442,25.6
+45.74.31.40:14402,NL,Eygelshoven,ip-api,,
+45.74.31.40:7305,US,Eygelshoven,hproxy,6852,35.6
+45.74.31.41:10758,US,Eygelshoven,hproxy,1584,39.8
+45.74.31.40:12286,US,Eygelshoven,hproxy,13047,31.9
+45.74.31.40:11374,NL,Eygelshoven,ip-api,,
+45.74.31.41:10123,US,Eygelshoven,hproxy,7671,14.8
+39.104.16.201:8080,CN,Beijing,ip-api,,
+45.74.31.41:5583,NL,Eygelshoven,ip-api,,
+45.74.31.47:10238,US,Eygelshoven,hproxy,14529,37.7
+45.74.31.41:13455,US,Eygelshoven,hproxy,5049,17.4
+45.74.31.42:7845,US,Eygelshoven,hproxy,5744,11.0
+45.74.31.46:11138,US,Eygelshoven,hproxy,5408,18.5
+45.74.31.47:15587,US,Eygelshoven,hproxy,23680,36.3
+45.74.31.47:9187,US,Eygelshoven,hproxy,1393,13.8
+45.74.31.47:15495,US,Eygelshoven,hproxy,1092,14.9
+45.74.31.41:13356,US,Eygelshoven,hproxy,3472,27.2
+45.74.31.41:10420,US,Eygelshoven,hproxy,8023,30.0
+45.74.31.47:9467,NL,Eygelshoven,ip-api,,
+45.74.31.41:8686,US,Eygelshoven,hproxy,7906,29.4
+45.74.31.41:8160,US,Eygelshoven,hproxy,5592,11.0
+45.74.31.41:12968,US,Eygelshoven,hproxy,7164,53.2
+45.74.31.40:6926,US,Eygelshoven,hproxy,3815,14.6
+45.74.31.42:10801,NL,Eygelshoven,ip-api,,
+93.115.18.235:8008,NL,Dronten,ip-api,,
+45.74.31.46:6554,NL,Eygelshoven,ip-api,,
+45.74.31.40:12935,US,Eygelshoven,hproxy,4760,11.3
+45.74.31.41:7470,US,Eygelshoven,hproxy,4848,39.3
+45.74.31.40:13866,US,Eygelshoven,hproxy,4064,10.5
+45.74.31.40:13596,US,Eygelshoven,hproxy,15017,7.0
+45.74.31.40:9784,NL,Eygelshoven,ip-api,,
+94.19.74.39:1080,RU,St Petersburg,hproxy,5579,15.2
+45.74.31.40:6589,US,Eygelshoven,hproxy,7683,7.5
+45.74.31.46:4522,US,Eygelshoven,hproxy,8559,17.1
+45.74.31.42:15362,NL,Eygelshoven,ip-api,,
+45.74.31.46:7645,US,Eygelshoven,hproxy,7998,17.6
+45.74.31.40:10052,US,Eygelshoven,hproxy,12167,16.0
+45.74.31.46:4929,US,Eygelshoven,hproxy,7227,21.4
+45.74.31.42:10093,NL,Eygelshoven,ip-api,,
+45.74.31.41:13165,US,Eygelshoven,hproxy,11995,23.4
+45.74.31.42:5215,US,Eygelshoven,hproxy,10973,6.6
+45.74.31.47:15237,US,Eygelshoven,hproxy,4440,33.3
+45.74.31.47:9195,US,Eygelshoven,hproxy,6273,16.1
+45.74.31.47:16216,US,Eygelshoven,hproxy,8853,31.3
+45.74.31.47:14971,US,Eygelshoven,hproxy,11077,23.6
+8.220.136.174:8080,PH,Manila,ip-api,,
+94.183.170.105:1080,AE,Tallinn,hproxy,1574,78.3
+45.74.31.40:18755,US,Eygelshoven,hproxy,8748,5.7
+45.74.31.42:9021,NL,Eygelshoven,ip-api,,
+45.74.31.40:12402,US,Eygelshoven,hproxy,9511,13.1
+5.75.133.113:10808,DE,Nuremberg,hproxy,1378,58.5
+103.174.122.197:8199,ID,Sumedang,hproxy,7422,25.6
+45.74.31.47:8874,US,Eygelshoven,hproxy,4541,16.4
+45.74.31.42:11460,US,Eygelshoven,hproxy,12777,4.7
+45.74.31.41:4011,NL,Eygelshoven,ip-api,,
+45.74.31.41:8076,US,Eygelshoven,hproxy,6951,26.3
+45.74.31.42:8385,NL,Eygelshoven,ip-api,,
+45.74.31.42:13634,US,Eygelshoven,hproxy,8369,24.4
+45.74.31.42:7326,NL,Eygelshoven,ip-api,,
+45.74.31.41:13008,US,Eygelshoven,hproxy,4485,37.9
+192.229.85.39:33142,SG,Singapore,hproxy,8943,77.0
+45.74.31.42:19236,NL,Eygelshoven,ip-api,,
+45.74.31.41:9529,US,Eygelshoven,hproxy,7742,39.6
+45.74.31.40:13839,US,Eygelshoven,hproxy,7145,15.5
+45.74.31.40:9532,US,Eygelshoven,hproxy,5620,5.9
+31.57.28.179:4433,LV,Riga,hproxy,3709,21.2
+45.74.31.41:10815,US,Eygelshoven,hproxy,6274,15.7
+45.74.31.42:9358,US,Eygelshoven,hproxy,13167,11.7
+45.74.31.42:7188,NL,Eygelshoven,ip-api,,
+45.74.31.42:13602,US,Eygelshoven,hproxy,5782,11.1
+45.74.31.42:23968,US,Eygelshoven,hproxy,3416,3.1
+45.74.31.47:6448,NL,Eygelshoven,ip-api,,
+45.74.31.42:11386,US,Eygelshoven,hproxy,11049,6.7
+45.74.31.42:9950,NL,Eygelshoven,ip-api,,
+45.74.31.46:6205,US,Eygelshoven,hproxy,4384,26.7
+45.74.31.40:7133,NL,Eygelshoven,ip-api,,
+45.74.31.40:12923,US,Eygelshoven,hproxy,35691,8.2
+45.74.31.47:15532,US,Eygelshoven,hproxy,2677,13.8
+45.74.31.40:13828,US,Eygelshoven,hproxy,10884,12.7
+45.74.31.47:14909,US,Eygelshoven,hproxy,7973,7.1
+45.74.31.42:17230,NL,Eygelshoven,ip-api,,
+45.74.31.41:6173,US,Eygelshoven,hproxy,8982,11.5
+45.74.31.42:6045,NL,Eygelshoven,ip-api,,
+45.74.31.41:4064,US,Eygelshoven,hproxy,10400,13.4
+45.74.31.42:11062,US,Eygelshoven,hproxy,32674,13.2
+45.74.31.40:9150,US,Eygelshoven,hproxy,4171,11.3
+45.74.31.47:5990,NL,Eygelshoven,ip-api,,
+45.74.31.46:5091,US,Eygelshoven,hproxy,4728,11.2
+45.74.31.47:12194,NL,Eygelshoven,ip-api,,
+149.28.195.13:32768,US,Santa Clara,ip-api,,
+45.74.31.42:10870,NL,Eygelshoven,ip-api,,
+45.74.31.46:11707,US,Eygelshoven,hproxy,6264,10.1
+45.74.31.42:18580,NL,Eygelshoven,ip-api,,
+82.144.85.78:1080,RU,Moscow,hproxy,8617,15.3
+45.74.31.40:13423,US,Eygelshoven,hproxy,6771,29.9
+45.74.31.40:15708,US,Eygelshoven,hproxy,6807,24.1
+45.74.31.42:5654,NL,Eygelshoven,ip-api,,
+45.74.31.42:27686,US,Eygelshoven,hproxy,10460,6.9
+45.74.31.40:11797,US,Eygelshoven,hproxy,7243,22.7
+159.195.194.242:1080,DE,Karlsruhe,hproxy,10393,13.5
+45.74.31.47:4295,NL,Eygelshoven,ip-api,,
+45.74.31.42:4278,NL,Eygelshoven,ip-api,,
+45.74.31.41:4100,US,Eygelshoven,hproxy,19151,14.8
+45.74.31.47:4677,US,Eygelshoven,hproxy,4646,26.1
+67.205.161.254:9050,US,North Bergen,hproxy,1537,43.4
+45.74.31.42:7254,US,Eygelshoven,hproxy,4505,8.3
+45.74.31.42:17250,NL,Eygelshoven,ip-api,,
+45.74.31.47:15767,NL,Eygelshoven,ip-api,,
+45.74.31.42:17485,NL,Eygelshoven,ip-api,,
+45.74.31.40:9760,US,Eygelshoven,hproxy,9386,20.2
+45.74.31.42:13598,NL,Eygelshoven,ip-api,,
+45.74.31.40:11213,US,Eygelshoven,hproxy,10470,16.5
+45.74.31.47:11361,US,Eygelshoven,hproxy,11444,26.7
+45.74.31.47:16113,US,Eygelshoven,hproxy,3387,36.4
+45.74.31.42:11299,NL,Eygelshoven,ip-api,,
+45.74.31.42:13202,US,Eygelshoven,hproxy,9784,8.9
+45.74.31.41:12013,US,Eygelshoven,hproxy,9028,17.8
+45.74.31.47:11593,US,Eygelshoven,hproxy,766,10.5
+45.74.31.42:5148,US,Eygelshoven,hproxy,9004,7.4
+45.74.31.47:12795,NL,Eygelshoven,ip-api,,
+45.74.31.40:13345,US,Eygelshoven,hproxy,6073,20.6
+45.74.31.47:11271,US,Eygelshoven,hproxy,3175,19.3
+45.74.31.47:11656,US,Eygelshoven,hproxy,13125,18.1
+160.22.200.60:69,ID,Cikampek,hproxy,5121,22.9
+149.104.24.86:40001,HK,,hproxy,12897,46.1
+45.74.31.47:11918,US,Eygelshoven,hproxy,5217,18.2
+81.90.25.129:1080,DE,Frankfurt am Main,hproxy,1435,60.9
+45.74.31.47:6269,US,Eygelshoven,hproxy,1705,27.8
+45.74.31.40:11572,US,Eygelshoven,hproxy,6266,16.3
+45.74.31.47:11699,NL,Eygelshoven,ip-api,,
+45.74.31.47:12000,US,Eygelshoven,hproxy,6685,16.5
+45.74.31.42:10859,NL,Eygelshoven,ip-api,,
+45.74.31.41:8426,US,Eygelshoven,hproxy,5105,30.8
+45.74.31.40:12482,US,Eygelshoven,hproxy,9815,12.6
+45.74.31.40:11197,US,Eygelshoven,hproxy,5527,11.3
+45.74.31.40:11078,US,Eygelshoven,hproxy,2542,20.8
+45.74.31.41:12173,US,Eygelshoven,hproxy,9815,25.1
+45.74.31.42:13974,NL,Eygelshoven,ip-api,,
+45.74.31.42:27421,US,Eygelshoven,hproxy,5747,16.1
+45.74.31.47:11714,US,Eygelshoven,hproxy,3666,18.4
+45.74.31.42:14425,NL,Eygelshoven,ip-api,,
+45.74.31.40:14869,US,Eygelshoven,hproxy,13322,28.3
+45.74.31.40:7310,NL,Eygelshoven,ip-api,,
+45.74.31.47:10443,US,Eygelshoven,hproxy,5092,27.3
+45.74.31.42:14111,NL,Eygelshoven,ip-api,,
+45.74.31.42:15790,US,Eygelshoven,hproxy,8319,16.4
+45.74.31.40:7645,US,Eygelshoven,hproxy,8206,24.7
+45.74.31.46:6575,US,Eygelshoven,hproxy,4580,10.2
+45.74.31.42:12394,US,Eygelshoven,hproxy,9929,12.1
+45.74.31.42:5593,US,Eygelshoven,hproxy,5800,7.6
+45.74.31.41:4761,NL,Eygelshoven,ip-api,,
+45.74.31.40:10960,US,Eygelshoven,hproxy,8440,13.4
+45.74.31.46:6957,US,Eygelshoven,hproxy,3573,21.5
+45.74.31.41:8799,US,Eygelshoven,hproxy,4417,16.0
+78.109.137.53:1080,RU,Perm,hproxy,1673,33.8
+45.74.31.41:6676,US,Eygelshoven,hproxy,7414,35.2
+45.74.31.40:16866,US,Eygelshoven,hproxy,11020,12.2
+45.74.31.40:10802,US,Eygelshoven,hproxy,7908,12.1
+45.74.31.40:10379,US,Eygelshoven,hproxy,7785,16.9
+45.74.31.40:10843,US,Eygelshoven,hproxy,6006,12.6
+120.133.82.62:44236,CN,Chaowai,hproxy,35828,21.0
+45.74.31.40:12173,US,Eygelshoven,hproxy,9146,8.4
+45.74.31.46:6552,US,Eygelshoven,hproxy,2280,12.3
+45.74.31.47:11703,NL,Eygelshoven,ip-api,,
+45.74.31.47:11685,US,Eygelshoven,hproxy,15302,12.3
+45.74.31.40:7936,US,Eygelshoven,hproxy,3781,13.5
+45.74.31.40:11062,US,Eygelshoven,hproxy,6906,8.7
+138.3.218.141:54261,JP,Inzai,hproxy,79096,25.1
+45.74.31.41:5679,US,Eygelshoven,hproxy,6509,8.2
+45.74.31.47:11735,US,Eygelshoven,hproxy,2712,29.6
+45.74.31.40:9797,US,Eygelshoven,hproxy,2748,11.6
+45.74.31.41:7699,US,Eygelshoven,hproxy,1374,27.0
+45.74.31.42:17733,US,Eygelshoven,hproxy,11390,7.7
+45.74.31.47:11427,US,Eygelshoven,hproxy,5036,28.6
+45.74.31.47:7325,US,Eygelshoven,hproxy,5320,16.4
+45.74.31.47:15557,US,Eygelshoven,hproxy,2464,28.3
+45.74.31.47:11732,US,Eygelshoven,hproxy,9092,15.5
+45.74.31.47:14415,US,Eygelshoven,hproxy,10176,34.8
+45.74.31.47:14141,US,Eygelshoven,hproxy,6313,21.1
+45.74.31.42:5385,US,Eygelshoven,hproxy,1036,5.6
+103.151.74.5:2025,BD,,hproxy,5927,11.3
+138.199.25.13:3907,SG,Singapore,ip-api,,
+118.179.155.202:9090,BD,Dhaka,hproxy,4228,24.2
+45.74.31.46:13560,NL,Eygelshoven,ip-api,,
+45.74.31.40:5212,US,Eygelshoven,hproxy,5214,8.1
+45.74.31.47:10160,US,Eygelshoven,hproxy,2801,17.0
+45.74.31.47:11840,US,Eygelshoven,hproxy,4902,32.2
+45.74.31.46:9642,US,Eygelshoven,hproxy,12047,22.8
+45.74.31.41:8838,US,Eygelshoven,hproxy,10301,12.2
+45.74.31.42:6323,NL,Eygelshoven,ip-api,,
+66.215.197.108:1080,US,Monterey Park,hproxy,828,21.5
+198.199.86.11:1080,US,North Bergen,hproxy,328,90.6
+120.133.82.62:44050,CN,Chaowai,hproxy,5335,15.1
+45.74.31.42:16517,US,Eygelshoven,hproxy,9118,17.1
+45.74.31.46:4344,US,Eygelshoven,hproxy,10107,11.6
+45.74.31.46:5049,US,Eygelshoven,hproxy,16878,17.5
+45.74.31.46:4046,US,Eygelshoven,hproxy,6386,15.7
+103.88.234.239:40005,MX,Mexico City,hproxy,399,86.6
+45.74.31.47:9437,US,Eygelshoven,hproxy,4007,25.2
+45.74.31.41:22032,NL,Eygelshoven,ip-api,,
+193.23.200.117:1085,SE,Stockholm,hproxy,8585,13.8
+45.74.31.47:15186,US,Eygelshoven,hproxy,7702,19.4
+45.74.31.41:7779,US,Eygelshoven,hproxy,2202,11.1
+45.74.31.42:15423,US,Eygelshoven,hproxy,3788,9.1
+45.74.31.47:6261,US,Eygelshoven,hproxy,5776,27.0
+45.74.31.41:6343,US,Eygelshoven,hproxy,5926,23.6
+45.74.31.46:4260,US,Eygelshoven,hproxy,9408,25.3
+45.74.31.47:23006,US,Eygelshoven,hproxy,6824,9.8
+45.74.31.40:11605,US,Eygelshoven,hproxy,5675,9.9
+45.74.31.41:6331,NL,Eygelshoven,ip-api,,
+89.22.229.195:1080,SE,Stockholm,hproxy,836,17.2
+45.74.31.47:12032,US,Eygelshoven,hproxy,5338,33.1
+45.74.31.41:11552,US,Eygelshoven,hproxy,6944,22.1
+45.74.31.41:13282,US,Eygelshoven,hproxy,3283,12.4
+45.74.31.41:9963,US,Eygelshoven,hproxy,2009,23.4
+45.74.31.46:4055,US,Eygelshoven,hproxy,9694,10.0
+45.74.31.46:8078,US,Eygelshoven,hproxy,5807,8.4
+45.74.31.41:4263,US,Eygelshoven,hproxy,6200,18.6
+45.74.31.41:6565,US,Eygelshoven,hproxy,7124,17.7
+45.74.31.40:7059,NL,Eygelshoven,ip-api,,
+45.74.31.42:31696,NL,Eygelshoven,ip-api,,
+45.74.31.41:7133,US,Eygelshoven,hproxy,8281,19.6
+45.74.31.47:11648,US,Eygelshoven,hproxy,5507,25.0
+45.74.31.41:11481,US,Eygelshoven,hproxy,5742,13.6
+45.74.31.41:7396,US,Eygelshoven,hproxy,3345,15.9
+45.74.31.47:11617,US,Eygelshoven,hproxy,6225,29.0
+120.133.82.62:44089,CN,Chaowai,hproxy,8467,20.2
+45.74.31.41:10579,US,Eygelshoven,hproxy,6375,8.6
+45.74.31.40:7583,US,Eygelshoven,hproxy,9640,15.3
+45.74.31.40:11149,US,Eygelshoven,hproxy,7830,15.1
+49.12.188.170:3001,DE,Falkenstein,hproxy,2958,14.6
+45.74.31.46:6615,US,Eygelshoven,hproxy,7459,35.9
+45.74.31.41:8123,NL,Eygelshoven,ip-api,,
+45.74.31.47:6466,US,Eygelshoven,hproxy,8835,17.0
+45.74.31.40:9913,NL,Eygelshoven,ip-api,,
+120.133.82.62:44243,CN,Chaowai,hproxy,15164,18.1
+45.74.31.41:6353,US,Eygelshoven,hproxy,5488,14.2
+45.74.31.46:13010,US,Eygelshoven,hproxy,8446,12.3
+116.104.251.199:1088,VN,Hanoi,ip-api,,
+45.74.31.41:9369,US,Eygelshoven,hproxy,11250,26.4
+45.74.31.42:20154,US,Eygelshoven,hproxy,7284,9.1
+45.74.31.47:9427,US,Eygelshoven,hproxy,5076,9.8
+45.74.31.40:11823,US,Eygelshoven,hproxy,9486,7.7
+45.74.31.47:8147,US,Eygelshoven,hproxy,9530,23.6
+45.74.31.40:10115,NL,Eygelshoven,ip-api,,
+45.74.31.41:5915,US,Eygelshoven,hproxy,7889,6.0
+45.74.31.42:8293,NL,Eygelshoven,ip-api,,
+45.74.31.41:20046,US,Eygelshoven,hproxy,9436,5.5
+45.74.31.40:12672,NL,Eygelshoven,ip-api,,
+45.74.31.47:4988,US,Eygelshoven,hproxy,4889,9.0
+45.74.31.46:5798,NL,Eygelshoven,ip-api,,
+45.74.31.41:12976,NL,Eygelshoven,ip-api,,
+45.74.31.40:4866,US,Eygelshoven,hproxy,2803,11.0
+45.74.31.47:7284,US,Eygelshoven,hproxy,9171,11.3
+45.74.31.40:14549,US,Eygelshoven,hproxy,1284,17.0
+45.74.31.41:9912,US,Eygelshoven,hproxy,6768,25.8
+45.74.31.47:11810,US,Eygelshoven,hproxy,10400,15.1
+45.74.31.46:6742,US,Eygelshoven,hproxy,10051,8.7
+45.74.31.47:11158,US,Eygelshoven,hproxy,13446,25.8
+45.74.31.46:9149,US,Eygelshoven,hproxy,6755,27.8
+45.74.31.40:17668,US,Eygelshoven,hproxy,6626,22.3
+185.196.61.251:1080,CA,Toronto,hproxy,7188,17.4
+45.74.31.41:7701,US,Eygelshoven,hproxy,9174,15.1
+45.74.31.41:5461,NL,Eygelshoven,ip-api,,
+45.74.31.40:10578,US,Eygelshoven,hproxy,9871,12.6
+45.74.31.42:5309,NL,Eygelshoven,ip-api,,
+45.74.31.41:8643,US,Eygelshoven,hproxy,5051,27.2
+45.74.31.41:9182,US,Eygelshoven,hproxy,6463,14.4
+45.74.31.41:10348,US,Eygelshoven,hproxy,7436,24.7
+45.74.31.40:11530,US,Eygelshoven,hproxy,6538,7.3
+5.75.133.113:10811,DE,Nuremberg,hproxy,6234,70.6
+45.74.31.41:8942,US,Eygelshoven,hproxy,2658,16.3
+120.133.82.62:44138,CN,Chaowai,hproxy,16533,20.5
+45.74.31.41:7256,US,Eygelshoven,hproxy,3842,23.6
+45.74.31.40:10492,US,Eygelshoven,hproxy,8360,11.1
+45.74.31.41:7450,US,Eygelshoven,hproxy,5567,30.7
+45.74.31.47:11775,US,Eygelshoven,hproxy,2451,21.3
+45.74.31.41:6511,US,Eygelshoven,hproxy,4682,32.2
+45.74.31.47:11581,US,Eygelshoven,hproxy,5473,13.8
+45.74.31.47:11621,US,Eygelshoven,hproxy,2927,21.6
+31.47.103.209:1080,CZ,Rožnov pod Radhoštěm,ip-api,,
+45.74.31.41:4546,US,Eygelshoven,hproxy,8955,13.1
+103.76.149.140:1080,ID,Jakarta,hproxy,7291,16.8
+45.74.31.41:5672,US,Eygelshoven,hproxy,3058,16.9
+45.74.31.41:7180,US,Eygelshoven,hproxy,7461,20.2
+45.74.31.41:7963,US,Eygelshoven,hproxy,6125,16.0
+91.90.25.66:1080,SE,Falköping,ip-api,,
+45.74.31.46:6591,US,Eygelshoven,hproxy,7963,17.8
+45.74.31.47:16656,US,Eygelshoven,hproxy,12979,22.5
+45.74.31.42:6432,NL,Eygelshoven,ip-api,,
+45.74.31.41:7413,US,Eygelshoven,hproxy,10993,33.2
+45.74.31.42:28476,US,Eygelshoven,hproxy,6571,5.0
+45.74.31.41:7767,US,Eygelshoven,hproxy,2536,24.8
+45.74.31.47:11423,US,Eygelshoven,hproxy,7790,15.4
+45.74.31.41:5786,US,Eygelshoven,hproxy,4455,34.3
+45.74.31.47:11779,US,Eygelshoven,hproxy,3445,28.2
+45.74.31.47:11381,US,Eygelshoven,hproxy,11337,23.0
+45.74.31.42:9395,US,Eygelshoven,hproxy,4139,4.9
+45.74.31.41:7406,US,Eygelshoven,hproxy,5037,32.7
+45.74.31.40:9043,US,Eygelshoven,hproxy,5438,12.7
+45.74.31.46:5440,US,Eygelshoven,hproxy,3485,12.9
+45.74.31.41:6234,US,Eygelshoven,hproxy,10726,32.7
+45.74.31.41:10121,US,Eygelshoven,hproxy,9372,35.2
+45.74.31.41:5332,US,Eygelshoven,hproxy,4134,7.3
+45.74.31.47:13402,US,Eygelshoven,hproxy,5293,26.2
+45.74.31.47:12451,US,Eygelshoven,hproxy,5489,27.0
+45.74.31.42:17677,NL,Eygelshoven,ip-api,,
+45.74.31.41:8736,US,Eygelshoven,hproxy,8762,15.1
+45.74.31.41:16303,NL,Eygelshoven,ip-api,,
+45.74.31.40:9588,US,Eygelshoven,hproxy,6662,16.1
+45.74.31.40:13862,US,Eygelshoven,hproxy,2180,7.3
+45.74.31.40:8202,NL,Eygelshoven,ip-api,,
+45.74.31.41:10366,US,Eygelshoven,hproxy,3786,16.6
+45.74.31.40:11293,NL,Eygelshoven,ip-api,,
+45.74.31.41:8894,US,Eygelshoven,hproxy,7192,16.9
+45.74.31.41:5163,NL,Eygelshoven,ip-api,,
+45.74.31.46:7979,US,Eygelshoven,hproxy,6548,31.1
+45.74.31.41:5926,US,Eygelshoven,hproxy,7870,22.7
+45.74.31.47:16263,US,Eygelshoven,hproxy,13160,41.7
+45.74.31.40:16108,US,Eygelshoven,hproxy,8010,31.1
+45.74.31.42:16761,US,Eygelshoven,hproxy,4805,35.5
+45.74.31.40:11544,US,Eygelshoven,hproxy,4932,21.5
+45.74.31.41:8577,US,Eygelshoven,hproxy,3595,8.4
+45.74.31.47:12424,US,Eygelshoven,hproxy,11265,11.6
+45.74.31.47:13649,US,Eygelshoven,hproxy,9715,28.7
+45.74.31.46:9390,US,Eygelshoven,hproxy,6369,12.9
+45.74.31.46:11720,US,Eygelshoven,hproxy,1242,12.9
+45.74.31.40:10301,US,Eygelshoven,hproxy,5953,11.4
+45.74.31.41:7833,US,Eygelshoven,hproxy,8185,20.9
+45.74.31.40:11477,US,Eygelshoven,hproxy,3787,7.9
+45.74.31.40:9711,US,Eygelshoven,hproxy,3081,18.2
+45.74.31.41:4412,US,Eygelshoven,hproxy,3477,9.5
+45.74.31.41:4243,US,Eygelshoven,hproxy,9732,11.5
+45.74.31.47:7308,US,Eygelshoven,hproxy,4839,12.5
+45.74.31.40:9716,US,Eygelshoven,hproxy,4785,13.6
+45.74.31.40:11807,NL,Eygelshoven,ip-api,,
+45.74.31.40:11438,NL,Eygelshoven,ip-api,,
+45.74.31.41:8848,US,Eygelshoven,hproxy,4696,23.0
+45.74.31.41:12308,US,Eygelshoven,hproxy,5085,17.4
+45.74.31.47:11811,US,Eygelshoven,hproxy,5782,28.8
+45.74.31.40:6579,US,Eygelshoven,hproxy,4223,10.2
+45.74.31.47:15131,US,Eygelshoven,hproxy,4998,18.4
+45.74.31.47:12794,US,Eygelshoven,hproxy,10626,25.8
+193.43.104.82:1080,DE,Limburg,ip-api,,
+45.74.31.47:9159,US,Eygelshoven,hproxy,8179,14.1
+45.74.31.47:9780,US,Eygelshoven,hproxy,2548,23.7
+45.74.31.41:9329,US,Eygelshoven,hproxy,8224,38.5
+45.74.31.41:15971,NL,Eygelshoven,ip-api,,
+45.74.31.47:11571,US,Eygelshoven,hproxy,7315,25.7
+8.219.229.53:84,SG,Singapore,ip-api,,
+157.90.113.23:9052,DE,Nuremberg,hproxy,1795,53.2
+45.74.31.47:10176,US,Eygelshoven,hproxy,5836,36.7
+45.74.31.47:6423,US,Eygelshoven,hproxy,7449,6.5
+45.74.31.41:13419,US,Eygelshoven,hproxy,5985,25.3
+45.74.31.42:7182,NL,Eygelshoven,ip-api,,
+129.158.48.4:9050,US,Ashburn,hproxy,8281,4.2
+45.74.31.41:7196,US,Eygelshoven,hproxy,14983,37.0
+45.74.31.41:6658,NL,Eygelshoven,ip-api,,
+45.74.31.41:5191,US,Eygelshoven,hproxy,6708,33.3
+45.74.31.41:7530,US,Eygelshoven,hproxy,9280,21.3
+45.74.31.41:7601,NL,Eygelshoven,ip-api,,
+45.74.31.40:4026,US,Eygelshoven,hproxy,7089,11.4
+45.74.31.42:17318,NL,Eygelshoven,ip-api,,
+45.74.31.42:14523,US,Eygelshoven,hproxy,19071,6.6
+45.74.31.42:7382,NL,Eygelshoven,ip-api,,
+45.74.31.42:8055,NL,Eygelshoven,ip-api,,
+45.74.31.47:16741,NL,Eygelshoven,ip-api,,
+45.74.31.47:11758,US,Eygelshoven,hproxy,12504,16.9
+45.74.31.40:9880,NL,Eygelshoven,ip-api,,
+45.74.31.47:11832,US,Eygelshoven,hproxy,4084,34.4
+43.165.133.188:9050,JP,Tokyo,hproxy,2245,12.4
+45.74.31.41:6196,US,Eygelshoven,hproxy,3962,23.2
+45.74.31.41:8112,US,Eygelshoven,hproxy,8178,54.4
+8.130.71.75:8119,CN,Beijing,ip-api,,
+45.74.31.47:11570,US,Eygelshoven,hproxy,2454,34.9
+45.74.31.41:4007,US,Eygelshoven,hproxy,7189,14.9
+45.74.31.40:10303,US,Eygelshoven,hproxy,8129,22.2
+45.74.31.40:4541,US,Eygelshoven,hproxy,9472,11.3
+45.74.31.41:10086,NL,Eygelshoven,ip-api,,
+45.74.31.41:13228,US,Eygelshoven,hproxy,767,27.3
+45.74.31.47:10251,US,Eygelshoven,hproxy,3743,18.1
+45.74.31.42:9584,NL,Eygelshoven,ip-api,,
+45.74.31.40:9934,US,Eygelshoven,hproxy,4242,13.6
+45.74.31.40:11394,NL,Eygelshoven,ip-api,,
+45.74.31.42:8110,NL,Eygelshoven,ip-api,,
+45.74.31.47:6492,NL,Eygelshoven,ip-api,,
+45.74.31.47:11947,US,Eygelshoven,hproxy,7287,8.5
+45.74.31.40:22320,US,Eygelshoven,hproxy,6606,12.5
+45.74.31.42:14561,NL,Eygelshoven,ip-api,,
+45.74.31.42:10347,NL,Eygelshoven,ip-api,,
+45.74.31.47:10054,US,Eygelshoven,hproxy,3527,33.2
+45.74.31.41:20418,US,Eygelshoven,hproxy,4882,28.4
+45.74.31.40:8975,US,Eygelshoven,hproxy,9868,33.7
+45.74.31.40:4151,US,Eygelshoven,hproxy,10195,17.5
+94.19.235.77:1080,RU,St Petersburg,hproxy,3266,10.0
+45.74.31.47:7444,US,Eygelshoven,hproxy,2039,18.5
+45.74.31.40:8427,NL,Eygelshoven,ip-api,,
+45.74.31.47:8808,US,Eygelshoven,hproxy,2529,17.4
+45.74.31.46:6464,US,Eygelshoven,hproxy,6863,20.4
+45.74.31.47:8118,US,Eygelshoven,hproxy,8595,9.6
+37.193.218.66:1080,RU,Novosibirsk,hproxy,4503,15.7
+45.74.31.40:12805,NL,Eygelshoven,ip-api,,
+45.74.31.42:4047,US,Eygelshoven,hproxy,4465,7.5
+65.21.252.66:10809,FI,Helsinki,hproxy,8789,26.5
+45.74.31.47:5166,US,Eygelshoven,hproxy,6358,17.6
+194.186.5.21:1080,RU,Moscow,hproxy,9923,17.7
+45.74.31.41:8039,US,Eygelshoven,hproxy,10487,14.8
+45.74.31.42:15377,NL,Eygelshoven,ip-api,,
+45.74.31.41:5421,US,Eygelshoven,hproxy,3344,8.8
+45.74.31.40:7995,NL,Eygelshoven,ip-api,,
+45.74.31.41:10877,US,Eygelshoven,hproxy,5199,13.8
+45.74.31.42:8217,NL,Eygelshoven,ip-api,,
+45.74.31.47:5105,NL,Eygelshoven,ip-api,,
+45.74.31.47:11872,US,Eygelshoven,hproxy,10092,16.7
+45.74.31.41:7706,US,Eygelshoven,hproxy,6209,27.7
+45.74.31.47:11421,US,Eygelshoven,hproxy,20593,18.9
+45.74.31.41:6222,US,Eygelshoven,hproxy,5501,34.6
+45.74.31.40:5925,US,Eygelshoven,hproxy,5302,17.7
+45.74.31.41:6933,US,Eygelshoven,hproxy,2112,16.8
+45.74.31.47:12098,US,Eygelshoven,hproxy,5966,11.7
+45.74.31.41:6340,US,Eygelshoven,hproxy,3983,26.3
+45.74.31.41:5991,US,Eygelshoven,hproxy,12370,5.8
+45.74.31.41:7787,US,Eygelshoven,hproxy,7580,37.1
+45.74.31.41:6707,US,Eygelshoven,hproxy,6739,18.6
+45.74.31.41:7719,US,Eygelshoven,hproxy,6895,19.5
+45.74.31.42:16570,US,Eygelshoven,hproxy,5577,18.4
+45.74.31.41:8748,US,Eygelshoven,hproxy,1220,7.0
+45.74.31.42:11283,US,Eygelshoven,hproxy,10715,14.8
+121.133.16.56:1080,KR,Songpa-gu,hproxy,7768,34.6
+45.74.31.40:7669,US,Eygelshoven,hproxy,2222,6.5
+45.74.31.41:6306,US,Eygelshoven,hproxy,3679,22.8
+45.74.31.47:9983,US,Eygelshoven,hproxy,4662,25.8
+45.74.31.41:7134,US,Eygelshoven,hproxy,8406,14.6
+45.74.31.47:10482,US,Eygelshoven,hproxy,7563,18.3
+45.74.31.40:4117,US,Eygelshoven,hproxy,13104,8.3
+45.74.31.40:7633,US,Eygelshoven,hproxy,2060,18.4
+45.74.31.41:8971,US,Eygelshoven,hproxy,4476,25.3
+45.74.31.47:11764,US,Eygelshoven,hproxy,4138,15.3
+45.74.31.42:15648,NL,Eygelshoven,ip-api,,
+45.74.31.40:11516,US,Eygelshoven,hproxy,5894,13.4
+45.74.31.41:4386,US,Eygelshoven,hproxy,3942,17.4
+45.74.31.41:12669,US,Eygelshoven,hproxy,19612,30.8
+45.74.31.47:6188,US,Eygelshoven,hproxy,3673,2.0
+45.74.31.47:5334,NL,Eygelshoven,ip-api,,
+45.74.31.47:11371,US,Eygelshoven,hproxy,9066,23.6
+45.74.31.46:6472,US,Eygelshoven,hproxy,2618,16.8
+45.74.31.40:11705,US,Eygelshoven,hproxy,5455,12.6
+45.74.31.41:8276,US,Eygelshoven,hproxy,3900,17.9
+45.74.31.47:10698,US,Eygelshoven,hproxy,8646,27.6
+45.74.31.47:11964,US,Eygelshoven,hproxy,9833,15.3
+45.74.31.41:6986,US,Eygelshoven,hproxy,5384,22.4
+103.80.86.52:1080,NL,Dronten,hproxy,7789,18.4
+45.74.31.41:8498,US,Eygelshoven,hproxy,10269,31.5
+45.74.31.47:16559,US,Eygelshoven,hproxy,8844,26.6
+45.74.31.41:12367,US,Eygelshoven,hproxy,3917,24.1
+45.74.31.41:8693,US,Eygelshoven,hproxy,3908,26.5
+45.74.31.40:10936,US,Eygelshoven,hproxy,6935,10.6
+45.74.31.46:7409,NL,Eygelshoven,ip-api,,
+45.74.31.40:9816,US,Eygelshoven,hproxy,6082,13.4
+45.74.31.40:15779,US,Eygelshoven,hproxy,7253,15.1
+45.74.31.41:8953,US,Eygelshoven,hproxy,11897,18.6
+45.74.31.42:4132,US,Eygelshoven,hproxy,6382,10.1
+45.74.31.40:8869,US,Eygelshoven,hproxy,5338,12.8
+45.74.31.41:8990,US,Eygelshoven,hproxy,2311,14.0
+45.74.31.42:6017,NL,Eygelshoven,ip-api,,
+51.75.68.184:9050,DE,Limburg an der Lahn,ip-api,,
+45.74.31.40:10286,US,Eygelshoven,hproxy,1650,12.5
+45.74.31.46:5417,US,Eygelshoven,hproxy,14603,24.0
+45.74.31.42:4112,US,Eygelshoven,hproxy,12050,4.8
+178.215.236.16:1080,DE,Frankfurt am Main,hproxy,2074,15.8
+45.74.31.40:10976,US,Eygelshoven,hproxy,9432,10.5
+45.74.31.41:8493,US,Eygelshoven,hproxy,9746,21.9
+194.182.187.78:1080,AT,Vienna,hproxy,2525,22.3
+45.74.31.41:4038,US,Eygelshoven,hproxy,4234,14.4
+45.74.31.41:10103,US,Eygelshoven,hproxy,7998,15.9
+45.74.31.40:15955,US,Eygelshoven,hproxy,5570,19.5
+45.74.31.47:10820,NL,Eygelshoven,ip-api,,
+45.74.31.41:10076,NL,Eygelshoven,ip-api,,
+45.74.31.46:4512,US,Eygelshoven,hproxy,7884,23.2
+45.74.31.42:40091,NL,Eygelshoven,ip-api,,
+45.74.31.41:9020,US,Eygelshoven,hproxy,9574,32.4
+45.74.31.47:17243,US,Eygelshoven,hproxy,2461,18.4
+45.74.31.47:9636,US,Eygelshoven,hproxy,6650,9.3
+45.74.31.46:17371,US,Eygelshoven,hproxy,11184,23.4
+45.74.31.41:13952,US,Eygelshoven,hproxy,4773,24.3
+45.74.31.47:5340,NL,Eygelshoven,ip-api,,
+45.74.31.42:4313,NL,Eygelshoven,ip-api,,
+45.74.31.46:10154,US,Eygelshoven,hproxy,9544,25.4
+43.130.38.45:51029,US,Santa Clara,hproxy,9510,33.5
+45.74.31.41:14945,US,Eygelshoven,hproxy,5619,11.6
+45.74.31.42:8556,NL,Eygelshoven,ip-api,,
+45.74.31.42:4034,NL,Eygelshoven,ip-api,,
+45.74.31.47:15765,US,Eygelshoven,hproxy,9712,10.5
+45.74.31.47:4126,US,Eygelshoven,hproxy,3888,12.2
+45.74.31.47:15789,US,Eygelshoven,hproxy,5056,31.9
+45.74.31.47:5814,NL,Eygelshoven,ip-api,,
+45.74.31.47:22689,NL,Eygelshoven,ip-api,,
+45.74.31.41:8444,US,Eygelshoven,hproxy,5510,13.4
+45.74.31.41:11363,NL,Eygelshoven,ip-api,,
+45.74.31.47:10152,US,Eygelshoven,hproxy,10300,19.0
+45.74.31.40:11280,US,Eygelshoven,hproxy,1542,9.3
+45.74.31.40:9734,US,Eygelshoven,hproxy,3556,9.5
+89.110.98.72:9050,RU,Moscow,ip-api,,
+45.74.31.42:12567,NL,Eygelshoven,ip-api,,
+45.74.31.40:9527,US,Eygelshoven,hproxy,5560,15.2
+45.74.31.42:4089,US,Eygelshoven,hproxy,6252,8.0
+45.74.31.47:15305,US,Eygelshoven,hproxy,2835,7.2
+45.74.31.47:12777,US,Eygelshoven,hproxy,4126,14.9
+45.74.31.47:5192,NL,Eygelshoven,ip-api,,
+45.74.31.42:15059,NL,Eygelshoven,ip-api,,
+45.74.31.47:11207,US,Eygelshoven,hproxy,2257,19.3
+45.74.31.47:11225,US,Eygelshoven,hproxy,997,10.5
+45.74.31.40:14405,NL,Eygelshoven,ip-api,,
+45.74.31.41:11500,US,Eygelshoven,hproxy,4169,24.4
+45.74.31.41:8705,US,Eygelshoven,hproxy,6935,16.8
+45.74.31.47:11332,US,Eygelshoven,hproxy,2340,36.3
+45.74.31.47:11491,US,Eygelshoven,hproxy,4659,25.6
+45.74.31.46:4085,US,Eygelshoven,hproxy,6729,25.3
+45.74.31.42:26503,US,Eygelshoven,hproxy,6834,6.8
+45.74.31.41:8293,US,Eygelshoven,hproxy,6567,14.6
+45.74.31.47:11368,US,Eygelshoven,hproxy,3687,20.6
+45.74.31.47:9393,US,Eygelshoven,hproxy,4859,22.7
+45.74.31.47:10142,US,Eygelshoven,hproxy,6069,9.5
+45.74.31.41:7984,US,Eygelshoven,hproxy,4739,15.7
+45.74.31.41:7638,US,Eygelshoven,hproxy,5565,28.3
+45.74.31.42:14587,US,Eygelshoven,hproxy,2741,9.2
+45.74.31.47:11143,US,Eygelshoven,hproxy,4933,21.3
+45.74.31.41:10708,US,Eygelshoven,hproxy,8017,25.8
+45.74.31.41:6972,US,Eygelshoven,hproxy,1281,20.2
+45.74.31.41:11487,US,Eygelshoven,hproxy,7298,21.8
+45.74.31.42:15258,NL,Eygelshoven,ip-api,,
+45.74.31.47:11909,US,Eygelshoven,hproxy,970,9.9
+45.74.31.47:11167,US,Eygelshoven,hproxy,5055,26.7
+45.74.31.47:11610,US,Eygelshoven,hproxy,4869,8.5
+45.74.31.47:11952,US,Eygelshoven,hproxy,5347,9.8
+45.74.31.40:10620,US,Eygelshoven,hproxy,3282,7.1
+45.74.31.40:11766,NL,Eygelshoven,ip-api,,
+45.74.31.47:10904,US,Eygelshoven,hproxy,6637,26.8
+45.74.31.47:7293,US,Eygelshoven,hproxy,4202,10.3
+45.74.31.41:5898,NL,Eygelshoven,ip-api,,
+45.74.31.47:5750,NL,Eygelshoven,ip-api,,
+45.74.31.40:4099,NL,Eygelshoven,ip-api,,
+144.91.82.219:9050,FR,Lauterbourg,hproxy,7348,6.8
+45.74.31.41:8658,US,Eygelshoven,hproxy,9176,18.8
+45.74.31.40:9488,US,Eygelshoven,hproxy,21434,4.9
+45.74.31.40:8417,US,Eygelshoven,hproxy,9179,25.3
+45.74.31.47:13762,US,Eygelshoven,hproxy,5708,34.0
+45.74.31.47:9013,NL,Eygelshoven,ip-api,,
+45.74.31.47:6945,NL,Eygelshoven,ip-api,,
+45.74.31.41:9072,US,Eygelshoven,hproxy,8905,19.0
+45.74.31.47:7038,NL,Eygelshoven,ip-api,,
+45.74.31.40:12871,US,Eygelshoven,hproxy,7574,5.7
+45.74.31.47:6312,US,Eygelshoven,hproxy,4230,4.7
+45.74.31.47:22935,US,Eygelshoven,hproxy,4621,12.8
+45.74.31.42:9560,US,Eygelshoven,hproxy,4586,7.1
+95.163.85.73:1080,RU,Moscow,hproxy,1595,12.8
+45.74.31.47:7927,US,Eygelshoven,hproxy,6501,19.1
+45.74.31.47:7679,US,Eygelshoven,hproxy,9987,13.7
+45.74.31.47:9497,US,Eygelshoven,hproxy,6262,15.5
+182.16.30.131:1080,HK,Hong Kong,hproxy,1867,59.0
+45.74.31.41:12948,US,Eygelshoven,hproxy,3827,25.8
+45.74.31.47:9432,US,Eygelshoven,hproxy,8274,21.4
+45.74.31.47:11262,US,Eygelshoven,hproxy,2460,32.2
+45.74.31.40:11189,US,Eygelshoven,hproxy,53959,14.1
+45.74.31.47:9725,US,Eygelshoven,hproxy,28958,24.1
+45.74.31.40:11771,US,Eygelshoven,hproxy,12452,20.5
+45.74.31.46:14251,NL,Eygelshoven,ip-api,,
+45.74.31.41:8852,US,Eygelshoven,hproxy,5962,25.6
+45.74.31.46:4312,US,Eygelshoven,hproxy,9245,16.0
+45.74.31.41:12722,US,Eygelshoven,hproxy,2747,20.5
+45.74.31.47:11765,US,Eygelshoven,hproxy,7328,19.1
+45.74.31.40:5690,US,Eygelshoven,hproxy,8718,23.3
+45.74.31.40:7894,US,Eygelshoven,hproxy,6636,17.8
+45.74.31.47:11358,US,Eygelshoven,hproxy,2714,12.8
+45.74.31.40:7455,NL,Eygelshoven,ip-api,,
+45.74.31.40:11255,US,Eygelshoven,hproxy,10524,6.9
+45.74.31.42:7409,NL,Eygelshoven,ip-api,,
+45.74.31.41:10617,NL,Eygelshoven,ip-api,,
+159.194.248.158:1080,RU,St Petersburg,ip-api,,
+45.74.31.40:11627,US,Eygelshoven,hproxy,14122,7.9
+94.156.114.45:1080,DE,Frankfurt am Main,hproxy,764,19.1
+45.74.31.42:4050,NL,Eygelshoven,ip-api,,
+45.74.31.41:7213,NL,Eygelshoven,ip-api,,
+45.74.31.41:29037,NL,Eygelshoven,ip-api,,
+47.245.99.1:1080,SG,,hproxy,2053,7.6
+45.74.31.47:11738,US,Eygelshoven,hproxy,5793,16.0
+45.74.31.47:8403,US,Eygelshoven,hproxy,5940,6.8
+45.74.31.41:12212,US,Eygelshoven,hproxy,4523,31.1
+120.133.82.62:44111,CN,Yibin,hproxy,7642,20.5
+45.74.31.47:11755,US,Eygelshoven,hproxy,4070,14.4
+45.74.31.42:15898,US,Eygelshoven,hproxy,2834,5.8
+45.74.31.41:7145,NL,Eygelshoven,ip-api,,
+45.74.31.41:7704,US,Eygelshoven,hproxy,4334,29.2
+45.74.31.40:6946,US,Eygelshoven,hproxy,10302,6.3
+45.74.31.47:11558,US,Eygelshoven,hproxy,4781,22.2
+45.74.31.46:13558,US,Eygelshoven,hproxy,2214,9.9
+45.74.31.47:11689,US,Eygelshoven,hproxy,10114,31.4
+124.128.96.68:64159,CN,Beijing,ip-api,,
+45.74.31.40:6502,NL,Eygelshoven,ip-api,,
+45.74.31.47:14520,US,Eygelshoven,hproxy,4657,41.5
+45.74.31.40:6524,US,Eygelshoven,hproxy,6158,11.6
+45.74.31.41:5309,NL,Eygelshoven,ip-api,,
+45.74.31.47:8547,US,Eygelshoven,hproxy,1788,23.9
+47.237.107.41:9080,SG,Singapore,ip-api,,
+95.217.167.252:11115,FI,Helsinki,ip-api,,
+107.174.181.67:1024,US,Santa Clara,hproxy,3265,27.8
+45.74.31.42:10918,NL,Eygelshoven,ip-api,,
+45.74.31.42:4130,NL,Eygelshoven,ip-api,,
+45.74.31.46:7254,US,Eygelshoven,hproxy,2400,21.7
+45.74.31.46:4654,US,Eygelshoven,hproxy,6230,7.9
+45.74.31.41:5140,US,Eygelshoven,hproxy,7289,9.7
+45.74.31.40:4410,US,Eygelshoven,hproxy,8374,5.7
+90.150.21.88:1080,RU,,hproxy,8758,26.1
+45.74.31.40:11237,NL,Eygelshoven,ip-api,,
+45.74.31.41:5387,NL,Eygelshoven,ip-api,,
+45.74.31.41:7462,US,Eygelshoven,hproxy,2971,10.6
+45.74.31.47:7405,NL,Eygelshoven,ip-api,,
+45.74.31.40:4231,US,Eygelshoven,hproxy,9422,9.8
+45.74.31.41:10823,US,Eygelshoven,hproxy,6271,7.7
+45.74.31.41:6082,US,Eygelshoven,hproxy,17656,12.2
+45.74.31.40:5666,US,Eygelshoven,hproxy,7431,14.5
+168.138.155.212:9050,BR,Sao Paulo,hproxy,4174,5.7
+94.41.68.94:1080,RU,Ufa,hproxy,7552,5.4
+45.74.31.41:36797,NL,Eygelshoven,ip-api,,
+45.74.31.40:9303,US,Eygelshoven,hproxy,8130,5.8
+120.133.82.62:44100,CN,Chaowai,hproxy,12651,17.7
+45.74.31.42:5549,NL,Eygelshoven,ip-api,,
+45.74.31.40:9302,US,Eygelshoven,hproxy,5530,10.2
+45.74.31.47:9495,US,Eygelshoven,hproxy,5850,9.8
+45.74.31.41:8095,US,Eygelshoven,hproxy,8205,26.8
+45.74.31.47:9011,US,Eygelshoven,hproxy,4693,30.4
+45.74.31.41:5636,US,Eygelshoven,hproxy,3394,14.2
+45.74.31.42:4105,NL,Eygelshoven,ip-api,,
+45.74.31.41:16992,NL,Eygelshoven,ip-api,,
+120.133.82.62:44018,CN,Chaowai,hproxy,9013,16.7
+45.74.31.42:10609,NL,Eygelshoven,ip-api,,
+45.74.31.40:7959,NL,Eygelshoven,ip-api,,
+45.74.31.42:17565,US,Eygelshoven,hproxy,8467,6.7
+45.74.31.40:9379,US,Eygelshoven,hproxy,6749,5.6
+45.74.31.42:15611,US,Eygelshoven,hproxy,9741,5.8
+45.74.31.47:6054,US,Eygelshoven,hproxy,4110,14.1
+45.74.31.40:12113,NL,Eygelshoven,ip-api,,
+45.74.31.47:11717,US,Eygelshoven,hproxy,6991,23.2
+45.74.31.40:9508,US,Eygelshoven,hproxy,7644,13.4
+120.133.82.62:44076,CN,Chaowai,hproxy,13892,19.4
+24.94.78.164:1080,US,‘Aiea,ip-api,,
+45.74.31.40:11999,NL,Eygelshoven,ip-api,,
+45.74.31.41:4249,US,Eygelshoven,hproxy,852,11.0
+45.74.31.42:17265,NL,Eygelshoven,ip-api,,
+45.74.31.40:16904,US,Eygelshoven,hproxy,6934,5.8
+45.74.31.41:11553,US,Eygelshoven,hproxy,2834,9.4
+8.212.151.166:51,PH,Manila,ip-api,,
+45.74.31.40:6189,NL,Eygelshoven,ip-api,,
+45.74.31.41:4028,US,Eygelshoven,hproxy,3999,9.7
+45.74.31.42:15831,NL,Eygelshoven,ip-api,,
+45.74.31.41:6528,US,Eygelshoven,hproxy,5665,20.8
+45.74.31.41:8835,US,Eygelshoven,hproxy,7060,13.4
+45.74.31.47:8513,US,Eygelshoven,hproxy,4379,14.5
+45.74.31.41:5648,US,Eygelshoven,hproxy,11315,14.0
+45.74.31.47:8502,NL,Eygelshoven,ip-api,,
+45.74.31.40:11917,US,Eygelshoven,hproxy,3923,8.7
+45.74.31.42:5855,US,Eygelshoven,hproxy,6424,6.6
+45.74.31.47:7426,US,Eygelshoven,hproxy,2056,13.8
+45.74.31.46:7176,US,Eygelshoven,hproxy,1795,20.5
+45.74.31.40:8335,US,Eygelshoven,hproxy,16103,13.9
+45.74.31.40:11355,NL,Eygelshoven,ip-api,,
+45.74.31.41:6223,US,Eygelshoven,hproxy,5726,19.0
+45.74.31.47:10863,NL,Eygelshoven,ip-api,,
+45.74.31.41:5227,NL,Eygelshoven,ip-api,,
+45.74.31.40:7215,NL,Eygelshoven,ip-api,,
+120.133.82.62:44092,CN,Chaowai,hproxy,8024,22.5
+45.74.31.42:14745,NL,Eygelshoven,ip-api,,
+45.74.31.47:6161,NL,Eygelshoven,ip-api,,
+120.133.82.62:44120,CN,Chaowai,hproxy,6565,15.6
+45.74.31.40:11370,US,Eygelshoven,hproxy,4745,10.2
+120.133.82.62:44172,CN,Chaowai,hproxy,21744,23.4
+45.74.31.40:10948,NL,Eygelshoven,ip-api,,
+120.133.82.62:44171,CN,Haikou,hproxy,75074,18.3
+45.74.31.42:16349,NL,Eygelshoven,ip-api,,
+45.74.31.40:11641,NL,Eygelshoven,ip-api,,
+45.74.31.47:5947,US,Eygelshoven,hproxy,47169,12.6
+45.74.31.42:16037,NL,Eygelshoven,ip-api,,
+45.74.31.42:14763,US,Eygelshoven,hproxy,5853,12.7
+45.74.31.40:7217,NL,Eygelshoven,ip-api,,
+45.74.31.42:15514,NL,Eygelshoven,ip-api,,
+45.74.31.42:15207,US,Eygelshoven,hproxy,3440,3.4
+65.21.252.66:10806,FI,Helsinki,hproxy,1000,52.5
+60.51.41.211:1080,MY,Cyberjaya,hproxy,2148,11.1
+45.74.31.41:5486,US,Eygelshoven,hproxy,3943,14.2
+45.74.31.42:17809,NL,Eygelshoven,ip-api,,
+45.74.31.40:7690,NL,Eygelshoven,ip-api,,
+45.74.31.42:11206,NL,Eygelshoven,ip-api,,
+45.74.31.42:17750,NL,Eygelshoven,ip-api,,
+120.133.82.62:44155,CN,Chaowai,hproxy,9707,16.7
+45.74.31.42:15915,US,Eygelshoven,hproxy,1534,9.8
+45.74.31.42:12977,NL,Eygelshoven,ip-api,,
+45.74.31.42:4709,NL,Eygelshoven,ip-api,,
+45.74.31.42:14249,NL,Eygelshoven,ip-api,,
+45.74.31.40:4010,US,Eygelshoven,hproxy,5216,7.0
+45.74.31.40:7308,US,Eygelshoven,hproxy,7711,5.9
+45.74.31.40:6993,US,Eygelshoven,hproxy,3749,11.3
+82.139.234.160:1001,DE,Frankfurt am Main,ip-api,,
+45.74.31.42:16270,US,Eygelshoven,hproxy,14348,5.3
+45.74.31.47:4649,US,Eygelshoven,hproxy,7380,10.2
+45.74.31.47:12193,US,Eygelshoven,hproxy,5197,21.4
+45.74.31.47:10013,US,Eygelshoven,hproxy,2723,18.4
+45.74.31.42:17527,US,Eygelshoven,hproxy,3600,7.0
+45.74.31.41:8538,US,Eygelshoven,hproxy,5435,17.9
+45.74.31.40:10377,US,Eygelshoven,hproxy,6716,18.3
+39.104.69.76:8008,CN,Beijing,ip-api,,
+45.74.31.47:14571,US,Eygelshoven,hproxy,8472,21.3
+45.74.31.47:12225,US,Eygelshoven,hproxy,2288,35.7
+5.78.108.236:5555,US,Hillsboro,hproxy,814,3.5
+45.92.177.187:9050,RU,St Petersburg,ip-api,,
+8.220.136.174:4145,PH,Manila,ip-api,,
+82.139.234.160:1010,DE,Frankfurt am Main,ip-api,,
+8.220.136.174:30001,PH,Manila,ip-api,,
+45.74.31.47:7505,US,Eygelshoven,hproxy,10294,19.8
+45.74.31.47:12503,US,Eygelshoven,hproxy,10887,22.0
+45.74.31.47:11383,US,Eygelshoven,hproxy,5815,10.4
+45.74.31.46:7014,US,Eygelshoven,hproxy,3003,12.4
+45.74.31.40:8342,US,Eygelshoven,hproxy,4928,17.8
+45.74.31.47:11970,US,Eygelshoven,hproxy,7952,9.3
+62.113.118.200:10808,RU,Moscow,hproxy,3756,36.9
+45.74.31.42:9948,US,Eygelshoven,hproxy,7727,19.1
+38.76.212.39:41002,HK,Hong Kong,ip-api,,
+45.74.31.47:7360,US,Eygelshoven,hproxy,2676,17.0
+45.74.31.46:8611,US,Eygelshoven,hproxy,6850,19.9
+45.74.31.40:4243,US,Eygelshoven,hproxy,8313,12.3
+45.74.31.47:4212,NL,Eygelshoven,ip-api,,
+45.74.31.42:5862,NL,Eygelshoven,ip-api,,
+5.75.133.113:10809,DE,Nuremberg,hproxy,8167,27.3
+45.74.31.47:4496,US,Eygelshoven,hproxy,6023,27.0
+45.74.31.41:9002,US,Eygelshoven,hproxy,3881,12.1
+45.74.31.41:6078,US,Eygelshoven,hproxy,4006,10.9
+45.74.31.41:8880,US,Eygelshoven,hproxy,3938,24.2
+45.74.31.47:10360,US,Eygelshoven,hproxy,8298,20.3
+45.74.31.42:16067,US,Eygelshoven,hproxy,9183,5.4
+45.74.31.41:6669,US,Eygelshoven,hproxy,4870,14.6
+45.74.31.42:14208,NL,Eygelshoven,ip-api,,
+45.74.31.40:11296,US,Eygelshoven,hproxy,12326,21.3
+138.199.25.13:3908,SG,Singapore,hproxy,2254,10.3
+45.74.31.41:8807,US,Eygelshoven,hproxy,6426,25.2
+45.74.31.40:5782,NL,Eygelshoven,ip-api,,
+192.210.197.131:1080,US,Buffalo,hproxy,1596,8.8
+45.74.31.47:5285,US,Eygelshoven,hproxy,3926,18.2
+45.74.31.40:8632,US,Eygelshoven,hproxy,2489,14.7
+45.74.31.47:9218,US,Eygelshoven,hproxy,7739,37.3
+47.91.120.190:9098,AE,Dubai,ip-api,,
+109.194.174.104:1080,RU,Tyumen,ip-api,,
+45.74.31.47:11352,NL,Eygelshoven,ip-api,,
+45.74.31.41:8801,US,Eygelshoven,hproxy,9845,20.9
+47.91.120.190:8880,AE,Dubai,ip-api,,
+45.74.31.40:8380,US,Eygelshoven,hproxy,4155,14.4
+45.74.31.47:7870,NL,Eygelshoven,ip-api,,
+45.74.31.42:6186,US,Eygelshoven,hproxy,9793,11.1
+45.74.31.41:4174,NL,Eygelshoven,ip-api,,
+45.74.31.41:10936,US,Eygelshoven,hproxy,4834,19.1
+45.74.31.47:6465,NL,Eygelshoven,ip-api,,
+45.74.31.41:15937,NL,Eygelshoven,ip-api,,
+45.74.31.40:13797,US,Eygelshoven,hproxy,4456,10.6
+45.74.31.42:8047,US,Eygelshoven,hproxy,5843,5.2
+47.82.67.48:1011,HK,Hong Kong,hproxy,50992,10.8
+45.74.31.47:11836,US,Eygelshoven,hproxy,7998,24.4
+45.74.31.47:8689,US,Eygelshoven,hproxy,1204,17.4
+45.74.31.47:4188,US,Eygelshoven,hproxy,1902,13.1
+45.74.31.47:11996,US,Eygelshoven,hproxy,3969,9.0
+47.238.185.110:9999,HK,Hong Kong,hproxy,39611,17.7
+45.74.31.41:6450,US,Eygelshoven,hproxy,2128,44.7
+45.74.31.42:26171,NL,Eygelshoven,ip-api,,
+45.74.31.41:14313,NL,Eygelshoven,ip-api,,
+45.74.31.42:8906,US,Eygelshoven,hproxy,5698,12.0
+45.74.31.41:6467,US,Eygelshoven,hproxy,5954,10.5
+45.74.31.42:10275,US,Eygelshoven,hproxy,10105,5.4
+47.82.87.75:1011,HK,Hong Kong,ip-api,,
+45.74.31.40:16817,US,Eygelshoven,hproxy,7417,10.5
+45.74.31.42:9830,NL,Eygelshoven,ip-api,,
+45.74.31.42:4662,US,Eygelshoven,hproxy,11905,6.8
+45.74.31.42:6114,US,Eygelshoven,hproxy,20168,12.2
+45.74.31.47:12192,US,Eygelshoven,hproxy,5218,12.1
+45.74.31.42:5888,NL,Eygelshoven,ip-api,,
+45.74.31.47:4009,US,Eygelshoven,hproxy,4371,19.1
+45.74.31.40:4956,NL,Eygelshoven,ip-api,,
+45.74.31.41:10050,US,Eygelshoven,hproxy,7022,22.8
+45.74.31.41:4032,US,Eygelshoven,hproxy,5109,10.7
+120.133.82.62:44242,CN,Chaowai,hproxy,12299,17.9
+45.74.31.42:13000,US,Eygelshoven,hproxy,9200,12.9
+188.235.21.247:2080,RU,Voronezh,ip-api,,
+176.9.107.170:1081,DE,Falkenstein,ip-api,,
+45.74.31.47:11784,US,Eygelshoven,hproxy,4820,16.3
+45.74.31.41:11430,US,Eygelshoven,hproxy,5928,8.8
+45.74.31.42:6849,NL,Eygelshoven,ip-api,,
+45.74.31.40:4245,US,Eygelshoven,hproxy,27385,11.3
+45.74.31.40:9343,US,Eygelshoven,hproxy,10303,12.9
+45.74.31.41:8684,US,Eygelshoven,hproxy,2255,20.5
+45.74.31.42:9279,NL,Eygelshoven,ip-api,,
+45.74.31.47:9724,US,Eygelshoven,hproxy,4002,20.1
+45.74.31.41:7342,US,Eygelshoven,hproxy,5943,21.7
+45.74.31.40:16039,US,Eygelshoven,hproxy,11455,10.4
+45.74.31.47:10307,US,Eygelshoven,hproxy,3300,22.9
+45.74.31.41:8892,NL,Eygelshoven,ip-api,,
+45.74.31.42:18907,US,Eygelshoven,hproxy,4616,9.7
+45.74.31.41:8288,NL,Eygelshoven,ip-api,,
+45.74.31.47:4890,US,Eygelshoven,hproxy,20200,21.1
+45.74.31.47:12355,US,Eygelshoven,hproxy,5900,14.6
+45.74.31.46:6488,US,Eygelshoven,hproxy,5829,19.1
+45.74.31.47:12466,US,Eygelshoven,hproxy,6151,15.1
+45.74.31.40:10454,US,Eygelshoven,hproxy,11185,8.5
+172.105.192.212:9080,JP,Tokyo,hproxy,1900,17.8
+43.156.83.6:1080,SG,Singapore,hproxy,2111,18.9
+45.74.31.46:6465,US,Eygelshoven,hproxy,3656,17.0
+45.74.31.47:9185,US,Eygelshoven,hproxy,1902,13.9
+45.74.31.40:11303,US,Eygelshoven,hproxy,1314,10.0
+124.128.96.68:64077,CN,Jinan,hproxy,7961,34.8
+45.74.31.42:4005,NL,Eygelshoven,ip-api,,
+85.217.171.80:9051,BG,Sofia,hproxy,7801,16.4
+45.74.31.41:8762,NL,Eygelshoven,ip-api,,
+45.74.31.40:9037,US,Eygelshoven,hproxy,2231,11.4
+45.74.31.40:7548,NL,Eygelshoven,ip-api,,
+45.74.31.42:5108,US,Eygelshoven,hproxy,9686,7.5
+45.74.31.40:11256,US,Eygelshoven,hproxy,6580,9.1
+138.199.25.13:3905,SG,Singapore,hproxy,10894,7.2
+45.74.31.42:6389,NL,Eygelshoven,ip-api,,
+45.74.31.42:4837,NL,Eygelshoven,ip-api,,
+45.74.31.47:11901,US,Eygelshoven,hproxy,4678,22.7
+138.199.25.13:3901,SG,Singapore,hproxy,4183,7.8
+45.74.31.40:8589,NL,Eygelshoven,ip-api,,
+45.74.31.42:4119,NL,Eygelshoven,ip-api,,
+45.74.31.47:8969,US,Eygelshoven,hproxy,9080,13.4
+45.74.31.40:12219,US,Eygelshoven,hproxy,7637,8.5
+45.74.31.47:9413,NL,Eygelshoven,ip-api,,
+45.74.31.47:12644,US,Eygelshoven,hproxy,5514,10.6
+45.74.31.40:9748,NL,Eygelshoven,ip-api,,
+45.74.31.40:10387,US,Eygelshoven,hproxy,4232,13.9
+138.199.25.13:3904,SG,Singapore,hproxy,9068,8.6
+45.74.31.42:10248,US,Eygelshoven,hproxy,8416,10.4
+45.74.31.47:10858,US,Eygelshoven,hproxy,7841,6.1
+45.74.31.42:16893,US,Eygelshoven,hproxy,7109,12.2
+45.74.31.47:13167,US,Eygelshoven,hproxy,1461,22.6
+45.74.31.47:8946,US,Eygelshoven,hproxy,6756,42.1
+45.74.31.47:8392,NL,Eygelshoven,ip-api,,
+45.74.31.46:5672,NL,Eygelshoven,ip-api,,
+45.74.31.40:7993,US,Eygelshoven,hproxy,6596,7.9
+45.74.31.42:8629,NL,Eygelshoven,ip-api,,
+45.74.31.41:7682,US,Eygelshoven,hproxy,8021,34.4
+45.74.31.40:11433,US,Eygelshoven,hproxy,8773,5.3
+45.74.31.46:7160,US,Eygelshoven,hproxy,11193,15.0
+45.74.31.42:4203,US,Eygelshoven,hproxy,8712,7.1
+45.74.31.47:6055,NL,Eygelshoven,ip-api,,
+45.74.31.47:6320,NL,Eygelshoven,ip-api,,
+45.74.31.42:9426,NL,Eygelshoven,ip-api,,
+45.74.31.42:9390,US,Eygelshoven,hproxy,21373,8.1
+45.74.31.47:12224,US,Eygelshoven,hproxy,6992,18.0
+45.74.31.41:8714,US,Eygelshoven,hproxy,5848,27.5
+45.74.31.40:9250,US,Eygelshoven,hproxy,7744,14.9
+45.74.31.47:12253,US,Eygelshoven,hproxy,3512,20.3
+45.74.31.47:10168,US,Eygelshoven,hproxy,16534,21.6
+45.74.31.41:8256,US,Eygelshoven,hproxy,23169,32.2
+45.74.31.42:16834,US,Eygelshoven,hproxy,7042,12.5
+45.74.31.42:40271,NL,Eygelshoven,ip-api,,
+45.74.31.47:16999,NL,Eygelshoven,ip-api,,
+45.74.31.41:10042,US,Eygelshoven,hproxy,3900,43.3
+45.74.31.40:4974,NL,Eygelshoven,ip-api,,
+94.230.127.180:1080,RU,Barnaul,hproxy,1643,20.6
+45.74.31.47:8973,US,Eygelshoven,hproxy,6985,19.7
+45.74.31.46:9058,US,Eygelshoven,hproxy,7498,13.1
+219.99.219.56:1080,JP,Kanazawa,hproxy,2764,28.2
+45.74.31.41:5806,US,Eygelshoven,hproxy,1690,15.3
+45.74.31.47:12153,US,Eygelshoven,hproxy,4272,20.9
+45.74.31.46:5895,US,Eygelshoven,hproxy,1294,16.2
+45.74.31.47:12413,US,Eygelshoven,hproxy,7463,25.6
+45.74.31.47:6619,US,Eygelshoven,hproxy,5502,12.6
+45.74.31.40:8272,NL,Eygelshoven,ip-api,,
+45.74.31.42:4081,NL,Eygelshoven,ip-api,,
+45.74.31.41:8920,US,Eygelshoven,hproxy,6145,22.3
+159.196.163.64:80,AU,Sydney,hproxy,1716,8.6
+45.74.31.41:8784,US,Eygelshoven,hproxy,4693,18.8
+45.74.31.41:8680,US,Eygelshoven,hproxy,8988,19.6
+45.74.31.41:10486,US,Eygelshoven,hproxy,2867,18.1
+45.74.31.41:8722,US,Eygelshoven,hproxy,5085,19.5
+45.74.31.41:9711,NL,Eygelshoven,ip-api,,
+45.74.31.46:12813,US,Eygelshoven,hproxy,1807,14.7
+45.74.31.40:6939,US,Eygelshoven,hproxy,783,10.3
+45.74.31.41:8954,US,Eygelshoven,hproxy,2330,17.8
+45.74.31.47:9833,US,Eygelshoven,hproxy,6825,13.7
+45.74.31.46:12810,US,Eygelshoven,hproxy,9699,15.6
+45.74.31.47:7957,US,Eygelshoven,hproxy,7075,8.5
+45.74.31.40:11747,US,Eygelshoven,hproxy,4661,11.0
+45.74.31.47:12232,US,Eygelshoven,hproxy,5457,20.5
+45.74.31.47:8545,US,Eygelshoven,hproxy,7440,14.3
+45.74.31.47:14080,US,Eygelshoven,hproxy,12817,11.3
+45.74.31.41:11789,US,Eygelshoven,hproxy,4197,9.4
+45.74.31.41:10737,US,Eygelshoven,hproxy,3327,38.5
+45.74.31.47:9319,US,Eygelshoven,hproxy,5566,20.4
+45.74.31.47:11315,US,Eygelshoven,hproxy,4590,18.3
+45.74.31.42:15770,US,Eygelshoven,hproxy,3475,7.0
+45.74.31.41:11025,US,Eygelshoven,hproxy,4621,19.3
+45.74.31.42:4091,NL,Eygelshoven,ip-api,,
+45.74.31.47:14721,US,Eygelshoven,hproxy,4888,22.7
+45.74.31.47:15762,US,Eygelshoven,hproxy,18365,10.7
+45.74.31.42:14452,US,Eygelshoven,hproxy,5732,6.3
+45.74.31.41:4149,US,Eygelshoven,hproxy,6438,12.3
+45.74.31.41:9003,US,Eygelshoven,hproxy,9260,29.5
+45.74.31.40:6650,US,Eygelshoven,hproxy,9366,10.5
+45.74.31.46:14313,US,Eygelshoven,hproxy,2547,11.6
+45.74.31.42:10487,NL,Eygelshoven,ip-api,,
+45.74.31.47:6237,US,Eygelshoven,hproxy,9439,9.2
+45.74.31.40:16102,NL,Eygelshoven,ip-api,,
+103.76.120.216:1080,ID,Cicurug,hproxy,7289,3.7
+45.74.31.47:6395,US,Eygelshoven,hproxy,5663,10.6
+45.74.31.47:6674,NL,Eygelshoven,ip-api,,
+45.74.31.42:5989,US,Eygelshoven,hproxy,7200,9.2
+45.74.31.40:6813,US,Eygelshoven,hproxy,4468,9.0
+45.74.31.41:9262,US,Eygelshoven,hproxy,6735,21.4
+45.74.31.42:15609,NL,Eygelshoven,ip-api,,
+38.18.230.153:8888,US,Ashburn,hproxy,523,21.3
+45.74.31.41:6329,NL,Eygelshoven,ip-api,,
+45.74.31.40:12179,NL,Eygelshoven,ip-api,,
+45.74.31.40:11201,NL,Eygelshoven,ip-api,,
+47.238.126.208:1080,HK,Hong Kong,hproxy,2467,53.2
+109.124.73.231:1080,RU,St Petersburg,hproxy,6745,18.2
+45.74.31.47:8525,US,Eygelshoven,hproxy,2901,15.3
+45.74.31.41:5742,NL,Eygelshoven,ip-api,,
+45.74.31.41:5152,NL,Eygelshoven,ip-api,,
+45.74.31.47:4120,NL,Eygelshoven,ip-api,,
+45.74.31.41:6139,NL,Eygelshoven,ip-api,,
+45.74.31.40:10677,US,Eygelshoven,hproxy,2844,23.4
+45.74.31.42:17603,NL,Eygelshoven,ip-api,,
+45.74.31.47:12615,NL,Eygelshoven,ip-api,,
+45.74.31.47:12598,US,Eygelshoven,hproxy,6265,13.5
+45.74.31.42:16277,US,Eygelshoven,hproxy,2892,5.4
+45.74.31.42:16275,NL,Eygelshoven,ip-api,,
+45.138.26.27:1080,US,Hanover,ip-api,,
+45.74.31.41:7339,US,Eygelshoven,hproxy,7920,25.4
+45.74.31.40:11562,US,Eygelshoven,hproxy,4786,9.3
+45.74.31.42:16470,US,Eygelshoven,hproxy,4932,4.5
+120.133.82.62:44058,CN,Chaowai,hproxy,31677,11.5
+45.74.31.47:4029,US,Eygelshoven,hproxy,7976,15.2
+45.74.31.47:5970,US,Eygelshoven,hproxy,10298,8.8
+45.74.31.40:11983,US,Eygelshoven,hproxy,7813,11.5
+45.74.31.47:5049,US,Eygelshoven,hproxy,3720,12.8
+95.217.167.252:11108,FI,Helsinki,ip-api,,
+45.74.31.47:11674,US,Eygelshoven,hproxy,55411,19.4
+45.74.31.42:15614,US,Eygelshoven,hproxy,8373,11.3
+45.74.31.41:8783,US,Eygelshoven,hproxy,9654,21.8
+45.74.31.47:5245,US,Eygelshoven,hproxy,8847,10.1
+45.74.31.47:12028,US,Eygelshoven,hproxy,5684,16.2
+45.74.31.47:12190,US,Eygelshoven,hproxy,3687,14.9
+43.108.46.245:9050,KR,Seoul,hproxy,9536,19.1
+45.74.31.40:10674,NL,Eygelshoven,ip-api,,
+45.74.31.40:5488,US,Eygelshoven,hproxy,11221,13.9
+45.74.31.42:7724,NL,Eygelshoven,ip-api,,
+45.74.31.40:12246,NL,Eygelshoven,ip-api,,
+45.74.31.42:18636,NL,Eygelshoven,ip-api,,
+45.74.31.40:12047,NL,Eygelshoven,ip-api,,
+45.74.31.47:7291,US,Eygelshoven,hproxy,8477,8.7
+45.74.31.42:5026,US,Eygelshoven,hproxy,7970,8.6
+45.74.31.40:11048,NL,Eygelshoven,ip-api,,
+45.74.31.47:11043,NL,Eygelshoven,ip-api,,
+45.74.31.40:6283,NL,Eygelshoven,ip-api,,
+45.74.31.47:8587,NL,Eygelshoven,ip-api,,
+45.74.31.42:4097,NL,Eygelshoven,ip-api,,
+45.74.31.40:6269,US,Eygelshoven,hproxy,9644,4.4
+45.74.31.41:4049,NL,Eygelshoven,ip-api,,
+45.74.31.42:8086,NL,Eygelshoven,ip-api,,
+45.74.31.42:6802,NL,Eygelshoven,ip-api,,
+45.74.31.40:11743,NL,Eygelshoven,ip-api,,
+120.133.82.62:44185,CN,Chaowai,hproxy,23317,18.5
+160.30.204.24:50009,VN,Vinhomes Smart City,ip-api,,
+45.74.31.41:8952,NL,Eygelshoven,ip-api,,
+45.74.31.47:12492,US,Eygelshoven,hproxy,2863,16.0
+120.133.82.62:44128,CN,Wenzhou,hproxy,7609,17.3
+45.74.31.47:4191,US,Eygelshoven,hproxy,13162,11.2
+45.74.31.42:15879,NL,Eygelshoven,ip-api,,
+45.74.31.41:5889,US,Eygelshoven,hproxy,3161,13.6
+45.74.31.40:7542,NL,Eygelshoven,ip-api,,
+45.74.31.42:13516,NL,Eygelshoven,ip-api,,
+45.74.31.42:11505,NL,Eygelshoven,ip-api,,
+45.74.31.42:20112,NL,Eygelshoven,ip-api,,
+223.165.10.15:1080,TW,Banqiao,ip-api,,
+45.74.31.40:4053,US,Eygelshoven,hproxy,7334,10.0
+45.74.31.42:17557,NL,Eygelshoven,ip-api,,
+45.74.31.41:5256,NL,Eygelshoven,ip-api,,
+120.133.82.62:44143,CN,Chaowai,hproxy,39076,10.3
+45.74.31.41:4593,NL,Eygelshoven,ip-api,,
+45.74.31.41:4144,US,Eygelshoven,hproxy,1392,4.3
+120.133.82.62:44113,CN,Chaowai,hproxy,14406,17.1
+47.83.197.140:20000,HK,Hong Kong,hproxy,16575,3.4
+45.74.31.47:5002,US,Eygelshoven,hproxy,8396,14.9
+45.74.31.42:17797,NL,Eygelshoven,ip-api,,
+45.74.31.42:16803,NL,Eygelshoven,ip-api,,
+45.74.31.42:14541,NL,Eygelshoven,ip-api,,
+45.74.31.40:7988,US,Eygelshoven,hproxy,3028,15.9
+45.74.31.47:4159,NL,Eygelshoven,ip-api,,
+45.74.31.46:4342,NL,Eygelshoven,ip-api,,
+45.74.31.42:14601,NL,Eygelshoven,ip-api,,
+45.74.31.40:13425,US,Eygelshoven,hproxy,3128,15.6
+45.74.31.40:10292,US,Eygelshoven,hproxy,4609,7.2
+45.74.31.40:9140,NL,Eygelshoven,ip-api,,
+45.74.31.42:6376,NL,Eygelshoven,ip-api,,
+47.237.113.119:9999,SG,Singapore,ip-api,,
+45.74.31.40:7326,US,Eygelshoven,hproxy,3018,13.0
+45.74.31.42:40023,NL,Eygelshoven,ip-api,,
+45.74.31.42:10291,NL,Eygelshoven,ip-api,,
+45.74.31.41:12678,US,Eygelshoven,hproxy,2269,30.6
+49.13.162.163:1080,DE,Nuremberg,hproxy,2325,6.4
+45.74.31.42:6775,NL,Eygelshoven,ip-api,,
+45.74.31.41:5782,US,Eygelshoven,hproxy,1723,17.5
+45.74.31.42:11109,NL,Eygelshoven,ip-api,,
+93.94.144.101:1082,RU,Mugreyevskiy,ip-api,,
+45.74.31.47:5903,US,Eygelshoven,hproxy,5057,11.4
+45.74.31.47:12594,NL,Eygelshoven,ip-api,,
+45.74.31.42:11311,US,Eygelshoven,hproxy,6371,6.5
+47.91.120.190:5060,AE,Dubai,ip-api,,
+45.74.31.41:4961,NL,Eygelshoven,ip-api,,
+103.141.174.38:1080,BD,Rangpur City,hproxy,4071,4.4
+45.74.31.42:4201,NL,Eygelshoven,ip-api,,
+95.217.167.252:11104,FI,Helsinki,hproxy,15625,4.8
+45.74.31.41:9204,NL,Eygelshoven,ip-api,,
+45.74.31.41:5282,NL,Eygelshoven,ip-api,,
+45.74.31.46:4257,US,Eygelshoven,hproxy,4257,12.3
+8.222.170.146:1111,SG,Singapore,ip-api,,
+8.130.71.75:9080,CN,Beijing,ip-api,,
+45.74.31.42:9447,NL,Eygelshoven,ip-api,,
+120.133.82.62:44161,CN,Chaowai,hproxy,36066,14.1
+45.74.31.46:11700,US,Eygelshoven,hproxy,2784,6.4
+45.74.31.47:12501,US,Eygelshoven,hproxy,9484,15.5
+45.74.31.42:14543,NL,Eygelshoven,ip-api,,
+45.74.31.40:6195,NL,Eygelshoven,ip-api,,
+47.91.109.17:8080,AE,Dubai,ip-api,,
+45.74.31.42:8414,NL,Eygelshoven,ip-api,,
+45.74.31.40:4873,NL,Eygelshoven,ip-api,,
+45.74.31.42:12500,NL,Eygelshoven,ip-api,,
+45.74.31.42:4118,US,Eygelshoven,hproxy,7955,8.9
+120.133.82.62:44204,CN,Chaowai,hproxy,10458,18.5
+120.133.82.62:44080,CN,Chaowai,hproxy,28552,21.3
+45.74.31.42:8405,NL,Eygelshoven,ip-api,,
+45.74.31.47:43379,US,Eygelshoven,hproxy,6033,9.9
+58.144.196.192:39105,CN,,hproxy,3112,12.4
+45.74.31.42:11030,NL,Eygelshoven,ip-api,,
+45.74.31.42:6372,US,Eygelshoven,hproxy,3983,10.4
+45.74.31.41:4010,US,Eygelshoven,hproxy,9364,15.6
+45.74.31.46:5289,US,Eygelshoven,hproxy,6489,13.3
+45.74.31.42:5680,US,Eygelshoven,hproxy,8059,8.4
+169.58.84.113:9050,DE,,hproxy,22666,4.0
+45.74.31.47:4023,NL,Eygelshoven,ip-api,,
+45.74.31.41:4931,US,Eygelshoven,hproxy,2437,11.6
+45.74.31.42:7715,NL,Eygelshoven,ip-api,,
+45.74.31.40:9922,US,Eygelshoven,hproxy,3050,16.7
+45.74.31.47:6915,NL,Eygelshoven,ip-api,,
+45.74.31.40:9696,US,Eygelshoven,hproxy,2207,6.7
+45.74.31.41:5269,NL,Eygelshoven,ip-api,,
+45.74.31.47:4869,NL,Eygelshoven,ip-api,,
+45.74.31.42:7081,US,Eygelshoven,hproxy,4033,11.4
+45.74.31.42:7543,NL,Eygelshoven,ip-api,,
+45.74.31.41:6206,NL,Eygelshoven,ip-api,,
+47.250.51.110:808,MY,Kuala Lumpur,ip-api,,
+45.74.31.42:6874,NL,Eygelshoven,ip-api,,
+45.74.31.47:5715,NL,Eygelshoven,ip-api,,
+47.250.51.110:31281,MY,Kuala Lumpur,ip-api,,
+47.250.51.110:100,MY,Kuala Lumpur,ip-api,,
+45.74.31.47:8170,NL,Eygelshoven,ip-api,,
+91.73.223.206:1080,AE,Dubai,ip-api,,
+45.74.31.40:4035,NL,Eygelshoven,ip-api,,
+120.133.82.62:44176,CN,Chaowai,hproxy,10079,21.6
+45.74.31.47:5743,US,Eygelshoven,hproxy,12230,11.0
+45.74.31.40:7036,NL,Eygelshoven,ip-api,,
+45.74.31.40:7163,US,Eygelshoven,hproxy,7424,9.9
+45.74.31.42:5711,NL,Eygelshoven,ip-api,,
+45.74.31.40:4085,NL,Eygelshoven,ip-api,,
+45.74.31.42:4062,US,Eygelshoven,hproxy,7588,8.9
+45.74.31.41:12991,NL,Eygelshoven,ip-api,,
+45.74.31.42:4703,US,Eygelshoven,hproxy,8514,7.4
+45.74.31.40:11655,NL,Eygelshoven,ip-api,,
+45.74.31.46:12818,NL,Eygelshoven,ip-api,,
+45.74.31.41:5313,NL,Eygelshoven,ip-api,,
+45.74.31.42:9356,NL,Eygelshoven,ip-api,,
+8.215.15.163:51,ID,Jakarta,ip-api,,
+45.74.31.41:16951,NL,Eygelshoven,ip-api,,
+47.91.109.17:8081,AE,Dubai,ip-api,,
+45.74.31.41:15241,NL,Eygelshoven,ip-api,,
+45.74.31.40:7327,US,Eygelshoven,hproxy,3389,9.5
+45.74.31.46:13056,NL,Eygelshoven,ip-api,,
+45.74.31.41:5690,NL,Eygelshoven,ip-api,,
+45.74.31.41:15570,NL,Eygelshoven,ip-api,,
+8.215.15.163:8081,ID,Jakarta,ip-api,,
+45.74.31.41:6089,US,Eygelshoven,hproxy,17132,13.6
+45.74.31.42:13111,NL,Eygelshoven,ip-api,,
+8.130.90.177:999,CN,Beijing,ip-api,,
+8.215.15.163:111,ID,Jakarta,ip-api,,
+45.74.31.42:9014,US,Eygelshoven,hproxy,30532,4.9
+45.74.31.41:10404,US,Eygelshoven,hproxy,2859,14.0
+45.74.31.47:4008,US,Eygelshoven,hproxy,3251,9.2
+45.74.31.46:13630,NL,Eygelshoven,ip-api,,
+159.195.67.82:32769,DE,Nuremberg,hproxy,2127,4.6
+45.74.31.42:10709,NL,Eygelshoven,ip-api,,
+45.74.31.41:4265,NL,Eygelshoven,ip-api,,
+45.74.31.40:11358,NL,Eygelshoven,ip-api,,
+45.74.31.41:14621,NL,Eygelshoven,ip-api,,
+138.124.51.151:1080,DE,Frankfurt am Main,hproxy,1368,4.7
+120.133.82.62:44238,CN,Chaowai,hproxy,7231,19.5
+45.74.31.47:5065,NL,Eygelshoven,ip-api,,
+45.74.31.46:13557,NL,Eygelshoven,ip-api,,
+120.133.82.62:44233,CN,Chaowai,hproxy,3630,19.5
+223.165.10.17:1080,TW,Banqiao,ip-api,,
+45.74.31.41:5053,US,Eygelshoven,hproxy,15295,7.0
+45.74.31.42:4867,NL,Eygelshoven,ip-api,,
+45.74.31.47:5687,NL,Eygelshoven,ip-api,,
+47.237.113.119:5060,SG,Singapore,ip-api,,
+45.74.31.42:8040,US,Eygelshoven,hproxy,4873,12.3
+47.237.113.119:18081,SG,Singapore,ip-api,,
+45.74.31.47:20909,NL,Eygelshoven,ip-api,,
+91.210.171.169:9050,RU,St Petersburg,hproxy,1910,7.7
+45.74.31.42:17340,NL,Eygelshoven,ip-api,,
+45.74.31.40:4109,US,Eygelshoven,hproxy,5299,8.0
+45.74.31.42:13837,US,Eygelshoven,hproxy,13700,5.0
+45.74.31.42:6933,NL,Eygelshoven,ip-api,,
+45.74.31.40:4023,US,Eygelshoven,hproxy,4252,13.6
+45.74.31.41:11504,NL,Eygelshoven,ip-api,,
+45.74.31.42:6549,US,Eygelshoven,hproxy,15332,9.7
+45.74.31.41:4225,US,Eygelshoven,hproxy,4688,13.2
+120.133.82.62:44200,CN,Nanning,hproxy,10677,13.7
+45.74.31.42:10885,NL,Eygelshoven,ip-api,,
+45.74.31.47:5688,US,Eygelshoven,hproxy,6312,12.0
+45.74.31.47:5291,NL,Eygelshoven,ip-api,,
+45.74.31.41:11472,US,Eygelshoven,hproxy,4584,39.3
+45.74.31.46:9385,US,Eygelshoven,hproxy,3486,19.0
+45.74.31.42:21255,NL,Eygelshoven,ip-api,,
+45.74.31.42:12944,US,Eygelshoven,hproxy,22598,4.3
+45.74.31.46:14242,NL,Eygelshoven,ip-api,,
+45.74.31.41:11701,NL,Eygelshoven,ip-api,,
+45.74.31.47:4774,US,Eygelshoven,hproxy,11161,9.9
+45.74.31.41:4801,NL,Eygelshoven,ip-api,,
+45.74.31.41:6091,NL,Eygelshoven,ip-api,,
+47.91.120.190:1025,AE,Dubai,ip-api,,
+45.74.31.47:4805,NL,Eygelshoven,ip-api,,
+45.74.31.42:8778,NL,Eygelshoven,ip-api,,
+45.74.31.40:4066,US,Eygelshoven,hproxy,4282,10.5
+45.74.31.42:7728,NL,Eygelshoven,ip-api,,
+45.74.31.41:15584,NL,Eygelshoven,ip-api,,
+47.82.84.128:1011,HK,Hong Kong,ip-api,,
+45.74.31.47:5050,NL,Eygelshoven,ip-api,,
+149.248.18.106:1080,US,Los Angeles,ip-api,,
+45.74.31.47:12386,US,Eygelshoven,hproxy,12656,8.8
+45.74.31.42:17171,NL,Eygelshoven,ip-api,,
+45.74.31.46:4858,NL,Eygelshoven,ip-api,,
+45.74.31.42:8146,NL,Eygelshoven,ip-api,,
+45.74.31.40:8321,US,Eygelshoven,hproxy,5589,9.5
+2.56.3.159:1080,FI,Helsinki,ip-api,,
+45.74.31.42:13693,NL,Eygelshoven,ip-api,,
+45.74.31.47:9304,NL,Eygelshoven,ip-api,,
+45.74.31.42:8481,NL,Eygelshoven,ip-api,,
+120.133.82.62:44073,CN,Chaowai,hproxy,42075,16.4
+47.91.109.17:80,AE,Dubai,ip-api,,
+47.254.36.213:104,US,Minkler,ip-api,,
+47.251.73.54:9000,US,Minkler,ip-api,,
+45.74.31.40:5002,NL,Eygelshoven,ip-api,,
+47.254.36.213:808,US,Minkler,ip-api,,
+45.74.31.42:9915,NL,Eygelshoven,ip-api,,
+45.74.31.40:6721,US,Eygelshoven,hproxy,2516,6.1
+120.133.82.62:44135,CN,Chaowai,hproxy,36458,14.5
+45.74.31.42:7737,NL,Eygelshoven,ip-api,,
+45.74.31.47:6485,NL,Eygelshoven,ip-api,,
+45.74.31.42:7045,NL,Eygelshoven,ip-api,,
+45.74.31.41:4541,NL,Eygelshoven,ip-api,,
+83.147.19.226:1080,GB,London,ip-api,,
+45.74.31.40:11776,NL,Eygelshoven,ip-api,,
+47.251.73.54:3128,US,Minkler,ip-api,,
+45.74.31.40:9172,US,Eygelshoven,hproxy,5466,10.3
+47.251.73.54:8008,US,Minkler,ip-api,,
+31.57.166.38:1080,NL,Amsterdam,ip-api,,
+45.74.31.47:4732,US,Eygelshoven,hproxy,6974,11.9
+45.74.31.41:4035,NL,Eygelshoven,ip-api,,
+45.74.31.47:4954,US,Eygelshoven,hproxy,9371,6.9
+45.74.31.42:9561,NL,Eygelshoven,ip-api,,
+45.74.31.41:4170,NL,Eygelshoven,ip-api,,
+45.74.31.40:8598,NL,Eygelshoven,ip-api,,
+45.74.31.41:6512,US,Eygelshoven,hproxy,3262,9.4
+47.238.60.156:8080,HK,Hong Kong,ip-api,,
+47.238.60.156:81,HK,Hong Kong,ip-api,,
+47.91.120.190:13,AE,Dubai,ip-api,,
+8.221.141.88:5560,JP,Tokyo,ip-api,,
+45.74.31.40:7021,NL,Eygelshoven,ip-api,,
+47.250.177.202:8080,MY,Kuala Lumpur,ip-api,,
+120.133.82.62:44025,CN,Chaowai,hproxy,4016,14.8
+8.210.17.35:9080,HK,Hong Kong,ip-api,,
+8.210.17.35:1337,HK,Hong Kong,ip-api,,
+45.74.31.42:8137,NL,Eygelshoven,ip-api,,
+45.74.31.40:6513,NL,Eygelshoven,ip-api,,
+8.210.17.35:8445,HK,Hong Kong,ip-api,,
+45.74.31.41:10613,US,Eygelshoven,hproxy,8511,12.6
+47.90.167.27:8000,US,Charlottesville,ip-api,,
+47.90.167.27:60000,US,Charlottesville,ip-api,,
+47.252.18.37:80,US,Charlottesville,ip-api,,
+8.221.141.88:4321,JP,Tokyo,ip-api,,
+120.133.82.62:44085,CN,Chaowai,hproxy,22115,14.3
+47.90.167.27:800,US,Charlottesville,ip-api,,
+47.250.11.111:199,MY,Kuala Lumpur,ip-api,,
+45.74.31.40:6534,NL,Eygelshoven,ip-api,,
+8.130.90.177:1080,CN,Beijing,ip-api,,
+45.74.31.41:5097,NL,Eygelshoven,ip-api,,
+8.130.37.235:3129,CN,Beijing,ip-api,,
+45.74.31.42:10593,NL,Eygelshoven,ip-api,,
+47.238.60.156:8123,HK,Hong Kong,ip-api,,
+45.74.31.42:14774,US,Eygelshoven,hproxy,4291,9.1
+45.74.31.47:4039,NL,Eygelshoven,ip-api,,
+45.74.31.42:7612,US,Eygelshoven,hproxy,17299,3.6
+45.89.188.31:1080,RU,Moscow,ip-api,,
+45.74.31.40:7593,NL,Eygelshoven,ip-api,,
+47.250.155.254:9080,MY,Kuala Lumpur,ip-api,,
+47.250.155.254:9098,MY,Kuala Lumpur,ip-api,,
+45.74.31.40:4064,NL,Eygelshoven,ip-api,,
+120.133.82.62:44237,CN,Qujing,hproxy,4191,25.2
+45.74.31.47:4367,US,Eygelshoven,hproxy,3774,11.9
+45.74.31.47:5104,NL,Eygelshoven,ip-api,,
+45.74.31.40:4924,US,Eygelshoven,hproxy,1443,6.0
+8.211.194.85:808,GB,London,ip-api,,
+47.91.110.148:20,AE,Dubai,ip-api,,
+47.91.110.148:8008,AE,Dubai,ip-api,,
+47.91.110.148:1266,AE,Dubai,ip-api,,
+45.74.31.42:7981,NL,Eygelshoven,ip-api,,
+47.89.159.212:6379,US,Charlottesville,ip-api,,
+45.74.31.47:10140,NL,Eygelshoven,ip-api,,
+45.74.31.42:14406,NL,Eygelshoven,ip-api,,
+8.211.194.85:8080,GB,London,ip-api,,
+8.211.42.167:80,DE,Frankfurt am Main,ip-api,,
+47.238.134.126:1081,HK,Hong Kong,ip-api,,
+8.211.194.85:10000,GB,London,ip-api,,
+47.250.155.254:8003,MY,Kuala Lumpur,ip-api,,
+45.74.31.42:17306,NL,Eygelshoven,ip-api,,
+47.250.11.111:161,MY,Kuala Lumpur,ip-api,,
+45.74.31.41:4191,NL,Eygelshoven,ip-api,,
+45.74.31.41:4459,NL,Eygelshoven,ip-api,,
+45.74.31.42:7275,NL,Eygelshoven,ip-api,,
+45.74.31.40:9560,NL,Eygelshoven,ip-api,,
+149.129.226.9:1081,ID,Jakarta,ip-api,,
+45.74.31.40:12336,US,Eygelshoven,hproxy,3450,13.3
+120.133.82.62:44202,CN,Chaowai,hproxy,8160,15.0
+45.74.31.42:5126,NL,Eygelshoven,ip-api,,
+47.237.2.245:3129,SG,Singapore,ip-api,,
+8.211.49.86:6666,DE,Frankfurt am Main,ip-api,,
+8.130.90.177:3129,CN,Beijing,ip-api,,
+8.215.12.103:8006,ID,Jakarta,ip-api,,
+8.215.12.103:808,ID,Jakarta,ip-api,,
+8.211.49.86:80,DE,Frankfurt am Main,ip-api,,
+8.220.204.215:8080,KR,Seoul,ip-api,,
+45.74.31.42:4143,NL,Eygelshoven,ip-api,,
+8.220.205.172:9090,KR,Seoul,ip-api,,
+45.74.31.47:4179,NL,Eygelshoven,ip-api,,
+45.74.31.41:4161,NL,Eygelshoven,ip-api,,
+8.220.204.215:8888,KR,Seoul,ip-api,,
+62.60.210.173:1080,IR,Tehran,ip-api,,
+8.215.12.103:1080,ID,Jakarta,ip-api,,
+8.220.141.8:8443,PH,Manila,ip-api,,
+47.254.36.213:8060,US,Minkler,ip-api,,
+8.213.197.208:8443,TH,Bangkok,ip-api,,
+45.74.31.40:12341,NL,Eygelshoven,ip-api,,
+8.211.195.173:8081,GB,London,ip-api,,
+47.238.134.126:18080,HK,Hong Kong,ip-api,,
+47.251.87.199:20125,US,Minkler,ip-api,,
+8.220.141.8:8081,PH,Manila,ip-api,,
+45.74.31.47:9460,NL,Eygelshoven,ip-api,,
+8.213.197.208:9091,TH,Bangkok,ip-api,,
+8.213.197.208:8008,TH,Bangkok,ip-api,,
+120.133.82.62:44245,CN,Chaowai,hproxy,14482,15.6
+45.74.31.42:7090,NL,Eygelshoven,ip-api,,
+47.237.107.41:443,SG,Singapore,ip-api,,
+120.133.82.62:44124,CN,Chengdu,hproxy,8929,18.3
+45.74.31.40:12956,NL,Eygelshoven,ip-api,,
+45.74.31.40:10259,US,Eygelshoven,hproxy,4228,8.0
+47.250.159.65:1081,MY,Kuala Lumpur,ip-api,,
+45.74.31.40:12241,NL,Eygelshoven,ip-api,,
+47.237.2.245:80,SG,Singapore,ip-api,,
+120.133.82.62:44026,CN,Chaowai,hproxy,30824,14.8
+149.129.255.179:80,ID,Jakarta,ip-api,,
+120.133.82.62:44146,CN,Chaowai,hproxy,11296,19.1
+45.74.31.40:11843,NL,Eygelshoven,ip-api,,
+47.89.159.212:9098,US,Charlottesville,ip-api,,
+8.211.49.86:17,DE,Frankfurt am Main,ip-api,,
+47.237.2.245:1234,SG,Singapore,ip-api,,
+45.74.31.42:4312,NL,Eygelshoven,ip-api,,
+47.251.87.199:9080,US,Minkler,ip-api,,
+8.212.151.166:1337,PH,Manila,ip-api,,
+45.74.31.41:7230,US,Eygelshoven,hproxy,1136,9.9
+45.74.31.41:4177,US,Eygelshoven,hproxy,10937,16.2
+8.212.151.166:4145,PH,Manila,ip-api,,
+45.74.31.42:9354,NL,Eygelshoven,ip-api,,
+45.74.31.42:4522,US,Eygelshoven,hproxy,3220,10.3
+45.74.31.42:4030,NL,Eygelshoven,ip-api,,
+93.100.74.173:8088,RU,St Petersburg,ip-api,,
+45.74.31.42:5665,NL,Eygelshoven,ip-api,,
+45.74.31.41:5582,NL,Eygelshoven,ip-api,,
+8.211.195.139:2000,GB,London,ip-api,,
+45.74.31.40:4127,NL,Eygelshoven,ip-api,,
+8.211.51.115:9999,DE,Frankfurt am Main,ip-api,,
+45.74.31.41:4755,US,Eygelshoven,hproxy,5685,26.2
+45.74.31.42:40046,US,Eygelshoven,hproxy,7695,12.6
+8.211.51.115:10,DE,Frankfurt am Main,ip-api,,
+47.237.107.41:2000,SG,Singapore,ip-api,,
+185.108.76.197:9050,DE,Managua,hproxy,3545,11.2
+45.74.31.47:4143,US,Eygelshoven,hproxy,7696,10.0
+138.197.148.194:9050,CA,Toronto,ip-api,,
+45.74.31.47:6590,NL,Eygelshoven,ip-api,,
+45.74.31.41:11951,NL,Eygelshoven,ip-api,,
+45.74.31.40:7122,NL,Eygelshoven,ip-api,,
+45.74.31.42:9530,NL,Eygelshoven,ip-api,,
+45.74.31.42:5317,NL,Eygelshoven,ip-api,,
+45.74.31.42:8391,NL,Eygelshoven,ip-api,,
+45.74.31.40:4030,NL,Eygelshoven,ip-api,,
+47.238.130.212:443,HK,Hong Kong,ip-api,,
+45.74.31.47:9597,US,Eygelshoven,hproxy,5523,14.1
+45.74.31.41:5466,NL,Eygelshoven,ip-api,,
+47.252.11.233:91,US,Charlottesville,ip-api,,
+45.74.31.41:5340,NL,Eygelshoven,ip-api,,
+45.74.31.41:5363,US,Eygelshoven,hproxy,7380,12.1
+156.225.31.18:7890,SC,,hproxy,8784,30.9
+45.74.31.41:5464,NL,Eygelshoven,ip-api,,
+47.91.89.3:8888,DE,Frankfurt am Main,ip-api,,
+45.74.31.42:21768,NL,Eygelshoven,ip-api,,
+45.74.31.41:4253,NL,Eygelshoven,ip-api,,
+45.74.31.42:4127,NL,Eygelshoven,ip-api,,
+47.238.130.212:312,HK,Hong Kong,ip-api,,
+149.129.226.9:8000,ID,Jakarta,ip-api,,
+8.213.222.157:8081,TH,Bangkok,ip-api,,
+45.74.31.42:9324,NL,Eygelshoven,ip-api,,
+45.74.31.41:5285,NL,Eygelshoven,ip-api,,
+45.74.31.40:7149,NL,Eygelshoven,ip-api,,
+45.74.31.41:5305,NL,Eygelshoven,ip-api,,
+45.74.31.42:6037,US,Eygelshoven,hproxy,17033,3.9
+45.74.31.47:5302,NL,Eygelshoven,ip-api,,
+45.74.31.40:4069,NL,Eygelshoven,ip-api,,
+45.74.31.47:6260,NL,Eygelshoven,ip-api,,
+45.74.31.47:4659,NL,Eygelshoven,ip-api,,
+45.74.31.41:5895,NL,Eygelshoven,ip-api,,
+45.74.31.42:4083,US,Eygelshoven,hproxy,6888,9.5
+45.74.31.47:5582,NL,Eygelshoven,ip-api,,
+45.74.31.41:6185,US,Eygelshoven,hproxy,2186,11.9
+45.74.31.47:8451,US,Eygelshoven,hproxy,9366,18.4
+8.221.138.111:9000,JP,Tokyo,ip-api,,
+45.74.31.41:4997,NL,Eygelshoven,ip-api,,
+45.74.31.41:5364,NL,Eygelshoven,ip-api,,
+45.74.31.47:4379,US,Eygelshoven,hproxy,14052,8.9
+45.74.31.40:6632,NL,Eygelshoven,ip-api,,
+45.74.31.42:4796,US,Eygelshoven,hproxy,6162,7.0
+45.74.31.40:8139,NL,Eygelshoven,ip-api,,
+45.74.31.42:4251,NL,Eygelshoven,ip-api,,
+45.74.31.42:7583,NL,Eygelshoven,ip-api,,
+45.74.31.40:9003,NL,Eygelshoven,ip-api,,
+47.250.159.65:8181,MY,Kuala Lumpur,ip-api,,
+45.74.31.42:4318,NL,Eygelshoven,ip-api,,
+45.74.31.47:5465,US,Eygelshoven,hproxy,9209,8.9
+47.82.107.150:1011,HK,Hong Kong,ip-api,,
+45.74.31.42:8214,US,Eygelshoven,hproxy,7487,6.7
+45.74.31.47:5119,NL,Eygelshoven,ip-api,,
+45.74.31.42:16030,NL,Eygelshoven,ip-api,,
+45.74.31.41:5377,NL,Eygelshoven,ip-api,,
+103.96.233.10:1080,AF,Kabul,hproxy,4329,18.3
+45.74.31.41:5801,NL,Eygelshoven,ip-api,,
+45.74.31.40:6899,NL,Eygelshoven,ip-api,,
+45.74.31.41:13686,NL,Eygelshoven,ip-api,,
+45.74.31.41:10584,NL,Eygelshoven,ip-api,,
+120.133.82.62:44219,CN,Chaowai,hproxy,8533,16.9
+8.212.151.166:8888,PH,Manila,ip-api,,
+45.74.31.41:5375,US,Eygelshoven,hproxy,7581,11.4
+45.74.31.46:11381,NL,Eygelshoven,ip-api,,
+45.74.31.42:4035,NL,Eygelshoven,ip-api,,
+103.74.93.217:10808,RU,Moscow,ip-api,,
+8.221.139.222:80,JP,Tokyo,ip-api,,
+47.252.11.233:20000,US,Charlottesville,ip-api,,
+45.74.31.41:5295,US,Eygelshoven,hproxy,3730,2.9
+47.91.89.3:1080,DE,Frankfurt am Main,ip-api,,
+45.74.31.40:7603,NL,Eygelshoven,ip-api,,
+45.74.31.42:7416,NL,Eygelshoven,ip-api,,
+93.91.162.222:1080,RU,,hproxy,3864,13.8
+45.74.31.42:7685,NL,Eygelshoven,ip-api,,
+8.219.229.53:1081,SG,Singapore,ip-api,,
+8.219.229.53:443,SG,Singapore,ip-api,,
+104.161.23.122:5005,US,Phoenix,ip-api,,
+43.252.238.252:69,ID,,hproxy,11370,9.9
+45.74.31.40:9618,NL,Eygelshoven,ip-api,,
+45.74.31.40:12024,NL,Eygelshoven,ip-api,,
+45.74.31.42:13839,US,Eygelshoven,hproxy,9751,15.6
+95.217.167.252:11116,FI,Helsinki,ip-api,,
+45.74.31.42:8076,NL,Eygelshoven,ip-api,,
+45.74.31.40:10179,US,Eygelshoven,hproxy,5007,8.8
+45.74.31.42:14921,NL,Eygelshoven,ip-api,,
+45.74.31.42:5439,NL,Eygelshoven,ip-api,,
+8.213.222.247:8888,TH,Bangkok,ip-api,,
+167.86.86.221:9050,DE,Nuremberg,hproxy,17721,14.1
+8.213.222.247:3333,TH,Bangkok,ip-api,,
+45.74.31.40:10354,US,Eygelshoven,hproxy,4626,9.0
+45.74.31.42:6901,NL,Eygelshoven,ip-api,,
+166.159.225.82:1080,US,Chicago Ridge,ip-api,,
+45.74.31.41:4061,US,Eygelshoven,hproxy,11358,8.1
+135.106.174.79:1080,RU,Moscow,ip-api,,
+45.74.31.41:5904,NL,Eygelshoven,ip-api,,
+45.74.31.40:4031,US,Eygelshoven,hproxy,5851,5.6
+45.74.31.46:12919,NL,Eygelshoven,ip-api,,
+45.74.31.41:4016,US,Eygelshoven,hproxy,8673,13.4
+45.74.31.42:7861,NL,Eygelshoven,ip-api,,
+45.74.31.42:6515,US,Eygelshoven,hproxy,25932,11.7
+45.74.31.42:6819,NL,Eygelshoven,ip-api,,
+120.133.82.62:44187,CN,Guangzhou,hproxy,3337,18.6
+132.145.125.61:1080,JP,Inzai,hproxy,5184,9.3
+47.91.29.151:3129,JP,Tokyo,ip-api,,
+8.213.134.213:2000,KR,Seoul,ip-api,,
+45.74.31.42:6291,US,Eygelshoven,hproxy,4258,7.3
+47.238.128.246:1081,HK,Hong Kong,ip-api,,
+45.74.31.40:7094,NL,Eygelshoven,ip-api,,
+120.133.82.62:44174,CN,Chaowai,hproxy,6355,19.7
+45.74.31.42:4086,NL,Eygelshoven,ip-api,,
+45.74.31.47:7088,NL,Eygelshoven,ip-api,,
+45.74.31.40:4080,US,Eygelshoven,hproxy,7291,7.9
+8.211.200.183:6969,GB,London,ip-api,,
+47.252.18.37:8123,US,Charlottesville,ip-api,,
+47.252.18.37:8834,US,Charlottesville,ip-api,,
+47.238.128.246:5000,HK,Hong Kong,ip-api,,
+120.133.82.62:44231,CN,Chaowai,hproxy,23916,14.3
+45.74.31.47:6198,US,Eygelshoven,hproxy,1726,11.1
+47.91.121.127:20,AE,Dubai,ip-api,,
+45.74.31.47:4350,NL,Eygelshoven,ip-api,,
+47.91.29.151:6666,JP,Tokyo,ip-api,,
+45.74.31.41:9844,NL,Eygelshoven,ip-api,,
+45.74.31.41:15777,NL,Eygelshoven,ip-api,,
+47.250.159.65:59394,MY,Kuala Lumpur,ip-api,,
+45.74.31.41:4410,NL,Eygelshoven,ip-api,,
+47.237.107.41:6379,SG,Singapore,ip-api,,
+47.91.115.179:7890,AE,Dubai,ip-api,,
+47.251.87.74:1080,US,Minkler,ip-api,,
+8.212.165.164:5001,PH,Manila,ip-api,,
+47.91.115.179:8090,AE,Dubai,ip-api,,
+47.250.177.202:999,MY,Kuala Lumpur,ip-api,,
+120.133.82.62:44212,CN,Chaowai,hproxy,19617,13.7
+45.74.31.42:8306,NL,Eygelshoven,ip-api,,
+45.74.31.47:8706,US,Eygelshoven,hproxy,2239,14.5
+47.238.130.212:1081,HK,Hong Kong,ip-api,,
+45.74.31.47:8624,NL,Eygelshoven,ip-api,,
+45.74.31.40:5479,US,Eygelshoven,hproxy,2163,15.5
+45.74.31.41:4333,NL,Eygelshoven,ip-api,,
+45.74.31.42:9079,NL,Eygelshoven,ip-api,,
+8.212.168.170:5060,PH,Manila,ip-api,,
+45.74.31.42:16525,NL,Eygelshoven,ip-api,,
+8.212.168.170:59394,PH,Manila,ip-api,,
+8.213.134.213:1080,KR,Seoul,ip-api,,
+45.74.31.47:4020,NL,Eygelshoven,ip-api,,
+47.91.115.179:8443,AE,Dubai,ip-api,,
+45.74.31.42:4071,US,Eygelshoven,hproxy,3890,10.1
+120.133.82.62:44068,CN,Chaowai,hproxy,40701,27.6
+120.133.82.62:44078,CN,Qingyuan,hproxy,6638,15.2
+45.74.31.40:8532,NL,Eygelshoven,ip-api,,
+45.74.31.41:5218,NL,Eygelshoven,ip-api,,
+47.74.46.81:4002,JP,Tokyo,ip-api,,
+45.74.31.40:4126,NL,Eygelshoven,ip-api,,
+8.211.51.115:4145,DE,Frankfurt am Main,ip-api,,
+45.74.31.41:16403,NL,Eygelshoven,ip-api,,
+45.74.31.42:9687,NL,Eygelshoven,ip-api,,
+45.74.31.40:12837,NL,Eygelshoven,ip-api,,
+47.251.87.74:8060,US,Minkler,ip-api,,
+47.252.11.233:999,US,Charlottesville,ip-api,,
+8.220.204.215:4145,KR,Seoul,ip-api,,
+8.130.54.67:9080,CN,Beijing,ip-api,,
+8.220.204.92:8443,KR,Seoul,ip-api,,
+45.74.31.42:10244,NL,Eygelshoven,ip-api,,
+47.89.159.212:11,US,Charlottesville,ip-api,,
+120.133.82.62:44007,CN,Chaowai,hproxy,10867,14.5
+45.74.31.47:5733,NL,Eygelshoven,ip-api,,
+45.74.31.40:6136,NL,Eygelshoven,ip-api,,
+45.74.31.42:9459,NL,Eygelshoven,ip-api,,
+149.129.226.9:8118,ID,Jakarta,ip-api,,
+45.74.31.42:6650,NL,Eygelshoven,ip-api,,
+47.250.177.202:2000,MY,Kuala Lumpur,ip-api,,
+8.215.3.250:87,ID,Jakarta,ip-api,,
+8.215.3.250:18080,ID,Jakarta,ip-api,,
+8.213.134.213:3128,KR,Seoul,ip-api,,
+149.129.255.179:10443,ID,Jakarta,ip-api,,
+149.129.255.179:51,ID,Jakarta,ip-api,,
+45.74.31.41:4231,US,Eygelshoven,hproxy,7440,13.0
+45.74.31.47:4663,NL,Eygelshoven,ip-api,,
+45.74.31.47:7948,US,Eygelshoven,hproxy,4509,8.8
+45.74.31.47:5899,US,Eygelshoven,hproxy,8312,5.3
+45.74.31.41:15088,NL,Eygelshoven,ip-api,,
+8.213.222.157:8999,TH,Bangkok,ip-api,,
+120.133.82.62:44232,CN,Chaowai,hproxy,11096,21.8
+8.219.229.53:111,SG,Singapore,ip-api,,
+8.220.136.174:20000,PH,Manila,ip-api,,
+8.220.136.174:5800,PH,Manila,ip-api,,
+45.74.31.40:6472,NL,Eygelshoven,ip-api,,
+8.211.42.167:51,DE,Frankfurt am Main,ip-api,,
+45.74.31.42:7088,NL,Eygelshoven,ip-api,,
+45.74.31.42:8388,NL,Eygelshoven,ip-api,,
+47.237.92.86:1081,SG,Singapore,ip-api,,
+8.213.222.247:6379,TH,Bangkok,ip-api,,
+8.211.195.139:4145,GB,London,ip-api,,
+45.74.31.42:9043,US,Eygelshoven,hproxy,5894,12.3
+47.251.74.38:3128,US,Minkler,ip-api,,
+47.251.74.38:1081,US,Minkler,ip-api,,
+8.220.141.8:808,PH,Manila,ip-api,,
+45.74.31.41:10688,NL,Eygelshoven,ip-api,,
+45.74.31.41:5361,NL,Eygelshoven,ip-api,,
+45.74.31.42:7509,NL,Eygelshoven,ip-api,,
+8.130.74.114:3128,CN,Beijing,ip-api,,
+45.74.31.40:12579,NL,Eygelshoven,ip-api,,
+8.209.96.245:8123,DE,Frankfurt am Main,ip-api,,
+8.209.96.245:8080,DE,Frankfurt am Main,ip-api,,
+8.209.96.245:1099,DE,Frankfurt am Main,ip-api,,
+45.74.31.42:4124,NL,Eygelshoven,ip-api,,
+8.209.96.245:4153,DE,Frankfurt am Main,ip-api,,
+45.74.31.41:17911,NL,Eygelshoven,ip-api,,
+8.211.200.183:10002,GB,London,ip-api,,
+47.82.68.124:1011,HK,Hong Kong,ip-api,,
+120.133.82.62:44170,CN,Chaowai,hproxy,11652,17.7
+77.239.108.222:11043,NL,Amsterdam,ip-api,,
+104.161.23.122:5037,US,Phoenix,ip-api,,
+8.212.165.164:999,PH,Manila,ip-api,,
+89.168.67.102:1080,DE,Frankfurt am Main,hproxy,3595,12.9
+45.74.31.42:7113,NL,Eygelshoven,ip-api,,
+138.199.221.100:9050,DE,Nuremberg,ip-api,,
+45.74.31.47:4290,US,Eygelshoven,hproxy,2303,12.3
+45.74.31.42:7750,NL,Eygelshoven,ip-api,,
+45.74.31.42:7699,NL,Eygelshoven,ip-api,,
+77.90.15.84:1080,NL,Eygelshoven,ip-api,,
+45.74.31.41:15895,NL,Eygelshoven,ip-api,,
+45.74.31.40:12901,NL,Eygelshoven,ip-api,,
+188.187.3.75:1080,RU,St Petersburg,ip-api,,
+77.239.108.222:11054,NL,Amsterdam,ip-api,,
+45.74.31.42:18757,US,Eygelshoven,hproxy,13234,8.0
+80.78.25.87:9050,SE,Stockholm,ip-api,,
+120.133.82.62:44145,CN,Chaowai,hproxy,12728,16.5
+45.74.31.42:6922,NL,Eygelshoven,ip-api,,
+120.133.82.62:44193,CN,Chaowai,hproxy,8400,15.8
+45.74.31.42:13361,NL,Eygelshoven,ip-api,,
+120.133.82.62:44083,CN,Chaowai,hproxy,39089,19.9
+120.133.82.62:44234,CN,Chaowai,hproxy,17045,21.3
+120.133.82.62:44071,CN,Chaowai,hproxy,50601,19.2
+120.133.82.62:44019,CN,Chaowai,hproxy,8265,19.3
+120.133.82.62:44206,CN,Chaowai,hproxy,10814,15.7
+120.133.82.62:44036,CN,Changchun,hproxy,16743,21.1
+45.74.31.40:14849,NL,Eygelshoven,ip-api,,
+45.74.31.40:12748,NL,Eygelshoven,ip-api,,
+120.133.82.62:44004,CN,Chaowai,hproxy,11400,13.6
+45.74.31.40:13381,NL,Eygelshoven,ip-api,,
+120.133.82.62:44178,CN,Shenzhen,hproxy,21542,18.4
+45.74.31.42:26185,NL,Eygelshoven,ip-api,,
+45.74.31.42:24050,US,Eygelshoven,hproxy,4361,7.5
+45.74.31.42:12877,NL,Eygelshoven,ip-api,,
+8.220.205.172:9098,KR,Seoul,ip-api,,
+8.220.205.172:9000,KR,Seoul,ip-api,,
+45.74.31.47:16807,NL,Eygelshoven,ip-api,,
+45.74.31.47:8777,NL,Eygelshoven,ip-api,,
+107.174.30.93:1080,US,Dallas,hproxy,505,21.5
+45.74.31.42:14927,NL,Eygelshoven,ip-api,,
+45.74.31.40:12469,NL,Eygelshoven,ip-api,,
+45.74.31.42:15299,US,Eygelshoven,hproxy,4938,10.0
+45.74.31.40:11481,NL,Eygelshoven,ip-api,,
+45.74.31.41:6341,US,Eygelshoven,hproxy,8599,19.1
+45.74.31.40:12195,NL,Eygelshoven,ip-api,,
+47.251.74.38:8009,US,Minkler,ip-api,,
+45.74.31.42:14917,NL,Eygelshoven,ip-api,,
+47.82.67.198:1011,HK,Hong Kong,ip-api,,
+45.74.31.42:19789,NL,Eygelshoven,ip-api,,
+45.74.31.42:38808,NL,Eygelshoven,ip-api,,
+45.74.31.42:12902,NL,Eygelshoven,ip-api,,
+8.212.165.164:2080,PH,Manila,ip-api,,
+45.74.31.42:15183,NL,Eygelshoven,ip-api,,
+45.74.31.41:11563,NL,Eygelshoven,ip-api,,
+8.213.156.191:8001,KR,Seoul,ip-api,,
+45.74.31.42:17039,NL,Eygelshoven,ip-api,,
+8.213.156.191:7010,KR,Seoul,ip-api,,
+45.74.31.40:7190,US,Eygelshoven,hproxy,1878,4.5
+8.213.222.157:5060,TH,Bangkok,ip-api,,
+47.91.121.127:81,AE,Dubai,ip-api,,
+5.75.133.113:10804,DE,Nuremberg,ip-api,,
+45.74.31.47:4118,NL,Eygelshoven,ip-api,,
+45.74.31.41:4458,NL,Eygelshoven,ip-api,,
+47.237.92.86:1025,SG,Singapore,ip-api,,
+45.74.31.42:8282,NL,Eygelshoven,ip-api,,
+47.251.87.199:2083,US,Minkler,ip-api,,
+45.74.31.42:7532,NL,Eygelshoven,ip-api,,
+45.74.31.40:12845,NL,Eygelshoven,ip-api,,
+47.237.92.86:45,SG,Singapore,ip-api,,
+120.133.82.62:44066,CN,Chaowai,ip-api,,
+120.133.82.62:44144,CN,Zunyi,hproxy,12554,18.6
+45.74.31.40:12965,NL,Eygelshoven,ip-api,,
+8.220.204.92:41,KR,Seoul,ip-api,,
+8.220.204.92:1081,KR,Seoul,ip-api,,
+45.74.31.42:6238,US,Eygelshoven,hproxy,5304,3.9
+47.82.76.75:1011,HK,Hong Kong,ip-api,,
+45.74.31.42:6419,NL,Eygelshoven,ip-api,,
+45.74.31.42:17846,NL,Eygelshoven,ip-api,,
+8.213.195.191:8000,TH,Bangkok,ip-api,,
+45.74.31.47:9951,NL,Eygelshoven,ip-api,,
+120.133.82.62:44060,CN,Chaowai,hproxy,11060,16.2
+120.133.82.62:44168,CN,Chaowai,hproxy,13921,14.9
+45.74.31.41:4870,NL,Eygelshoven,ip-api,,
+8.213.195.191:8060,TH,Bangkok,ip-api,,
+103.82.193.105:9191,VN,Thanh Khê,ip-api,,
+161.35.90.93:1081,CA,Amsterdam,relayglass,1542,58.7
+161.35.90.93:1083,ES,Amsterdam,relayglass,291,69.4
+77.239.108.222:11024,NL,Amsterdam,ip-api,,
+104.161.23.122:5054,US,Phoenix,ip-api,,
+47.82.87.56:1011,HK,Hong Kong,ip-api,,
+161.35.90.93:1082,NL,Amsterdam,ip-api,,
+45.74.31.42:14146,NL,Eygelshoven,ip-api,,
+120.133.82.62:44141,CN,Chaowai,hproxy,10036,14.6
+213.35.122.117:1080,SG,,relayglass,966,99.7
+120.133.82.62:44201,CN,Chaowai,hproxy,9359,21.2
+120.133.82.62:44142,CN,Chaowai,hproxy,12758,14.5
+8.220.136.174:80,PH,Manila,ip-api,,
+138.124.125.198:1080,GB,Coventry,hproxy,974,9.6
+45.74.31.47:7523,NL,Eygelshoven,ip-api,,
+8.213.156.191:12000,KR,Seoul,ip-api,,
+45.74.31.41:16137,NL,Eygelshoven,ip-api,,
+8.211.42.167:111,DE,Frankfurt am Main,hproxy,4985,6.2
+104.161.23.122:5009,US,Phoenix,ip-api,,
+104.161.23.122:5077,US,Phoenix,ip-api,,
+45.74.31.42:5668,NL,Eygelshoven,ip-api,,
+47.74.46.81:443,JP,Tokyo,ip-api,,
+45.74.31.42:20250,NL,Eygelshoven,ip-api,,
+45.74.31.42:8088,NL,Eygelshoven,ip-api,,
+45.74.31.42:10383,NL,Eygelshoven,ip-api,,
+104.161.23.122:5003,US,Phoenix,ip-api,,
+45.74.31.41:16452,NL,Eygelshoven,ip-api,,
+45.74.31.42:18777,NL,Eygelshoven,ip-api,,
+120.133.82.62:44175,CN,Chaowai,hproxy,9097,21.5
+46.173.26.104:1080,RU,St Petersburg,ip-api,,
+120.133.82.62:44115,CN,Chengdu,hproxy,10740,21.4
+120.133.82.62:44160,CN,Chaowai,hproxy,8412,16.5
+146.56.158.84:22222,KR,Seoul,ip-api,,
+120.133.82.62:44192,CN,Nanning,hproxy,9946,17.6
+120.133.82.62:44130,CN,Chaowai,hproxy,8084,19.7
+120.133.82.62:44001,CN,Chaowai,hproxy,10717,16.3
+154.62.226.187:9051,ES,Madrid,ip-api,,
+130.61.213.44:1080,DE,Frankfurt am Main,ip-api,,
+45.74.31.42:17354,US,Eygelshoven,hproxy,1303,6.7
+120.133.82.62:44096,CN,Chaowai,hproxy,51833,20.0
+120.133.82.62:44227,CN,Chaowai,hproxy,8465,16.7
+45.74.31.42:17384,NL,Eygelshoven,ip-api,,
+104.161.23.122:5002,US,Phoenix,ip-api,,
+120.133.82.62:44167,CN,Chaowai,hproxy,7331,16.7
+120.133.82.62:44081,CN,Chaowai,hproxy,10091,14.0
+45.74.31.41:15874,NL,Eygelshoven,ip-api,,
+8.212.168.170:8443,PH,Manila,ip-api,,
+47.90.149.238:1036,US,Charlottesville,ip-api,,
+47.90.149.238:8888,US,Charlottesville,hproxy,9180,2.0
+8.130.71.75:81,CN,Beijing,ip-api,,
+120.133.82.62:44024,CN,Chaowai,ip-api,,
+45.74.31.42:20025,NL,Eygelshoven,ip-api,,
+120.133.82.62:44105,CN,Chaowai,hproxy,4438,13.8
+45.74.31.41:16440,NL,Eygelshoven,ip-api,,
+163.172.80.153:1080,FR,Paris,hproxy,601,5.2
+120.133.82.62:44210,CN,Chaowai,hproxy,16966,21.1
+45.74.31.42:5303,US,Eygelshoven,hproxy,6652,7.5
+188.127.224.164:2080,RU,Moscow,ip-api,,
+45.74.31.40:17682,NL,Eygelshoven,ip-api,,
+45.74.31.40:12609,NL,Eygelshoven,ip-api,,
+45.74.31.40:12824,NL,Eygelshoven,ip-api,,
+45.74.31.40:13235,NL,Eygelshoven,ip-api,,
+45.74.31.40:16325,NL,Eygelshoven,ip-api,,
+45.74.31.42:12798,NL,Eygelshoven,ip-api,,
+77.239.108.222:11095,NL,Amsterdam,ip-api,,
+47.237.0.133:1088,SG,Singapore,ip-api,,
+8.213.215.187:2000,TH,Bangkok,ip-api,,
+47.236.246.201:1100,SG,Singapore,ip-api,,
+8.213.215.187:1080,TH,Bangkok,ip-api,,
+120.133.82.62:44056,CN,Chaowai,hproxy,6272,18.4
+8.213.215.187:8081,TH,Bangkok,ip-api,,
+45.74.31.42:17494,NL,Eygelshoven,ip-api,,
+47.238.128.246:4002,HK,Hong Kong,ip-api,,
+45.74.31.40:15696,NL,Eygelshoven,ip-api,,
+47.74.46.81:8093,JP,Tokyo,ip-api,,
+45.74.31.40:12801,NL,Eygelshoven,ip-api,,
+45.74.31.41:14000,NL,Eygelshoven,ip-api,,
+47.76.144.139:9443,HK,Hong Kong,ip-api,,
+47.91.121.127:1111,AE,Dubai,ip-api,,
+47.76.144.139:800,HK,Hong Kong,ip-api,,
+8.130.37.235:3128,CN,Beijing,ip-api,,
+45.74.31.40:10455,US,Eygelshoven,hproxy,9679,5.6
+45.74.31.40:12852,NL,Eygelshoven,ip-api,,
+45.74.31.42:7634,NL,Eygelshoven,ip-api,,
+45.74.31.40:11541,NL,Eygelshoven,ip-api,,
+45.74.31.41:8657,US,Eygelshoven,hproxy,2177,23.0
+45.74.31.42:17903,NL,Eygelshoven,ip-api,,
+8.130.37.235:8119,CN,Beijing,ip-api,,
+45.74.31.42:15414,US,Eygelshoven,hproxy,5059,10.1
+45.74.31.42:20569,NL,Eygelshoven,ip-api,,
+45.74.31.42:22610,NL,Eygelshoven,ip-api,,
+185.193.26.120:9050,LT,,hproxy,9305,2.7
+45.74.31.40:11227,NL,Eygelshoven,ip-api,,
+120.133.82.62:44013,CN,Chaowai,hproxy,7151,19.7
+45.74.31.41:9587,NL,Eygelshoven,ip-api,,
+103.211.32.119:10801,HK,Chai Wan,ip-api,,
+157.245.29.92:1080,GB,Slough,ip-api,,
+45.74.31.42:13239,NL,Eygelshoven,ip-api,,
+45.74.31.40:13040,NL,Eygelshoven,ip-api,,
+45.74.31.40:12853,NL,Eygelshoven,ip-api,,
+8.221.138.111:4002,JP,Tokyo,ip-api,,
+8.130.36.163:9999,CN,Beijing,ip-api,,
+45.74.31.42:15948,NL,Eygelshoven,ip-api,,
+83.222.24.37:1080,RU,St Petersburg,hproxy,3521,37.5
+45.74.31.42:11677,NL,Eygelshoven,ip-api,,
+45.74.31.41:16643,NL,Eygelshoven,ip-api,,
+45.74.31.40:12477,NL,Eygelshoven,ip-api,,
+194.163.174.78:1085,FR,Lauterbourg,ip-api,,
+194.163.174.78:1081,FR,Lauterbourg,ip-api,,
+45.74.31.42:18177,NL,Eygelshoven,ip-api,,
+223.78.91.7:7897,CN,Jinan,ip-api,,
+120.24.22.233:1080,CN,Shenzhen,hproxy,3707,22.8
+194.163.174.78:1084,FR,Lauterbourg,ip-api,,
+194.163.174.78:1082,FR,Lauterbourg,ip-api,,
+45.74.31.41:9032,NL,Eygelshoven,ip-api,,
+45.74.31.47:6918,NL,Eygelshoven,ip-api,,
+120.133.82.62:44213,CN,Chaowai,hproxy,22473,15.2
+107.173.153.250:1080,US,Santa Clara,ip-api,,
+59.66.128.29:10808,CN,,hproxy,3134,6.2
+101.132.249.207:1337,CN,Shanghai,ip-api,,
+101.132.249.207:3129,CN,Shanghai,ip-api,,
+101.132.252.152:1081,CN,Shanghai,ip-api,,
+101.132.252.152:20,CN,Shanghai,ip-api,,
+101.200.158.109:30001,CN,Beijing,ip-api,,
+101.200.158.109:3128,CN,Beijing,ip-api,,
+101.200.158.109:80,CN,Beijing,ip-api,,
+101.200.158.109:8008,CN,Beijing,ip-api,,
+101.200.158.109:8080,CN,Beijing,ip-api,,
+101.200.158.109:8081,CN,Beijing,ip-api,,
+101.200.158.109:8800,CN,Beijing,ip-api,,
+101.200.158.109:8808,CN,Beijing,ip-api,,
+101.200.158.109:8880,CN,Beijing,ip-api,,
+101.200.158.109:9080,CN,Beijing,ip-api,,
+101.200.158.109:9200,CN,Beijing,ip-api,,
+39.102.208.149:5060,CN,Beijing,ip-api,,
+103.75.198.134:9051,DE,Frankfurt am Main,ip-api,,
+104.161.23.122:5012,US,Phoenix,ip-api,,
+104.161.23.122:5069,US,Phoenix,ip-api,,
+106.14.91.83:8080,CN,Shanghai,ip-api,,
+106.14.91.83:8081,CN,Shanghai,ip-api,,
+106.14.91.83:8082,CN,Shanghai,ip-api,,
+106.14.91.83:8123,CN,Shanghai,ip-api,,
+106.14.91.83:8181,CN,Shanghai,ip-api,,
+106.14.91.83:9080,CN,Shanghai,ip-api,,
+106.14.91.83:9098,CN,Shanghai,ip-api,,
+106.15.137.41:1337,CN,Shanghai,ip-api,,
+106.15.58.163:3129,CN,Shanghai,ip-api,,
+110.238.109.146:55443,SG,Singapore,ip-api,,
+110.238.116.82:8015,TH,Bangkok,ip-api,,
+110.238.116.82:999,TH,Bangkok,ip-api,,
+114.215.127.92:2080,CN,Qingdao,ip-api,,
+114.215.127.92:6379,CN,Qingdao,ip-api,,
+114.215.127.92:80,CN,Qingdao,ip-api,,
+114.215.127.92:8008,CN,Qingdao,ip-api,,
+113.250.190.81:32735,CN,Chongqing,ip-api,,
+114.215.127.92:8080,CN,Qingdao,ip-api,,
+114.215.127.92:8081,CN,Qingdao,ip-api,,
+114.215.127.92:8118,CN,Qingdao,ip-api,,
+114.215.127.92:9080,CN,Qingdao,ip-api,,
+114.215.127.92:9100,CN,Qingdao,ip-api,,
+115.29.148.215:45554,CN,Qingdao,ip-api,,
+115.29.149.2:8499,CN,Qingdao,ip-api,,
+116.63.130.30:30001,CN,Guiyang,ip-api,,
+120.133.82.62:44030,CN,Chaowai,hproxy,5593,20.5
+120.133.82.62:44023,CN,Chaowai,hproxy,11338,15.7
+120.133.82.62:44179,CN,Chaowai,hproxy,10736,20.1
+120.133.82.62:44031,CN,Chaowai,hproxy,35087,23.0
+120.133.82.62:44053,CN,Chaowai,hproxy,10452,16.7
+120.133.82.62:44173,CN,Haikou,hproxy,13074,11.6
+120.27.137.221:26839,CN,Hangzhou,ip-api,,
+120.133.82.62:44061,CN,Chaowai,hproxy,5804,15.1
+120.133.82.62:44062,CN,Chaowai,hproxy,8834,17.4
+120.133.82.62:44177,CN,Haikou,hproxy,16581,15.1
+120.133.82.62:44069,CN,Chaowai,hproxy,14481,15.3
+120.133.82.62:44182,CN,Chaowai,hproxy,8143,13.0
+120.133.82.62:44079,CN,Chaowai,hproxy,45678,15.6
+120.133.82.62:44191,CN,Chaowai,hproxy,11252,22.1
+120.133.82.62:44088,CN,Zhuhai,hproxy,41462,19.9
+120.133.82.62:44090,CN,Zhongshan,hproxy,20777,12.4
+120.133.82.62:44220,CN,Chaowai,hproxy,59395,14.0
+120.133.82.62:44008,CN,Chaowai,hproxy,16014,16.0
+120.133.82.62:44239,CN,Chaowai,hproxy,6978,9.6
+120.133.82.62:44017,CN,Shijiazhuang,hproxy,18167,19.5
+120.133.82.62:44127,CN,Hangzhou,hproxy,22810,13.7
+120.133.82.62:44250,CN,Chaowai,hproxy,14660,21.3
+120.133.82.62:44131,CN,Chaowai,hproxy,16942,14.6
+120.133.82.62:44140,CN,Chaowai,hproxy,7662,14.8
+120.220.197.196:59999,CN,,hproxy,1370,43.1
+120.133.82.62:44148,CN,Chaowai,hproxy,11981,15.2
+120.220.197.199:59999,CN,Guangzhou,ip-api,,
+120.133.82.62:44156,CN,Chaowai,hproxy,10285,26.2
+120.133.82.62:44162,CN,Chaowai,hproxy,28859,18.5
+120.133.82.62:44164,CN,Hefei,hproxy,3575,19.4
+120.25.189.254:3128,CN,Shenzhen,ip-api,,
+120.25.189.254:3129,CN,Shenzhen,ip-api,,
+120.25.189.254:5060,CN,Shenzhen,ip-api,,
+120.25.189.254:8008,CN,Shenzhen,ip-api,,
+120.25.189.254:8080,CN,Shenzhen,ip-api,,
+120.25.189.254:8081,CN,Shenzhen,ip-api,,
+121.43.154.123:8080,CN,Hangzhou,ip-api,,
+121.43.154.123:20000,CN,Hangzhou,ip-api,,
+120.25.189.254:8800,CN,Shenzhen,ip-api,,
+120.25.189.254:9080,CN,Shenzhen,ip-api,,
+120.25.189.254:9098,CN,Shenzhen,ip-api,,
+120.26.104.146:1111,CN,Hangzhou,ip-api,,
+120.26.104.146:6379,CN,Hangzhou,ip-api,,
+120.26.104.146:80,CN,Hangzhou,ip-api,,
+120.26.104.146:8008,CN,Hangzhou,ip-api,,
+120.26.104.146:8080,CN,Hangzhou,ip-api,,
+120.26.104.146:9080,CN,Hangzhou,ip-api,,
+120.26.104.146:9098,CN,Hangzhou,ip-api,,
+120.26.52.35:1111,CN,Hangzhou,ip-api,,
+120.26.52.35:3333,CN,Hangzhou,ip-api,,
+120.26.52.35:80,CN,Hangzhou,ip-api,,
+120.26.52.35:8080,CN,Hangzhou,ip-api,,
+120.26.52.35:8081,CN,Hangzhou,ip-api,,
+121.43.154.123:80,CN,Hangzhou,ip-api,,
+120.79.7.173:8085,CN,Shenzhen,ip-api,,
+121.43.109.88:1111,CN,Hangzhou,ip-api,,
+121.43.109.88:3128,CN,Hangzhou,ip-api,,
+121.43.109.88:8047,CN,Hangzhou,ip-api,,
+121.43.109.88:8080,CN,Hangzhou,ip-api,,
+124.70.221.252:8499,CN,Shanghai,ip-api,,
+125.141.133.46:5566,KR,Gwanak-gu,ip-api,,
+125.141.133.48:5566,KR,Gwanak-gu,ip-api,,
+13.232.79.199:1080,IN,Mumbai,ip-api,,
+139.196.175.68:8080,CN,Shanghai,ip-api,,
+139.196.214.238:10001,CN,Shanghai,ip-api,,
+139.196.95.28:7890,CN,Shanghai,hproxy,1629,78.8
+139.224.186.221:1111,CN,Shanghai,ip-api,,
+139.224.186.221:6666,CN,Shanghai,ip-api,,
+139.224.186.221:7878,CN,Shanghai,ip-api,,
+139.224.186.221:80,CN,Shanghai,ip-api,,
+139.224.186.221:8081,CN,Shanghai,ip-api,,
+139.224.186.221:8182,CN,Shanghai,ip-api,,
+139.224.195.153:3129,CN,Shanghai,ip-api,,
+141.148.200.249:1080,IN,Mumbai,ip-api,,
+144.31.143.194:1080,FI,Helsinki,ip-api,,
+144.31.143.217:1080,FI,Helsinki,ip-api,,
+144.31.143.228:1080,FI,Helsinki,ip-api,,
+106.14.104.220:3128,CN,Shanghai,ip-api,,
+106.14.104.220:3333,CN,Shanghai,ip-api,,
+106.14.104.220:5060,CN,Shanghai,ip-api,,
+106.14.104.220:5080,CN,Shanghai,ip-api,,
+106.14.104.220:80,CN,Shanghai,ip-api,,
+106.14.104.220:8008,CN,Shanghai,ip-api,,
+106.14.104.220:8080,CN,Shanghai,ip-api,,
+106.14.104.220:8081,CN,Shanghai,ip-api,,
+106.14.104.220:8087,CN,Shanghai,ip-api,,
+106.14.104.220:9080,CN,Shanghai,ip-api,,
+106.14.104.220:9098,CN,Shanghai,ip-api,,
+39.102.214.199:9080,CN,Beijing,ip-api,,
+39.104.27.89:31281,CN,Beijing,ip-api,,
+47.237.2.245:8080,SG,Singapore,ip-api,,
+8.221.139.222:9080,JP,Tokyo,ip-api,,
+47.119.22.92:9080,CN,Shenzhen,ip-api,,
+39.102.214.199:8081,CN,Beijing,ip-api,,
+47.121.133.212:9200,CN,Shenzhen,ip-api,,
+47.104.27.249:8081,CN,Qingdao,ip-api,,
+47.99.112.148:8090,CN,Hangzhou,ip-api,,
+47.237.107.41:1080,SG,Singapore,ip-api,,
+8.215.15.163:9999,ID,Jakarta,ip-api,,
+47.238.60.156:9999,HK,Hong Kong,ip-api,,
+47.90.149.238:8081,US,Charlottesville,ip-api,,
+47.119.22.156:10000,CN,Shenzhen,ip-api,,
+8.148.23.202:9080,CN,Hangzhou,ip-api,,
+39.104.59.56:80,CN,Beijing,ip-api,,
+47.119.164.33:3129,CN,Shenzhen,ip-api,,
+149.129.226.9:2020,ID,Jakarta,ip-api,,
+45.14.227.114:10001,NL,Amsterdam,ip-api,,
+8.211.51.115:9080,DE,Frankfurt am Main,ip-api,,
+39.102.214.152:8008,CN,Beijing,ip-api,,
+8.220.204.215:1081,KR,Seoul,ip-api,,
+47.238.60.156:31433,HK,Hong Kong,ip-api,,
+8.129.178.21:7777,CN,Shenzhen,ip-api,,
+47.116.126.57:5060,CN,Shanghai,ip-api,,
+47.91.110.148:8443,AE,Dubai,ip-api,,
+47.109.110.100:8008,CN,Chengdu,ip-api,,
+39.100.88.89:80,CN,Beijing,ip-api,,
+47.104.27.165:8008,CN,Qingdao,ip-api,,
+8.137.38.48:8081,CN,Chengdu,ip-api,,
+8.146.200.53:3128,CN,Beijing,ip-api,,
+47.109.110.100:8081,CN,Chengdu,ip-api,,
+185.78.76.190:1080,DE,Frankfurt am Main,ip-api,,
+39.102.214.208:10002,CN,Beijing,ip-api,,
+47.250.51.110:9091,MY,Kuala Lumpur,ip-api,,
+8.221.141.88:5006,JP,Tokyo,ip-api,,
+47.92.82.167:3128,CN,Beijing,ip-api,,
+8.221.138.111:3129,JP,Tokyo,ip-api,,
+39.102.210.222:9098,CN,Beijing,ip-api,,
+8.211.195.139:312,GB,London,ip-api,,
+47.237.15.91:8888,SG,Singapore,ip-api,,
+8.215.12.103:82,ID,Jakarta,ip-api,,
+47.121.129.129:8080,CN,Shenzhen,ip-api,,
+39.102.213.213:80,CN,Beijing,ip-api,,
+39.102.210.176:8888,CN,Beijing,ip-api,,
+39.102.213.187:9080,CN,Beijing,ip-api,,
+8.137.62.53:3128,CN,Chengdu,ip-api,,
+47.250.177.202:9091,MY,Kuala Lumpur,ip-api,,
+8.215.12.103:8999,ID,Jakarta,ip-api,,
+47.116.126.57:3128,CN,Shanghai,ip-api,,
+47.91.110.148:9098,AE,Dubai,ip-api,,
+47.116.181.146:12000,CN,Shanghai,ip-api,,
+8.211.42.167:1081,DE,Frankfurt am Main,ip-api,,
+47.92.82.167:9080,CN,Beijing,ip-api,,
+39.104.89.111:1234,CN,Beijing,ip-api,,
+39.102.214.199:10002,CN,Beijing,ip-api,,
+47.91.121.127:999,AE,Dubai,ip-api,,
+8.212.151.166:1081,PH,Manila,ip-api,,
+8.221.141.88:7500,JP,Tokyo,ip-api,,
+8.211.194.78:6379,GB,London,ip-api,,
+8.211.194.85:193,GB,London,ip-api,,
+8.220.204.215:9098,KR,Seoul,ip-api,,
+8.215.12.103:1081,ID,Jakarta,ip-api,,
+8.134.149.133:8118,CN,Guangzhou,ip-api,,
+47.119.20.8:80,CN,Shenzhen,ip-api,,
+8.220.205.172:3129,KR,Seoul,ip-api,,
+39.102.214.152:8443,CN,Beijing,ip-api,,
+8.213.222.157:51,TH,Bangkok,ip-api,,
+47.251.73.54:9050,US,Minkler,ip-api,,
+39.102.214.152:3333,CN,Beijing,ip-api,,
+8.130.71.75:3128,CN,Beijing,ip-api,,
+47.91.29.151:8081,JP,Tokyo,ip-api,,
+8.211.195.139:1000,GB,London,ip-api,,
+47.251.87.74:5060,US,Minkler,ip-api,,
+8.130.71.75:7890,CN,Beijing,ip-api,,
+8.211.49.86:2002,DE,Frankfurt am Main,ip-api,,
+8.221.141.88:144,JP,Tokyo,ip-api,,
+47.108.159.113:9080,CN,Chengdu,ip-api,,
+39.104.57.33:9098,CN,Beijing,ip-api,,
+47.119.20.8:3128,CN,Shenzhen,ip-api,,
+8.211.195.173:6379,GB,London,ip-api,,
+47.237.2.245:119,SG,Singapore,ip-api,,
+8.213.197.208:5060,TH,Bangkok,ip-api,,
+47.254.36.213:80,US,Minkler,ip-api,,
+39.104.59.56:8888,CN,Beijing,ip-api,,
+47.116.210.163:8123,CN,Shanghai,ip-api,,
+8.211.49.86:7777,DE,Frankfurt am Main,ip-api,,
+47.105.122.72:3129,CN,Qingdao,ip-api,,
+47.250.159.65:8001,MY,Kuala Lumpur,ip-api,,
+47.91.109.17:3128,AE,Dubai,ip-api,,
+8.213.222.247:18080,TH,Bangkok,ip-api,,
+8.213.222.157:8443,TH,Bangkok,ip-api,,
+8.213.197.208:8000,TH,Bangkok,ip-api,,
+149.129.255.179:9091,ID,Jakarta,ip-api,,
+8.138.133.207:8008,CN,Guangzhou,ip-api,,
+47.250.11.111:5060,MY,Kuala Lumpur,ip-api,,
+47.116.181.146:9090,CN,Shanghai,ip-api,,
+8.219.229.53:59394,SG,Singapore,ip-api,,
+8.212.151.166:8081,PH,Manila,ip-api,,
+47.237.113.119:89,SG,Singapore,ip-api,,
+8.211.200.183:8090,GB,London,ip-api,,
+39.102.210.222:8008,CN,Beijing,ip-api,,
+39.102.209.128:9080,CN,Beijing,ip-api,,
+93.190.247.126:30001,NL,Eygelshoven,ip-api,,
+8.220.204.215:8008,KR,Seoul,ip-api,,
+39.102.210.176:3128,CN,Beijing,ip-api,,
+47.104.27.165:8080,CN,Qingdao,ip-api,,
+47.237.2.245:541,SG,Singapore,ip-api,,
+39.104.59.56:8081,CN,Beijing,ip-api,,
+8.213.215.187:6379,TH,Bangkok,ip-api,,
+8.130.37.235:1081,CN,Beijing,ip-api,,
+194.163.174.78:1080,FR,Lauterbourg,ip-api,,
+149.129.255.179:8080,ID,Jakarta,ip-api,,
+149.104.68.53:1080,US,San Jose,ip-api,,
+149.129.255.179:1081,ID,Jakarta,ip-api,,
+152.53.209.196:1080,US,Manassas,ip-api,,
+158.160.234.55:1080,RU,Moscow,ip-api,,
+165.154.218.149:20071,US,Los Angeles,ip-api,,
+8.220.136.174:3128,PH,Manila,ip-api,,
+47.76.144.139:6379,HK,Hong Kong,ip-api,,
+8.215.15.163:50,ID,Jakarta,ip-api,,
+47.120.0.231:1081,CN,Shenzhen,ip-api,,
+8.210.17.35:999,HK,Hong Kong,ip-api,,
+47.237.107.41:3129,SG,Singapore,ip-api,,
+39.104.27.89:10000,CN,Beijing,ip-api,,
+39.104.57.33:20002,CN,Beijing,ip-api,,
+47.91.109.17:8000,AE,Dubai,ip-api,,
+8.213.197.208:6379,TH,Bangkok,ip-api,,
+8.134.139.219:1337,CN,Guangzhou,ip-api,,
+8.138.131.110:8008,CN,Guangzhou,ip-api,,
+8.213.156.191:1036,KR,Seoul,ip-api,,
+39.102.208.149:81,CN,Beijing,ip-api,,
+47.237.113.119:8080,SG,Singapore,ip-api,,
+47.108.159.113:8081,CN,Chengdu,ip-api,,
+47.119.164.33:9080,CN,Shenzhen,ip-api,,
+47.251.87.74:8983,US,Minkler,ip-api,,
+47.92.194.235:8118,CN,Beijing,ip-api,,
+8.213.222.157:4000,TH,Bangkok,ip-api,,
+8.215.3.250:6379,ID,Jakarta,ip-api,,
+47.76.144.139:3129,HK,Hong Kong,ip-api,,
+8.138.149.37:9080,CN,Guangzhou,ip-api,,
+47.119.19.221:8080,CN,Shenzhen,ip-api,,
+39.104.89.111:83,CN,Beijing,ip-api,,
+8.212.165.164:1081,PH,Manila,ip-api,,
+47.116.210.163:9080,CN,Shanghai,ip-api,,
+8.213.222.247:6666,TH,Bangkok,ip-api,,
+8.220.205.172:8888,KR,Seoul,ip-api,,
+173.212.252.150:1080,FR,Lauterbourg,ip-api,,
+47.116.181.146:1088,CN,Shanghai,ip-api,,
+8.148.24.225:9080,CN,Hangzhou,ip-api,,
+8.137.62.53:8081,CN,Chengdu,ip-api,,
+39.104.57.33:3128,CN,Beijing,ip-api,,
+8.148.23.165:1111,CN,Hangzhou,ip-api,,
+47.254.36.213:5060,US,Minkler,ip-api,,
+47.76.144.139:4002,HK,Hong Kong,ip-api,,
+39.104.27.89:8085,CN,Beijing,ip-api,,
+47.109.83.196:9098,CN,Chengdu,ip-api,,
+39.102.211.64:9080,CN,Beijing,ip-api,,
+47.254.36.213:3001,US,Minkler,ip-api,,
+8.148.23.165:9098,CN,Hangzhou,ip-api,,
+39.102.208.23:8888,CN,Beijing,ip-api,,
+47.104.28.135:20002,CN,Qingdao,ip-api,,
+39.102.214.208:7788,CN,Beijing,ip-api,,
+47.92.143.92:5060,CN,Beijing,ip-api,,
+47.238.134.126:999,HK,Hong Kong,ip-api,,
+47.251.87.199:1234,US,Minkler,ip-api,,
+47.121.129.129:80,CN,Shenzhen,ip-api,,
+47.91.109.17:123,AE,Dubai,ip-api,,
+39.102.208.23:8081,CN,Beijing,ip-api,,
+47.119.20.8:8081,CN,Shenzhen,ip-api,,
+8.211.194.85:8000,GB,London,ip-api,,
+47.237.113.119:81,SG,Singapore,ip-api,,
+47.91.121.127:20000,AE,Dubai,ip-api,,
+39.102.214.192:8080,CN,Beijing,ip-api,,
+47.82.101.234:1011,HK,Hong Kong,ip-api,,
+8.210.17.35:59394,HK,Hong Kong,ip-api,,
+47.121.182.88:9098,CN,Shenzhen,ip-api,,
+39.102.209.163:20002,CN,Beijing,ip-api,,
+8.130.36.163:8081,CN,Beijing,ip-api,,
+47.238.128.246:999,HK,Hong Kong,ip-api,,
+39.102.209.121:8089,CN,Beijing,ip-api,,
+39.102.213.50:8080,CN,Beijing,ip-api,,
+47.104.28.135:9080,CN,Qingdao,ip-api,,
+95.217.167.252:11111,FI,Helsinki,ip-api,,
+39.102.208.149:9080,CN,Beijing,ip-api,,
+8.209.96.245:193,DE,Frankfurt am Main,ip-api,,
+8.137.38.48:9080,CN,Chengdu,ip-api,,
+8.137.38.48:39,CN,Chengdu,ip-api,,
+47.237.107.41:1081,SG,Singapore,ip-api,,
+8.130.54.67:4000,CN,Beijing,ip-api,,
+47.104.27.249:8888,CN,Qingdao,ip-api,,
+39.102.213.3:8443,CN,Beijing,ip-api,,
+8.148.24.225:4000,CN,Hangzhou,ip-api,,
+47.92.82.167:8118,CN,Beijing,ip-api,,
+8.211.49.86:50070,DE,Frankfurt am Main,ip-api,,
+47.92.152.43:8888,CN,Beijing,ip-api,,
+39.102.209.121:8081,CN,Beijing,ip-api,,
+47.250.159.65:80,MY,Kuala Lumpur,ip-api,,
+8.130.37.235:9098,CN,Beijing,ip-api,,
+8.220.141.8:10000,PH,Manila,ip-api,,
+47.121.183.107:20000,CN,Shenzhen,ip-api,,
+8.220.205.172:9020,KR,Seoul,ip-api,,
+39.102.211.162:8090,CN,Beijing,ip-api,,
+47.99.112.148:8888,CN,Hangzhou,ip-api,,
+39.102.214.208:8008,CN,Beijing,ip-api,,
+39.102.213.3:9098,CN,Beijing,ip-api,,
+49.0.250.196:14265,HK,Hong Kong,ip-api,,
+47.108.159.113:8080,CN,Chengdu,ip-api,,
+47.92.143.92:8008,CN,Beijing,ip-api,,
+8.219.229.53:8888,SG,Singapore,ip-api,,
+8.220.136.174:4567,PH,Manila,ip-api,,
+47.104.28.135:8008,CN,Qingdao,ip-api,,
+47.121.182.88:80,CN,Shenzhen,ip-api,,
+47.90.167.27:5060,US,Charlottesville,ip-api,,
+39.102.213.213:8080,CN,Beijing,ip-api,,
+47.238.197.190:1011,HK,Hong Kong,ip-api,,
+39.102.208.149:8089,CN,Beijing,ip-api,,
+8.221.138.111:8192,JP,Tokyo,ip-api,,
+47.238.134.126:8058,HK,Hong Kong,ip-api,,
+47.89.159.212:31281,US,Charlottesville,ip-api,,
+47.116.210.163:8080,CN,Shanghai,ip-api,,
+47.120.0.231:3128,CN,Shenzhen,ip-api,,
+8.218.106.33:1011,HK,Hong Kong,ip-api,,
+47.251.87.199:111,US,Minkler,ip-api,,
+178.115.255.177:5678,AT,Salzburg,ip-api,,
+45.74.31.42:7291,NL,Eygelshoven,ip-api,,
+49.0.253.51:1081,HK,Hong Kong,ip-api,,
+39.102.208.23:9098,CN,Beijing,ip-api,,
+8.130.71.75:80,CN,Beijing,ip-api,,
+8.138.82.6:9098,CN,Guangzhou,ip-api,,
+8.221.138.111:8083,JP,Tokyo,ip-api,,
+47.238.60.156:5060,HK,Hong Kong,ip-api,,
+8.146.200.53:9080,CN,Beijing,ip-api,,
+39.102.209.163:8000,CN,Beijing,ip-api,,
+47.83.203.104:1100,HK,Hong Kong,ip-api,,
+47.121.183.107:9098,CN,Shenzhen,ip-api,,
+47.119.164.33:8085,CN,Shenzhen,ip-api,,
+47.92.219.102:9080,CN,Beijing,ip-api,,
+49.0.246.130:443,HK,Hong Kong,ip-api,,
+8.211.195.139:9080,GB,London,ip-api,,
+47.109.110.100:9098,CN,Chengdu,ip-api,,
+47.90.149.238:202,US,Charlottesville,ip-api,,
+47.92.219.102:8080,CN,Beijing,ip-api,,
+39.104.26.204:21025,CN,Beijing,ip-api,,
+8.213.134.213:9091,KR,Seoul,ip-api,,
+39.104.69.76:8080,CN,Beijing,ip-api,,
+47.116.126.57:1111,CN,Shanghai,ip-api,,
+39.102.214.152:3128,CN,Beijing,ip-api,,
+47.91.120.190:8888,AE,Dubai,ip-api,,
+47.252.18.37:999,US,Charlottesville,ip-api,,
+47.90.167.27:3128,US,Charlottesville,ip-api,,
+47.252.11.233:1080,US,Charlottesville,ip-api,,
+47.92.152.43:12000,CN,Beijing,ip-api,,
+8.130.36.163:9098,CN,Beijing,ip-api,,
+47.92.219.102:8090,CN,Beijing,ip-api,,
+47.236.22.12:33333,SG,Singapore,ip-api,,
+8.215.15.163:6379,ID,Jakarta,ip-api,,
+165.154.218.149:20051,US,Los Angeles,ip-api,,
+47.238.60.156:1337,HK,Hong Kong,ip-api,,
+47.250.177.202:8181,MY,Kuala Lumpur,ip-api,,
+8.208.90.194:8088,GB,London,ip-api,,
+39.102.211.64:9098,CN,Beijing,ip-api,,
+47.121.182.36:8008,CN,Shenzhen,ip-api,,
+47.250.11.111:8080,MY,Kuala Lumpur,ip-api,,
+8.138.125.130:8080,CN,Guangzhou,ip-api,,
+47.238.130.212:59394,HK,Hong Kong,ip-api,,
+47.237.92.86:1080,SG,Singapore,ip-api,,
+39.102.209.121:10002,CN,Beijing,ip-api,,
+39.104.69.76:8081,CN,Beijing,ip-api,,
+39.102.209.163:2022,CN,Beijing,ip-api,,
+8.210.17.35:8003,HK,Hong Kong,ip-api,,
+47.237.0.19:1100,SG,Singapore,ip-api,,
+8.218.96.110:1100,HK,Hong Kong,ip-api,,
+8.212.168.170:3128,PH,Manila,ip-api,,
+8.213.195.191:6379,TH,Bangkok,ip-api,,
+8.220.136.174:69,PH,Manila,ip-api,,
+47.91.121.127:8081,AE,Dubai,ip-api,,
+47.91.110.148:10001,AE,Dubai,ip-api,,
+8.210.179.208:1100,HK,Hong Kong,ip-api,,
+47.91.115.179:1001,AE,Dubai,ip-api,,
+8.211.200.183:1234,GB,London,ip-api,,
+8.213.134.213:30000,KR,Seoul,ip-api,,
+8.213.215.187:8888,TH,Bangkok,ip-api,,
+8.213.134.213:80,KR,Seoul,ip-api,,
+47.121.182.36:1088,CN,Shenzhen,ip-api,,
+8.211.195.139:8334,GB,London,ip-api,,
+47.74.46.81:102,JP,Tokyo,ip-api,,
+8.219.167.110:8082,SG,Singapore,ip-api,,
+47.121.182.88:8090,CN,Shenzhen,ip-api,,
+47.109.83.196:8888,CN,Chengdu,ip-api,,
+47.91.110.148:8080,AE,Dubai,ip-api,,
+39.104.69.76:8089,CN,Beijing,ip-api,,
+47.104.198.111:8443,CN,Qingdao,ip-api,,
+47.250.155.254:28,MY,Kuala Lumpur,ip-api,,
+8.137.13.191:8008,CN,Chengdu,ip-api,,
+47.90.167.27:9999,US,Charlottesville,ip-api,,
+39.102.211.64:5060,CN,Beijing,ip-api,,
+8.215.15.163:80,ID,Jakarta,ip-api,,
+8.220.141.8:45,PH,Manila,ip-api,,
+8.219.229.53:13,SG,Singapore,ip-api,,
+8.213.222.247:9090,TH,Bangkok,ip-api,,
+47.104.198.111:8081,CN,Qingdao,ip-api,,
+39.102.208.236:80,CN,Beijing,ip-api,,
+39.102.208.189:8080,CN,Beijing,ip-api,,
+8.213.197.208:1337,TH,Bangkok,ip-api,,
+47.251.74.38:50,US,Minkler,ip-api,,
+47.121.183.107:6379,CN,Shenzhen,ip-api,,
+45.74.31.42:5723,NL,Eygelshoven,ip-api,,
+47.82.65.93:1011,HK,Hong Kong,ip-api,,
+8.215.3.250:81,ID,Jakarta,ip-api,,
+8.210.36.244:1080,HK,Hong Kong,ip-api,,
+45.74.31.42:11651,NL,Eygelshoven,ip-api,,
+47.105.122.72:8008,CN,Qingdao,ip-api,,
+39.102.211.162:5060,CN,Beijing,ip-api,,
+47.250.51.110:4145,MY,Kuala Lumpur,ip-api,,
+8.134.149.133:9098,CN,Guangzhou,ip-api,,
+47.251.74.38:9098,US,Minkler,ip-api,,
+47.121.129.129:6666,CN,Shenzhen,ip-api,,
+8.213.215.187:10000,TH,Bangkok,ip-api,,
+8.215.15.163:1081,ID,Jakarta,ip-api,,
+47.82.77.139:1011,HK,Hong Kong,ip-api,,
+47.250.177.202:3128,MY,Kuala Lumpur,ip-api,,
+8.219.164.55:1024,SG,Singapore,ip-api,,
+39.102.214.152:9080,CN,Beijing,ip-api,,
+47.90.149.238:4145,US,Charlottesville,ip-api,,
+39.102.209.128:10000,CN,Beijing,ip-api,,
+47.92.194.235:80,CN,Beijing,ip-api,,
+8.220.141.8:9098,PH,Manila,ip-api,,
+47.91.110.148:4145,AE,Dubai,ip-api,,
+47.250.155.254:10002,MY,Kuala Lumpur,ip-api,,
+47.91.89.3:115,DE,Frankfurt am Main,ip-api,,
+165.154.218.149:20005,US,Los Angeles,ip-api,,
+39.100.88.89:4006,CN,Beijing,ip-api,,
+47.92.152.43:9098,CN,Beijing,ip-api,,
+47.252.18.37:8443,US,Charlottesville,ip-api,,
+47.92.242.45:8118,CN,Beijing,ip-api,,
+39.102.210.176:2022,CN,Beijing,ip-api,,
+8.221.138.111:18080,JP,Tokyo,ip-api,,
+47.92.82.167:1088,CN,Beijing,ip-api,,
+47.254.36.213:8001,US,Minkler,ip-api,,
+8.130.71.75:8800,CN,Beijing,ip-api,,
+199.247.12.14:7777,FR,Aubervilliers,ip-api,,
+8.134.149.133:9080,CN,Guangzhou,ip-api,,
+8.148.20.126:9098,CN,Hangzhou,ip-api,,
+47.237.92.86:10,SG,Singapore,ip-api,,
+39.102.210.222:9999,CN,Beijing,ip-api,,
+47.121.182.36:20002,CN,Shenzhen,ip-api,,
+47.252.18.37:1081,US,Charlottesville,ip-api,,
+39.102.210.222:10000,CN,Beijing,ip-api,,
+47.105.122.72:8080,CN,Qingdao,ip-api,,
+47.121.133.212:9080,CN,Shenzhen,ip-api,,
+47.121.129.129:9080,CN,Shenzhen,ip-api,,
+8.212.168.170:623,PH,Manila,ip-api,,
+8.130.90.177:80,CN,Beijing,ip-api,,
+39.102.213.3:8888,CN,Beijing,ip-api,,
+8.211.42.167:8005,DE,Frankfurt am Main,ip-api,,
+192.177.33.168:9000,US,San Jose,ip-api,,
+47.237.0.133:1100,SG,Singapore,ip-api,,
+8.212.168.170:4431,PH,Manila,ip-api,,
+47.251.73.54:111,US,Minkler,ip-api,,
+47.119.164.33:3128,CN,Shenzhen,ip-api,,
+47.90.149.238:9050,US,Charlottesville,ip-api,,
+47.92.194.235:6666,CN,Beijing,ip-api,,
+39.102.214.192:9080,CN,Beijing,ip-api,,
+47.89.159.212:9080,US,Charlottesville,ip-api,,
+8.215.3.250:9999,ID,Jakarta,ip-api,,
+8.138.149.37:8008,CN,Guangzhou,ip-api,,
+47.76.52.36:1100,HK,Hong Kong,ip-api,,
+47.119.22.92:3128,CN,Shenzhen,ip-api,,
+47.251.87.199:2002,US,Minkler,ip-api,,
+109.248.205.40:5501,RU,Moscow,ip-api,,
+39.102.208.189:3128,CN,Beijing,ip-api,,
+39.102.210.222:8081,CN,Beijing,ip-api,,
+8.138.125.130:8888,CN,Guangzhou,ip-api,,
+39.102.213.50:8089,CN,Beijing,ip-api,,
+8.212.151.166:9080,PH,Manila,ip-api,,
+39.102.208.189:8085,CN,Beijing,ip-api,,
+47.238.134.126:6379,HK,Hong Kong,ip-api,,
+47.243.18.3:1100,HK,Hong Kong,ip-api,,
+47.119.164.33:6379,CN,Shenzhen,ip-api,,
+39.102.214.192:8008,CN,Beijing,ip-api,,
+47.250.155.254:8181,MY,Kuala Lumpur,ip-api,,
+8.213.156.191:808,KR,Seoul,ip-api,,
+8.221.138.111:13,JP,Tokyo,ip-api,,
+47.119.22.156:8081,CN,Shenzhen,ip-api,,
+47.250.159.65:8008,MY,Kuala Lumpur,ip-api,,
+8.220.204.92:9999,KR,Seoul,ip-api,,
+39.102.208.236:8443,CN,Beijing,ip-api,,
+121.43.154.123:8085,CN,Hangzhou,ip-api,,
+39.104.16.201:3128,CN,Beijing,ip-api,,
+47.92.82.167:7890,CN,Beijing,ip-api,,
+47.99.112.148:8118,CN,Hangzhou,ip-api,,
+45.79.221.107:1080,US,Atlanta,ip-api,,
+8.138.82.6:8443,CN,Guangzhou,ip-api,,
+47.104.198.111:80,CN,Qingdao,ip-api,,
+47.99.112.148:4006,CN,Hangzhou,ip-api,,
+8.148.4.166:13,CN,Hangzhou,ip-api,,
+8.130.37.235:8080,CN,Beijing,ip-api,,
+8.213.195.191:1081,TH,Bangkok,ip-api,,
+47.88.11.3:3129,US,Minkler,ip-api,,
+47.105.122.72:80,CN,Qingdao,ip-api,,
+8.209.96.245:3129,DE,Frankfurt am Main,ip-api,,
+8.219.229.53:176,SG,Singapore,ip-api,,
+8.218.60.242:60037,HK,Hong Kong,ip-api,,
+39.102.213.213:57114,CN,Beijing,ip-api,,
+39.102.211.162:80,CN,Beijing,ip-api,,
+47.76.125.118:1111,HK,Hong Kong,ip-api,,
+47.91.109.17:1000,AE,Dubai,ip-api,,
+39.102.210.176:8080,CN,Beijing,ip-api,,
+47.91.115.179:1000,AE,Dubai,ip-api,,
+47.121.129.129:8081,CN,Shenzhen,ip-api,,
+47.92.143.92:82,CN,Beijing,ip-api,,
+192.177.33.195:9000,US,San Jose,ip-api,,
+185.181.245.89:5501,RU,Moscow,ip-api,,
+8.148.23.165:6379,CN,Hangzhou,ip-api,,
+47.109.83.196:8008,CN,Chengdu,ip-api,,
+45.81.137.40:5501,RU,Moscow,ip-api,,
+8.213.222.247:10000,TH,Bangkok,ip-api,,
+8.213.222.247:81,TH,Bangkok,ip-api,,
+8.213.156.191:85,KR,Seoul,ip-api,,
+39.102.209.121:8080,CN,Beijing,ip-api,,
+39.102.214.152:9999,CN,Beijing,ip-api,,
+47.104.27.249:3128,CN,Qingdao,ip-api,,
+47.91.115.179:9098,AE,Dubai,ip-api,,
+8.221.141.88:8113,JP,Tokyo,ip-api,,
+47.242.84.8:33333,HK,Hong Kong,ip-api,,
+47.254.36.213:1081,US,Minkler,ip-api,,
+8.148.4.166:9098,CN,Hangzhou,ip-api,,
+47.91.109.17:8118,AE,Dubai,ip-api,,
+8.213.197.208:1081,TH,Bangkok,ip-api,,
+47.109.83.196:8800,CN,Chengdu,ip-api,,
+8.211.42.167:8008,DE,Frankfurt am Main,ip-api,,
+47.120.0.231:8081,CN,Shenzhen,ip-api,,
+39.102.213.187:8090,CN,Beijing,ip-api,,
+39.102.213.187:8085,CN,Beijing,ip-api,,
+8.221.141.88:1527,JP,Tokyo,ip-api,,
+45.74.31.40:14285,US,Eygelshoven,hproxy,8451,13.7
+8.138.133.207:3128,CN,Guangzhou,ip-api,,
+8.210.17.35:1081,HK,Hong Kong,ip-api,,
+47.251.87.74:6379,US,Minkler,ip-api,,
+47.238.60.156:1234,HK,Hong Kong,ip-api,,
+47.237.92.86:88,SG,Singapore,ip-api,,
+8.219.167.110:8989,SG,Singapore,ip-api,,
+47.116.126.57:8080,CN,Shanghai,ip-api,,
+39.102.213.187:1080,CN,Beijing,ip-api,,
+8.220.204.215:8086,KR,Seoul,ip-api,,
+39.102.209.121:8008,CN,Beijing,ip-api,,
+47.251.87.74:55443,US,Minkler,ip-api,,
+47.104.27.249:18080,CN,Qingdao,ip-api,,
+8.212.151.166:9797,PH,Manila,ip-api,,
+8.211.51.115:3333,DE,Frankfurt am Main,ip-api,,
+8.215.12.103:8888,ID,Jakarta,ip-api,,
+8.213.195.191:104,TH,Bangkok,ip-api,,
+39.104.59.56:8080,CN,Beijing,ip-api,,
+8.212.151.166:5060,PH,Manila,ip-api,,
+8.213.197.208:31433,TH,Bangkok,ip-api,,
+47.113.221.120:3127,CN,Shenzhen,ip-api,,
+47.120.0.231:3129,CN,Shenzhen,ip-api,,
+39.102.209.128:8081,CN,Beijing,ip-api,,
+39.102.211.162:8081,CN,Beijing,ip-api,,
+47.236.22.12:1111,SG,Singapore,ip-api,,
+8.137.38.48:9098,CN,Chengdu,ip-api,,
+8.137.13.191:9098,CN,Chengdu,ip-api,,
+47.113.219.226:9090,CN,Shenzhen,ip-api,,
+39.102.208.236:9080,CN,Beijing,ip-api,,
+47.92.143.92:8080,CN,Beijing,ip-api,,
+8.220.204.92:9098,KR,Seoul,ip-api,,
+39.104.27.89:8081,CN,Beijing,ip-api,,
+8.213.222.247:77,TH,Bangkok,ip-api,,
+47.250.159.65:3128,MY,Kuala Lumpur,ip-api,,
+39.102.213.50:3333,CN,Beijing,ip-api,,
+8.137.62.53:8080,CN,Chengdu,ip-api,,
+8.211.194.85:20002,GB,London,ip-api,,
+8.130.210.249:8889,CN,Beijing,ip-api,,
+39.102.209.128:3128,CN,Beijing,ip-api,,
+8.213.156.191:8080,KR,Seoul,ip-api,,
+39.104.27.89:9098,CN,Beijing,ip-api,,
+45.74.31.42:7678,NL,Eygelshoven,ip-api,,
+47.119.22.156:34567,CN,Shenzhen,ip-api,,
+103.231.255.222:24132,HK,Causeway Bay,ip-api,,
+47.119.164.33:80,CN,Shenzhen,ip-api,,
+8.148.23.165:9080,CN,Hangzhou,ip-api,,
+47.116.210.163:8008,CN,Shanghai,ip-api,,
+8.130.90.177:3128,CN,Beijing,ip-api,,
+192.177.139.220:9000,US,San Jose,ip-api,,
+47.92.143.92:9080,CN,Beijing,ip-api,,
+8.137.62.53:8008,CN,Chengdu,ip-api,,
+185.181.60.85:7777,NO,Sandefjord,ip-api,,
+47.91.120.190:1234,AE,Dubai,ip-api,,
+47.92.152.43:443,CN,Beijing,ip-api,,
+8.210.237.193:1111,HK,Hong Kong,ip-api,,
+8.130.37.235:8800,CN,Beijing,ip-api,,
+8.130.37.235:8093,CN,Beijing,ip-api,,
+39.102.213.50:9080,CN,Beijing,ip-api,,
+39.102.214.192:10000,CN,Beijing,ip-api,,
+8.220.204.92:4145,KR,Seoul,ip-api,,
+185.122.168.253:30430,NL,Haarlem,ip-api,,
+47.237.87.25:1024,SG,Singapore,ip-api,,
+8.213.215.187:8889,TH,Bangkok,ip-api,,
+39.102.214.199:8095,CN,Beijing,ip-api,,
+39.102.209.121:50000,CN,Beijing,ip-api,,
+8.221.139.222:199,JP,Tokyo,ip-api,,
+47.119.22.156:3128,CN,Shenzhen,ip-api,,
+47.243.242.70:8192,HK,Hong Kong,ip-api,,
+8.130.54.67:20000,CN,Beijing,ip-api,,
+8.148.23.165:21025,CN,Hangzhou,ip-api,,
+45.132.185.56:1080,RU,Moscow,ip-api,,
+47.116.181.146:30000,CN,Shanghai,ip-api,,
+8.219.94.12:1111,SG,Singapore,ip-api,,
+39.102.213.50:10002,CN,Beijing,ip-api,,
+47.119.19.221:8085,CN,Shenzhen,ip-api,,
+8.210.166.34:1122,HK,Hong Kong,ip-api,,
+47.91.120.190:3128,AE,Dubai,ip-api,,
+192.177.139.148:9000,US,San Jose,ip-api,,
+8.215.12.103:8080,ID,Jakarta,ip-api,,
+47.104.27.249:8008,CN,Qingdao,ip-api,,
+47.91.121.127:1080,AE,Dubai,ip-api,,
+47.121.183.107:3128,CN,Shenzhen,ip-api,,
+8.219.253.17:33333,SG,Singapore,ip-api,,
+39.100.88.89:34567,CN,Beijing,ip-api,,
+47.92.194.235:9098,CN,Beijing,ip-api,,
+47.76.54.122:1100,HK,Hong Kong,ip-api,,
+39.104.57.33:7777,CN,Beijing,ip-api,,
+47.253.71.33:55443,US,Charlottesville,ip-api,,
+223.255.159.202:7777,HK,Kowloon Bay,ip-api,,
+47.238.60.156:9091,HK,Hong Kong,ip-api,,
+47.121.133.212:1080,CN,Shenzhen,ip-api,,
+45.155.202.17:8000,US,Los Angeles,ip-api,,
+47.109.110.100:3128,CN,Chengdu,ip-api,,
+39.102.211.162:8888,CN,Beijing,ip-api,,
+8.211.194.78:81,GB,London,ip-api,,
+47.250.159.65:3129,MY,Kuala Lumpur,ip-api,,
+8.211.194.85:9999,GB,London,ip-api,,
+8.148.20.126:3128,CN,Hangzhou,ip-api,,
+47.92.82.167:8085,CN,Beijing,ip-api,,
+8.221.141.88:9098,JP,Tokyo,ip-api,,
+39.102.214.199:9098,CN,Beijing,ip-api,,
+8.215.12.103:8081,ID,Jakarta,ip-api,,
+8.130.36.163:8080,CN,Beijing,ip-api,,
+39.102.213.213:10000,CN,Beijing,ip-api,,
+39.104.16.201:8081,CN,Beijing,ip-api,,
+8.213.215.187:8008,TH,Bangkok,ip-api,,
+47.91.121.127:10000,AE,Dubai,ip-api,,
+8.213.156.191:4145,KR,Seoul,ip-api,,
+8.220.204.215:5060,KR,Seoul,ip-api,,
+39.100.88.89:8008,CN,Beijing,ip-api,,
+47.120.0.231:9080,CN,Shenzhen,ip-api,,
+47.104.27.165:80,CN,Qingdao,ip-api,,
+39.102.214.192:8888,CN,Beijing,ip-api,,
+47.237.113.119:14,SG,Singapore,ip-api,,
+47.74.46.81:10000,JP,Tokyo,ip-api,,
+8.221.139.222:5060,JP,Tokyo,ip-api,,
+150.109.66.153:1111,HK,Hong Kong,ip-api,,
+47.104.28.135:8888,CN,Qingdao,ip-api,,
+8.211.49.86:1088,DE,Frankfurt am Main,ip-api,,
+47.92.194.235:8800,CN,Beijing,ip-api,,
+47.74.46.81:8888,JP,Tokyo,ip-api,,
+8.137.62.53:8443,CN,Chengdu,ip-api,,
+8.137.38.48:12000,CN,Chengdu,ip-api,,
+110.238.113.119:80,TH,Bangkok,ip-api,,
+8.210.27.75:1100,HK,Hong Kong,ip-api,,
+47.91.109.17:1337,AE,Dubai,ip-api,,
+47.236.27.160:1111,SG,Singapore,ip-api,,
+8.138.149.37:30001,CN,Guangzhou,ip-api,,
+8.138.125.130:8081,CN,Guangzhou,ip-api,,
+192.177.33.197:9000,US,San Jose,ip-api,,
+47.243.50.83:8082,HK,Hong Kong,ip-api,,
+39.102.214.192:80,CN,Beijing,ip-api,,
+47.88.11.3:8118,US,Minkler,ip-api,,
+47.109.83.196:45554,CN,Chengdu,ip-api,,
+8.138.131.110:8081,CN,Guangzhou,ip-api,,
+47.83.14.133:1011,HK,Hong Kong,ip-api,,
+39.104.23.154:6379,CN,Beijing,ip-api,,
+8.148.4.166:8443,CN,Hangzhou,ip-api,,
+8.130.71.75:8081,CN,Beijing,ip-api,,
+47.91.89.3:9098,DE,Frankfurt am Main,ip-api,,
+47.116.181.146:9443,CN,Shanghai,ip-api,,
+45.74.31.47:15967,US,Eygelshoven,hproxy,2770,38.6
+47.91.121.127:8080,AE,Dubai,ip-api,,
+45.74.31.41:11804,US,Eygelshoven,hproxy,1062,49.0
+8.130.90.177:8008,CN,Beijing,ip-api,,
+39.102.213.3:8008,CN,Beijing,ip-api,,
+47.254.36.213:8443,US,Minkler,ip-api,,
+8.215.3.250:8443,ID,Jakarta,ip-api,,
+47.119.22.92:8085,CN,Shenzhen,ip-api,,
+8.138.131.110:8443,CN,Guangzhou,ip-api,,
+47.121.133.212:9098,CN,Shenzhen,ip-api,,
+8.219.5.240:8009,SG,Singapore,ip-api,,
+47.91.89.3:8999,DE,Frankfurt am Main,ip-api,,
+47.251.87.199:80,US,Minkler,ip-api,,
+47.91.29.151:90,JP,Tokyo,ip-api,,
+8.220.204.215:18081,KR,Seoul,ip-api,,
+8.130.74.114:8888,CN,Beijing,ip-api,,
+8.209.96.245:8118,DE,Frankfurt am Main,ip-api,,
+47.104.27.165:9080,CN,Qingdao,ip-api,,
+8.220.141.8:9090,PH,Manila,ip-api,,
+47.116.210.163:8054,CN,Shanghai,ip-api,,
+39.102.214.208:8443,CN,Beijing,ip-api,,
+47.104.27.165:8090,CN,Qingdao,ip-api,,
+47.119.22.92:8443,CN,Shenzhen,ip-api,,
+47.238.205.140:1100,HK,Hong Kong,ip-api,,
+39.102.208.149:8080,CN,Beijing,ip-api,,
+120.79.187.37:7777,CN,Shenzhen,ip-api,,
+47.243.124.21:4040,HK,Hong Kong,ip-api,,
+8.138.82.6:80,CN,Guangzhou,ip-api,,
+8.211.42.167:9080,DE,Frankfurt am Main,ip-api,,
+39.104.89.111:8058,CN,Beijing,ip-api,,
+8.212.165.164:37,PH,Manila,ip-api,,
+8.138.149.37:3333,CN,Guangzhou,ip-api,,
+78.46.13.70:7777,DE,Falkenstein,ip-api,,
+39.102.210.176:80,CN,Beijing,ip-api,,
+47.76.138.222:1100,HK,Hong Kong,ip-api,,
+47.108.159.113:8008,CN,Chengdu,ip-api,,
+47.116.126.57:8008,CN,Shanghai,ip-api,,
+47.239.214.245:1111,HK,Hong Kong,ip-api,,
+39.104.27.89:3128,CN,Beijing,ip-api,,
+47.121.183.107:80,CN,Shenzhen,ip-api,,
+47.237.2.245:1081,SG,Singapore,ip-api,,
+39.102.213.3:9080,CN,Beijing,ip-api,,
+8.138.149.37:8889,CN,Guangzhou,ip-api,,
+39.102.211.162:10002,CN,Beijing,ip-api,,
+39.102.214.199:5060,CN,Beijing,ip-api,,
+47.91.115.179:4145,AE,Dubai,ip-api,,
+47.250.177.202:199,MY,Kuala Lumpur,ip-api,,
+47.238.212.174:1100,HK,Hong Kong,ip-api,,
+39.102.213.213:10002,CN,Beijing,ip-api,,
+34.106.195.32:20000,US,Salt Lake City,ip-api,,
+39.104.16.201:9080,CN,Beijing,ip-api,,
+47.236.22.12:1024,SG,Singapore,ip-api,,
+47.84.60.65:1100,SG,Singapore,ip-api,,
+47.92.194.235:8008,CN,Beijing,ip-api,,
+49.0.252.39:1000,HK,Hong Kong,ip-api,,
+47.238.134.126:8888,HK,Hong Kong,ip-api,,
+8.130.36.163:5000,CN,Beijing,ip-api,,
+47.97.19.9:1081,CN,Hangzhou,ip-api,,
+47.238.128.246:10,HK,Hong Kong,ip-api,,
+8.211.195.173:20002,GB,London,ip-api,,
+8.220.136.174:8888,PH,Manila,ip-api,,
+47.236.246.201:33333,SG,Singapore,ip-api,,
+47.238.250.174:1011,HK,Hong Kong,ip-api,,
+39.104.23.154:3128,CN,Beijing,ip-api,,
+47.108.159.113:9098,CN,Chengdu,ip-api,,
+39.104.23.154:8081,CN,Beijing,ip-api,,
+47.236.226.238:1111,SG,Singapore,ip-api,,
+185.246.222.114:1080,DE,Frankfurt am Main,ip-api,,
+185.68.185.183:1080,FR,Paris,ip-api,,
+47.116.210.163:9098,CN,Shanghai,ip-api,,
+45.74.31.41:10292,US,Eygelshoven,hproxy,7994,33.3
+188.190.10.47:1080,BE,Brussels,ip-api,,
+39.102.208.149:9050,CN,Beijing,ip-api,,
+39.104.57.33:80,CN,Beijing,ip-api,,
+47.116.181.146:8090,CN,Shanghai,ip-api,,
+39.104.57.33:8080,CN,Beijing,ip-api,,
+8.138.82.6:8081,CN,Guangzhou,ip-api,,
+194.163.174.78:1083,FR,Lauterbourg,ip-api,,
+47.91.115.179:4002,AE,Dubai,ip-api,,
+47.250.11.111:4002,MY,Kuala Lumpur,ip-api,,
+47.104.28.135:80,CN,Qingdao,ip-api,,
+39.102.208.23:80,CN,Beijing,ip-api,,
+47.109.110.100:8080,CN,Chengdu,ip-api,,
+47.252.11.233:5060,US,Charlottesville,ip-api,,
+47.252.11.233:8085,US,Charlottesville,ip-api,,
+192.177.139.214:9000,US,San Jose,ip-api,,
+8.134.149.133:80,CN,Guangzhou,ip-api,,
+8.212.165.164:5094,PH,Manila,ip-api,,
+192.177.33.54:9000,US,San Jose,ip-api,,
+8.130.74.114:9098,CN,Beijing,ip-api,,
+39.104.59.56:8089,CN,Beijing,ip-api,,
+47.116.126.57:8081,CN,Shanghai,ip-api,,
+47.237.107.41:80,SG,Singapore,ip-api,,
+47.250.177.202:8118,MY,Kuala Lumpur,ip-api,,
+39.102.208.149:4000,CN,Beijing,ip-api,,
+8.211.200.183:8123,GB,London,ip-api,,
+47.237.2.245:8083,SG,Singapore,ip-api,,
+39.102.209.163:5060,CN,Beijing,ip-api,,
+8.137.13.191:8443,CN,Chengdu,ip-api,,
+8.138.82.6:9080,CN,Guangzhou,ip-api,,
+8.220.136.174:8008,PH,Manila,ip-api,,
+47.121.182.88:9080,CN,Shenzhen,ip-api,,
+218.78.132.204:15362,CN,Shanghai,ip-api,,
+192.177.139.175:9000,US,San Jose,ip-api,,
+39.104.59.56:9080,CN,Beijing,ip-api,,
+47.82.77.139:1100,HK,Hong Kong,ip-api,,
+47.91.29.151:8090,JP,Tokyo,ip-api,,
+8.137.38.48:8008,CN,Chengdu,ip-api,,
+47.91.89.3:40000,DE,Frankfurt am Main,ip-api,,
+8.138.133.207:9080,CN,Guangzhou,ip-api,,
+47.109.110.100:8888,CN,Chengdu,ip-api,,
+47.92.219.102:9098,CN,Beijing,ip-api,,
+47.90.167.27:18081,US,Charlottesville,ip-api,,
+8.220.136.174:4006,PH,Manila,ip-api,,
+8.134.149.133:8081,CN,Guangzhou,ip-api,,
+8.215.3.250:264,ID,Jakarta,ip-api,,
+8.212.165.164:5006,PH,Manila,ip-api,,
+47.245.34.161:5566,JP,Tokyo,ip-api,,
+47.250.11.111:8081,MY,Kuala Lumpur,ip-api,,
+8.219.229.53:4145,SG,Singapore,ip-api,,
+39.102.208.23:8080,CN,Beijing,ip-api,,
+39.102.214.152:9098,CN,Beijing,ip-api,,
+47.119.164.33:8090,CN,Shenzhen,ip-api,,
+47.238.128.246:8888,HK,Hong Kong,ip-api,,
+47.91.110.148:8888,AE,Dubai,ip-api,,
+47.82.91.141:1011,HK,Hong Kong,ip-api,,
+47.238.128.246:1000,HK,Hong Kong,ip-api,,
+8.219.229.53:8080,SG,Singapore,ip-api,,
+47.113.219.226:1081,CN,Shenzhen,ip-api,,
+8.211.49.86:1000,DE,Frankfurt am Main,ip-api,,
+8.130.54.67:7890,CN,Beijing,ip-api,,
+47.76.144.139:9999,HK,Hong Kong,ip-api,,
+47.252.18.37:3128,US,Charlottesville,ip-api,,
+45.89.19.82:15781,RU,Moscow,ip-api,,
+8.148.4.166:8080,CN,Hangzhou,ip-api,,
+47.76.81.34:1100,HK,Hong Kong,ip-api,,
+47.119.164.33:8081,CN,Shenzhen,ip-api,,
+8.148.4.166:9080,CN,Hangzhou,ip-api,,
+47.251.87.199:1036,US,Minkler,ip-api,,
+8.146.200.53:9098,CN,Beijing,ip-api,,
+8.220.205.172:8090,KR,Seoul,ip-api,,
+8.146.200.53:8008,CN,Beijing,ip-api,,
+8.213.195.191:8081,TH,Bangkok,ip-api,,
+8.210.27.75:1011,HK,Hong Kong,ip-api,,
+47.119.19.221:3128,CN,Shenzhen,ip-api,,
+8.220.205.172:8008,KR,Seoul,ip-api,,
+47.237.92.86:50,SG,Singapore,ip-api,,
+39.102.209.163:9999,CN,Beijing,ip-api,,
+47.251.87.199:3129,US,Minkler,ip-api,,
+47.92.219.102:6379,CN,Beijing,ip-api,,
+8.213.134.213:3129,KR,Seoul,ip-api,,
+47.76.144.139:59394,HK,Hong Kong,ip-api,,
+8.130.36.163:80,CN,Beijing,ip-api,,
+47.109.52.147:8088,CN,Chengdu,ip-api,,
+8.218.90.107:1111,HK,Hong Kong,ip-api,,
+8.138.125.130:9999,CN,Guangzhou,ip-api,,
+47.83.3.218:1111,HK,Hong Kong,ip-api,,
+192.177.33.227:9000,US,San Jose,ip-api,,
+47.236.226.238:1024,SG,Singapore,ip-api,,
+8.138.125.130:8443,CN,Guangzhou,ip-api,,
+8.220.141.8:8090,PH,Manila,ip-api,,
+47.251.87.74:10002,US,Minkler,ip-api,,
+47.121.129.129:9098,CN,Shenzhen,ip-api,,
+47.121.183.107:9080,CN,Shenzhen,ip-api,,
+8.211.49.86:1081,DE,Frankfurt am Main,ip-api,,
+47.238.33.70:1024,HK,Hong Kong,ip-api,,
+47.238.134.126:82,HK,Hong Kong,ip-api,,
+39.104.59.56:8090,CN,Beijing,ip-api,,
+47.237.87.25:1111,SG,Singapore,ip-api,,
+162.215.135.187:7777,US,Phoenix,ip-api,,
+47.100.73.178:45,CN,Shanghai,ip-api,,
+47.91.115.179:31433,AE,Dubai,ip-api,,
+8.219.164.55:1111,SG,Singapore,ip-api,,
+8.220.205.172:11,KR,Seoul,ip-api,,
+39.102.208.23:9080,CN,Beijing,ip-api,,
+39.102.208.236:10002,CN,Beijing,ip-api,,
+39.104.27.89:8008,CN,Beijing,ip-api,,
+47.119.20.8:9080,CN,Shenzhen,ip-api,,
+8.148.4.166:80,CN,Hangzhou,ip-api,,
+8.130.74.114:1111,CN,Beijing,ip-api,,
+39.102.209.163:80,CN,Beijing,ip-api,,
+47.238.134.126:14,HK,Hong Kong,ip-api,,
+47.238.60.156:8085,HK,Hong Kong,ip-api,,
+47.252.11.233:80,US,Charlottesville,ip-api,,
+8.211.195.139:6379,GB,London,ip-api,,
+8.138.125.130:9080,CN,Guangzhou,ip-api,,
+8.220.141.8:8080,PH,Manila,ip-api,,
+39.104.16.201:80,CN,Beijing,ip-api,,
+47.92.219.102:3128,CN,Beijing,ip-api,,
+8.219.253.17:1024,SG,Singapore,ip-api,,
+39.102.211.64:8080,CN,Beijing,ip-api,,
+8.211.200.183:3129,GB,London,ip-api,,
+8.211.195.139:8008,GB,London,ip-api,,
+39.102.213.3:80,CN,Beijing,ip-api,,
+8.130.90.177:8081,CN,Beijing,ip-api,,
+8.215.3.250:443,ID,Jakarta,ip-api,,
+45.74.31.40:14647,US,Eygelshoven,hproxy,12855,9.4
+8.211.42.167:8443,DE,Frankfurt am Main,ip-api,,
+8.210.166.34:1100,HK,Hong Kong,ip-api,,
+8.134.149.133:8800,CN,Guangzhou,ip-api,,
+8.215.15.163:8118,ID,Jakarta,ip-api,,
+47.76.176.255:1111,HK,Hong Kong,ip-api,,
+47.99.112.148:9098,CN,Hangzhou,ip-api,,
+47.119.19.221:9098,CN,Shenzhen,ip-api,,
+47.99.112.148:80,CN,Hangzhou,ip-api,,
+39.100.88.89:8080,CN,Beijing,ip-api,,
+47.99.112.148:11,CN,Hangzhou,ip-api,,
+47.82.87.12:1011,HK,Hong Kong,ip-api,,
+8.218.101.70:1011,HK,Hong Kong,ip-api,,
+47.90.149.238:9090,US,Charlottesville,ip-api,,
+47.104.198.111:9999,CN,Qingdao,ip-api,,
+47.90.167.27:8083,US,Charlottesville,ip-api,,
+47.105.122.72:8081,CN,Qingdao,ip-api,,
+8.215.15.163:11,ID,Jakarta,ip-api,,
+39.102.208.189:8443,CN,Beijing,ip-api,,
+47.108.159.113:6379,CN,Chengdu,ip-api,,
+8.213.222.157:1081,TH,Bangkok,ip-api,,
+47.119.20.8:1111,CN,Shenzhen,ip-api,,
+45.74.31.40:16516,US,Eygelshoven,hproxy,9418,21.9
+39.102.214.208:9080,CN,Beijing,ip-api,,
+8.213.134.213:443,KR,Seoul,ip-api,,
+47.90.167.27:9090,US,Charlottesville,ip-api,,
+8.130.71.75:8080,CN,Beijing,ip-api,,
+47.251.87.74:84,US,Minkler,ip-api,,
+8.130.36.163:9080,CN,Beijing,ip-api,,
+45.74.31.47:10419,US,Eygelshoven,hproxy,3065,27.8
+8.130.90.177:9098,CN,Beijing,ip-api,,
+39.104.69.76:9098,CN,Beijing,ip-api,,
+47.121.133.212:4006,CN,Shenzhen,ip-api,,
+8.213.197.208:443,TH,Bangkok,ip-api,,
+47.250.11.111:13,MY,Kuala Lumpur,ip-api,,
+47.89.159.212:1080,US,Charlottesville,ip-api,,
+8.146.200.53:80,CN,Beijing,ip-api,,
+8.130.36.163:8008,CN,Beijing,ip-api,,
+39.104.59.56:9098,CN,Beijing,ip-api,,
+39.102.214.208:80,CN,Beijing,ip-api,,
+47.121.182.36:8888,CN,Shenzhen,ip-api,,
+39.102.214.152:8090,CN,Beijing,ip-api,,
+47.250.155.254:41451,MY,Kuala Lumpur,ip-api,,
+8.211.42.167:443,DE,Frankfurt am Main,ip-api,,
+49.0.253.51:8888,HK,Hong Kong,ip-api,,
+47.237.92.86:5060,SG,Singapore,ip-api,,
+8.148.24.225:8443,CN,Hangzhou,ip-api,,
+47.121.182.36:10000,CN,Shenzhen,ip-api,,
+47.119.22.92:10000,CN,Shenzhen,ip-api,,
+8.130.54.67:9098,CN,Beijing,ip-api,,
+47.250.177.202:104,MY,Kuala Lumpur,ip-api,,
+8.221.138.111:40,JP,Tokyo,ip-api,,
+39.102.210.176:6379,CN,Beijing,ip-api,,
+210.77.19.39:7897,CN,Beijing,ip-api,,
+47.90.149.238:81,US,Charlottesville,ip-api,,
+47.251.74.38:80,US,Minkler,ip-api,,
+8.221.138.111:111,JP,Tokyo,ip-api,,
+39.102.210.222:3128,CN,Beijing,ip-api,,
+47.238.130.212:20,HK,Hong Kong,ip-api,,
+47.250.155.254:6379,MY,Kuala Lumpur,ip-api,,
+39.102.209.128:8080,CN,Beijing,ip-api,,
+8.130.54.67:3129,CN,Beijing,ip-api,,
+8.130.54.67:3128,CN,Beijing,ip-api,,
+8.213.134.213:1000,KR,Seoul,ip-api,,
+8.148.22.214:2000,CN,Hangzhou,ip-api,,
+39.104.27.89:8888,CN,Beijing,ip-api,,
+39.104.27.89:80,CN,Beijing,ip-api,,
+47.237.92.86:8123,SG,Singapore,ip-api,,
+8.212.151.166:18081,PH,Manila,ip-api,,
+47.237.113.119:8118,SG,Singapore,ip-api,,
+47.90.149.238:31281,US,Charlottesville,ip-api,,
+47.92.82.167:80,CN,Beijing,ip-api,,
+39.102.208.189:9098,CN,Beijing,ip-api,,
+93.115.172.144:1080,NL,Amsterdam,ip-api,,
+8.148.23.202:8080,CN,Hangzhou,ip-api,,
+47.250.115.134:1080,MY,Kuala Lumpur,ip-api,,
+8.209.96.245:8999,DE,Frankfurt am Main,ip-api,,
+8.138.131.110:3128,CN,Guangzhou,ip-api,,
+8.148.24.225:80,CN,Hangzhou,ip-api,,
+47.89.159.212:8443,US,Charlottesville,ip-api,,
+8.212.168.170:6379,PH,Manila,ip-api,,
+8.148.22.214:8080,CN,Hangzhou,ip-api,,
+47.237.107.41:13,SG,Singapore,ip-api,,
+8.220.204.92:1200,KR,Seoul,ip-api,,
+47.82.72.88:10804,HK,Hong Kong,ip-api,,
+39.100.88.89:8443,CN,Beijing,ip-api,,
+8.138.133.207:8443,CN,Guangzhou,ip-api,,
+47.252.18.37:8081,US,Charlottesville,ip-api,,
+39.104.57.33:9080,CN,Beijing,ip-api,,
+8.130.71.75:9098,CN,Beijing,ip-api,,
+47.91.110.148:8081,AE,Dubai,ip-api,,
+47.82.72.88:10809,HK,Hong Kong,ip-api,,
+47.250.177.202:1080,MY,Kuala Lumpur,ip-api,,
+45.74.31.42:8070,US,Eygelshoven,hproxy,17042,3.4
+47.104.27.249:80,CN,Qingdao,ip-api,,
+8.221.141.88:2873,JP,Tokyo,ip-api,,
+8.138.133.207:80,CN,Guangzhou,ip-api,,
+47.104.27.249:9080,CN,Qingdao,ip-api,,
+47.91.120.190:3129,AE,Dubai,ip-api,,
+47.76.144.139:8000,HK,Hong Kong,ip-api,,
+39.104.16.201:8443,CN,Beijing,ip-api,,
+47.91.110.148:3128,AE,Dubai,ip-api,,
+8.219.229.53:5060,SG,Singapore,ip-api,,
+8.130.37.235:9080,CN,Beijing,ip-api,,
+47.121.129.129:8888,CN,Shenzhen,ip-api,,
+39.100.88.89:8089,CN,Beijing,ip-api,,
+8.220.204.92:30001,KR,Seoul,ip-api,,
+47.238.60.156:9090,HK,Hong Kong,ip-api,,
+51.83.190.248:19050,PL,Wroclaw,ip-api,,
+47.119.22.156:5060,CN,Shenzhen,ip-api,,
+91.132.59.221:1080,NL,Amsterdam,ip-api,,
+47.74.46.81:8000,JP,Tokyo,ip-api,,
+45.74.31.47:14386,US,Eygelshoven,hproxy,5861,67.6
+8.148.23.165:84,CN,Hangzhou,ip-api,,
+45.74.31.42:10366,NL,Eygelshoven,ip-api,,
+8.209.96.245:45,DE,Frankfurt am Main,ip-api,,
+43.134.72.54:1122,SG,Singapore,ip-api,,
+47.237.113.119:8443,SG,Singapore,ip-api,,
+8.130.90.177:7890,CN,Beijing,ip-api,,
+45.74.31.41:11718,US,Eygelshoven,hproxy,5947,9.8
+212.113.99.167:10800,DE,Frankfurt am Main,ip-api,,
+39.102.211.64:80,CN,Beijing,ip-api,,
+8.213.222.157:31433,TH,Bangkok,ip-api,,
+47.92.143.92:8081,CN,Beijing,ip-api,,
+8.221.141.88:8053,JP,Tokyo,ip-api,,
+8.221.138.111:3128,JP,Tokyo,ip-api,,
+218.95.39.108:59999,CN,Nanchangshi,ip-api,,
+8.212.168.170:1080,PH,Manila,ip-api,,
+8.137.13.191:80,CN,Chengdu,ip-api,,
+47.254.36.213:20000,US,Minkler,ip-api,,
+47.254.36.213:1080,US,Minkler,ip-api,,
+8.213.222.157:41,TH,Bangkok,ip-api,,
+47.254.36.213:13,US,Minkler,ip-api,,
+8.213.156.191:1080,KR,Seoul,ip-api,,
+8.213.222.247:8083,TH,Bangkok,ip-api,,
+45.74.31.41:7785,US,Eygelshoven,hproxy,5592,39.8
+8.148.24.225:83,CN,Hangzhou,ip-api,,
+39.102.208.236:10000,CN,Beijing,ip-api,,
+8.213.195.191:3333,TH,Bangkok,ip-api,,
+8.213.197.208:8889,TH,Bangkok,ip-api,,
+47.91.120.190:1081,AE,Dubai,ip-api,,
+8.148.22.214:443,CN,Hangzhou,ip-api,,
+47.121.129.129:6379,CN,Shenzhen,ip-api,,
+8.220.204.92:5060,KR,Seoul,ip-api,,
+39.104.16.201:9098,CN,Beijing,ip-api,,
+47.91.109.17:91,AE,Dubai,ip-api,,
+8.212.151.166:111,PH,Manila,ip-api,,
+47.121.133.212:80,CN,Shenzhen,ip-api,,
+8.138.133.207:9098,CN,Guangzhou,ip-api,,
+47.119.164.33:2080,CN,Shenzhen,ip-api,,
+47.121.133.212:8081,CN,Shenzhen,ip-api,,
+8.212.168.170:1111,PH,Manila,ip-api,,
+47.238.130.212:20000,HK,Hong Kong,ip-api,,
+47.119.19.221:80,CN,Shenzhen,ip-api,,
+45.74.31.42:41019,US,Eygelshoven,hproxy,9969,8.7
+47.121.182.88:8888,CN,Shenzhen,ip-api,,
+47.74.46.81:8085,JP,Tokyo,ip-api,,
+39.102.213.213:3128,CN,Beijing,ip-api,,
+8.137.13.191:8080,CN,Chengdu,ip-api,,
+8.221.141.88:9999,JP,Tokyo,ip-api,,
+47.82.70.53:1011,HK,Hong Kong,ip-api,,
+47.119.19.221:9080,CN,Shenzhen,ip-api,,
+39.102.214.152:8081,CN,Beijing,ip-api,,
+39.102.209.121:9098,CN,Beijing,ip-api,,
+39.102.208.189:1081,CN,Beijing,ip-api,,
+47.237.113.119:8888,SG,Singapore,ip-api,,
+47.92.143.92:8443,CN,Beijing,ip-api,,
+8.130.37.235:8081,CN,Beijing,ip-api,,
+39.102.209.128:80,CN,Beijing,ip-api,,
+218.95.39.104:59999,CN,Nanchangshi,ip-api,,
+218.95.39.107:59999,CN,,hproxy,2101,27.8
+218.95.39.113:59999,CN,Nanchangshi,ip-api,,
+218.95.39.126:59999,CN,Nanchangshi,ip-api,,
+218.95.39.27:59999,CN,,hproxy,2114,30.3
+218.95.39.28:59999,CN,,hproxy,1345,42.5
+218.95.39.48:59999,CN,Nanchangshi,ip-api,,
+218.95.39.49:59999,CN,Nanchangshi,ip-api,,
+218.95.39.4:59999,CN,Nanchangshi,ip-api,,
+218.95.39.55:59999,CN,Nanchangshi,ip-api,,
+218.95.39.5:59999,CN,Nanchangshi,ip-api,,
+8.137.38.48:18080,CN,Chengdu,ip-api,,
+222.71.205.37:1083,CN,Shanghai,hproxy,3447,29.0
+39.104.57.33:8081,CN,Beijing,ip-api,,
+39.102.213.213:8089,CN,Beijing,ip-api,,
+39.102.210.176:10002,CN,Beijing,ip-api,,
+39.102.210.176:9080,CN,Beijing,ip-api,,
+39.102.210.222:8089,CN,Beijing,ip-api,,
+39.102.211.64:8443,CN,Beijing,ip-api,,
+39.104.59.56:8889,CN,Beijing,ip-api,,
+47.238.205.161:1100,HK,Hong Kong,ip-api,,
+47.238.60.156:13,HK,Hong Kong,ip-api,,
+94.74.80.88:9090,SG,Singapore,ip-api,,
+47.91.107.139:8118,AE,Dubai,ip-api,,
+47.250.51.110:9000,MY,Kuala Lumpur,ip-api,,
+8.220.204.215:6969,KR,Seoul,ip-api,,
+47.121.182.36:39,CN,Shenzhen,ip-api,,
+47.91.109.17:8085,AE,Dubai,ip-api,,
+85.121.179.160:1089,MD,Chisinau,ip-api,,
+47.104.27.249:8080,CN,Qingdao,ip-api,,
+8.213.222.247:9098,TH,Bangkok,ip-api,,
+8.148.23.165:80,CN,Hangzhou,ip-api,,
+8.211.194.85:3128,GB,London,ip-api,,
+8.215.12.103:9050,ID,Jakarta,ip-api,,
+47.250.159.65:64,MY,Kuala Lumpur,ip-api,,
+47.252.1.180:7302,US,Charlottesville,ip-api,,
+45.74.31.47:11438,US,Eygelshoven,hproxy,2415,22.8
+8.209.96.245:7070,DE,Frankfurt am Main,ip-api,,
+47.238.130.212:8080,HK,Hong Kong,ip-api,,
+39.104.57.33:106,CN,Beijing,ip-api,,
+8.211.51.115:88,DE,Frankfurt am Main,ip-api,,
+47.76.81.34:1122,HK,Hong Kong,ip-api,,
+5.35.85.97:1080,RU,St Petersburg,ip-api,,
+8.211.51.115:90,DE,Frankfurt am Main,ip-api,,
+56.155.73.159:4443,JP,Osaka,ip-api,,
+47.250.155.254:1080,MY,Kuala Lumpur,ip-api,,
+8.211.200.183:2019,GB,London,ip-api,,
+47.91.109.17:20000,AE,Dubai,ip-api,,
+47.92.143.92:3128,CN,Beijing,ip-api,,
+45.74.31.41:11717,US,Eygelshoven,hproxy,14107,17.8
+8.222.251.130:1100,SG,Singapore,ip-api,,
+192.177.139.23:9000,US,San Jose,ip-api,,
+45.74.31.40:12617,US,Eygelshoven,hproxy,11998,6.6
+45.74.31.40:13833,US,Eygelshoven,hproxy,2448,11.2
+45.74.31.40:14702,US,Eygelshoven,hproxy,9109,12.9
+45.74.31.40:16010,NL,Eygelshoven,ip-api,,
+192.177.33.221:9000,US,San Jose,ip-api,,
+8.129.118.202:7777,CN,Shenzhen,ip-api,,
+8.212.151.166:80,PH,Manila,ip-api,,
+47.89.159.212:93,US,Charlottesville,ip-api,,
+8.130.36.163:3128,CN,Beijing,ip-api,,
+47.238.234.194:1011,HK,Hong Kong,ip-api,,
+47.116.210.163:5060,CN,Shanghai,ip-api,,
+47.82.72.88:10808,HK,Hong Kong,ip-api,,
+49.13.87.123:1119,DE,Falkenstein,ip-api,,
+8.209.96.245:8090,DE,Frankfurt am Main,ip-api,,
+45.74.31.42:13766,NL,Eygelshoven,ip-api,,
+149.129.255.179:9000,ID,Jakarta,ip-api,,
+47.84.60.65:1111,SG,Singapore,ip-api,,
+47.99.114.186:15986,CN,Hangzhou,ip-api,,
+192.177.139.104:9000,US,San Jose,ip-api,,
+8.210.64.213:1100,HK,Hong Kong,ip-api,,
+106.14.104.220:8009,CN,Shanghai,ip-api,,
+129.79.209.5:7777,US,Bloomington,ip-api,,
+47.237.107.41:55443,SG,Singapore,ip-api,,
+45.74.31.42:27734,US,Eygelshoven,hproxy,4750,3.4
+45.74.31.40:9829,US,Eygelshoven,hproxy,21676,27.6
+8.218.90.107:1024,HK,Hong Kong,ip-api,,
+45.74.31.42:7962,US,Eygelshoven,hproxy,11266,4.6
+47.236.165.171:33333,SG,Singapore,ip-api,,
+45.74.31.40:10839,US,Eygelshoven,hproxy,5879,15.1
+45.74.31.46:7124,US,Eygelshoven,hproxy,6324,15.6
+45.74.31.42:9378,NL,Eygelshoven,ip-api,,
+45.74.31.40:16769,NL,Eygelshoven,ip-api,,
+47.76.176.255:60046,HK,Hong Kong,ip-api,,
+45.74.31.46:7842,US,Eygelshoven,hproxy,11026,28.4
+45.74.31.40:9745,US,Eygelshoven,hproxy,15402,20.0
+192.177.139.210:9000,US,San Jose,ip-api,,
+8.219.179.146:33333,SG,Singapore,ip-api,,
+45.74.31.42:11659,NL,Eygelshoven,ip-api,,
+8.222.190.56:33333,SG,Singapore,ip-api,,
+47.236.39.97:1111,SG,Singapore,ip-api,,
+47.242.84.8:1111,HK,Hong Kong,ip-api,,
+172.86.84.97:1085,US,Ogden,ip-api,,
+124.70.221.252:41890,CN,Shanghai,ip-api,,
+47.250.51.110:138,MY,Kuala Lumpur,ip-api,,
+47.83.203.104:1122,HK,Hong Kong,ip-api,,
+47.83.3.218:1024,HK,Hong Kong,ip-api,,
+45.74.31.46:5355,NL,Eygelshoven,ip-api,,
+45.74.31.46:6619,NL,Eygelshoven,ip-api,,
+47.76.120.45:1122,HK,Hong Kong,ip-api,,
+45.74.31.42:4670,US,Eygelshoven,hproxy,29736,8.2
+45.74.31.40:17013,US,Eygelshoven,hproxy,6127,20.4
+45.74.31.40:17387,US,Eygelshoven,hproxy,4254,5.7
+47.236.27.160:1122,SG,Singapore,ip-api,,
+8.218.60.242:1100,HK,Hong Kong,ip-api,,
+45.74.31.40:17638,US,Eygelshoven,hproxy,10281,16.8
+45.74.31.40:17721,US,Eygelshoven,hproxy,4596,10.7
+45.74.31.40:8510,US,Eygelshoven,hproxy,1523,9.5
+45.74.31.41:4219,US,Eygelshoven,hproxy,6749,22.0
+45.74.31.41:6375,US,Eygelshoven,hproxy,14894,32.3
+45.74.31.42:18775,NL,Eygelshoven,ip-api,,
+45.74.31.42:19157,NL,Eygelshoven,ip-api,,
+45.74.31.42:6151,US,Eygelshoven,hproxy,3842,6.1
+45.74.31.46:10758,US,Eygelshoven,hproxy,5127,23.6
+47.238.124.20:1011,HK,Hong Kong,ip-api,,
+47.237.2.245:9098,SG,Singapore,ip-api,,
+8.130.74.114:4145,CN,Beijing,ip-api,,
+45.74.31.40:13754,US,Eygelshoven,hproxy,9592,16.5
+45.74.31.42:18826,NL,Eygelshoven,ip-api,,
+45.74.31.41:5266,US,Eygelshoven,hproxy,4183,23.4
+91.92.240.130:1080,DE,Frankfurt am Main,ip-api,,
+113.22.224.63:1083,VN,Tây Hồ,ip-api,,
+45.74.31.47:14458,US,Eygelshoven,hproxy,1530,24.2
+45.74.31.41:9833,US,Eygelshoven,hproxy,7534,15.2
+45.74.31.47:12140,US,Eygelshoven,hproxy,5589,26.6
+43.157.207.146:1080,ID,Jakarta,hproxy,1522,7.7
+39.106.170.168:1080,CN,Beijing,hproxy,2005,86.6
+39.106.165.196:1080,CN,Beijing,hproxy,1310,84.4
+143.198.239.45:10006,US,Santa Clara,ip-api,,
+143.198.239.45:10048,US,Santa Clara,ip-api,,
+143.198.239.45:10001,US,Santa Clara,ip-api,,
+143.198.239.45:10046,US,Santa Clara,ip-api,,
+15.152.38.117:4153,JP,Osaka,hproxy,838,6.4
+15.152.38.117:1085,JP,Osaka,ip-api,,
+143.198.239.45:10025,US,Santa Clara,ip-api,,
+143.198.239.45:10012,US,Santa Clara,ip-api,,
+35.183.78.223:55833,CA,Montreal,ip-api,,
+143.198.239.45:10007,US,Santa Clara,ip-api,,
+143.198.239.45:10029,US,Santa Clara,ip-api,,
+143.198.239.45:10039,US,Santa Clara,ip-api,,
+16.28.101.55:15948,ZA,Cape Town,ip-api,,
+43.207.113.167:17326,JP,Tokyo,ip-api,,
+52.214.92.206:20380,IE,Dublin,hproxy,1719,6.9
+16.28.101.55:53000,ZA,Cape Town,ip-api,,
+15.232.45.244:53115,ID,Jakarta,ip-api,,
+40.177.104.199:53281,CA,Calgary,hproxy,362,3.2
+18.170.45.5:4707,GB,City of London,hproxy,914,4.8
+16.51.53.116:59464,AU,Melbourne,hproxy,1063,9.0
+40.177.104.199:5109,CA,Calgary,ip-api,,
+40.177.104.199:51576,CA,Calgary,hproxy,418,5.8
+35.183.78.223:3086,CA,Montreal,ip-api,,
+16.51.53.116:12898,AU,Melbourne,ip-api,,
+35.183.78.223:43070,CA,Montreal,ip-api,,
+63.180.203.233:53281,DE,Frankfurt am Main,hproxy,761,2.9
+63.180.203.233:24779,DE,Frankfurt am Main,hproxy,880,12.8
+63.180.203.233:13991,DE,Frankfurt,ip-api,,
+63.180.203.233:10796,DE,Frankfurt am Main,hproxy,2286,19.1
+43.207.113.167:35296,JP,Tokyo,ip-api,,
+43.207.113.167:39935,JP,Tokyo,hproxy,839,28.6
+13.38.27.183:8689,FR,Paris,ip-api,,
+13.245.161.189:8282,ZA,Cape Town,ip-api,,
+35.183.78.223:8080,CA,Montreal,hproxy,424,7.1
+35.183.78.223:58093,CA,Montreal,ip-api,,
+35.183.78.223:6666,CA,Montreal,ip-api,,
+35.183.78.223:10803,CA,Montreal,ip-api,,
+18.231.214.206:36128,BR,Sao Paulo,hproxy,3071,16.5
+18.231.214.206:33699,BR,Sao Paulo,ip-api,,
+18.231.214.206:1082,BR,Sao Paulo,ip-api,,
+15.152.38.117:9619,JP,Osaka,ip-api,,
+16.26.208.68:20340,AU,Melbourne,hproxy,1427,9.0
+108.131.152.118:18496,IE,Dublin,ip-api,,
+43.207.113.167:8469,JP,Tokyo,hproxy,923,10.7
+43.207.113.167:58957,JP,Tokyo,ip-api,,
+13.239.253.213:1081,AU,Sydney,hproxy,2937,8.8
+52.195.147.51:44366,JP,Tokyo,ip-api,,
+52.195.147.51:31854,JP,Tokyo,ip-api,,
+52.195.147.51:5269,JP,Tokyo,ip-api,,
+52.195.147.51:31403,JP,Tokyo,ip-api,,
+43.207.141.180:8765,JP,Tokyo,ip-api,,
+56.112.93.245:8104,CA,Calgary,hproxy,6178,2.5
+16.51.5.77:6314,AU,Melbourne,hproxy,1109,17.2
+16.51.5.77:59827,AU,Melbourne,ip-api,,
+35.78.212.217:52992,JP,Tokyo,ip-api,,
+15.217.214.40:1595,ES,Zaragoza,ip-api,,
+15.152.38.117:41787,JP,Osaka,ip-api,,
+16.51.5.77:40809,AU,Melbourne,ip-api,,
+15.152.38.117:42832,JP,Osaka,ip-api,,
+54.215.41.74:8683,US,San Jose,ip-api,,
+35.78.212.217:8089,JP,Tokyo,ip-api,,
+16.174.124.173:51761,CA,Calgary,ip-api,,
+15.152.38.117:46858,JP,Osaka,ip-api,,
+16.174.124.173:8787,CA,Calgary,ip-api,,
+3.26.199.107:9904,AU,Sydney,hproxy,1263,5.5
+3.26.199.107:12813,AU,Sydney,hproxy,5233,6.0
+16.174.124.173:48924,CA,Calgary,hproxy,3457,6.2
+13.209.65.136:51226,KR,Incheon,ip-api,,
+18.230.23.72:12943,BR,Sao Paulo,ip-api,,
+63.180.203.233:17467,DE,Frankfurt,ip-api,,
+108.131.152.118:58141,IE,Dublin,ip-api,,
+13.209.65.136:8997,KR,Incheon,ip-api,,
+3.21.129.156:245,US,Columbus,hproxy,768,8.8
+44.200.234.67:565,US,Ashburn,hproxy,556,16.8
+13.38.27.183:745,FR,Paris,hproxy,3096,7.3
+78.12.246.160:32770,MX,Querétaro,ip-api,,
+40.177.104.199:22203,CA,Calgary,ip-api,,
+15.223.187.219:37101,CA,Montreal,ip-api,,
+108.131.152.118:12345,IE,Dublin,hproxy,1833,32.1
+35.78.252.142:29790,JP,Tokyo,hproxy,1153,10.9
+35.78.252.142:35395,JP,Tokyo,ip-api,,
+3.26.199.107:5555,AU,Sydney,hproxy,887,4.1
+47.129.130.0:53991,SG,Singapore,ip-api,,
+40.177.104.199:3128,CA,Calgary,ip-api,,
+51.85.44.149:15567,IL,Tel Aviv,ip-api,,
+51.85.44.149:34559,IL,Tel Aviv,ip-api,,
+40.177.104.199:3532,CA,Calgary,ip-api,,
+13.208.246.143:36266,JP,Osaka,hproxy,6179,12.4
+13.208.246.143:15065,JP,Osaka,hproxy,1373,0.9
+47.129.130.0:55014,SG,Singapore,ip-api,,
+16.52.81.236:49219,CA,Montreal,ip-api,,
+52.214.92.206:8060,IE,Dublin,hproxy,695,5.9
+52.214.92.206:8123,IE,Dublin,hproxy,1125,11.9
+52.214.92.206:50678,IE,Dublin,ip-api,,
+54.215.41.74:26329,US,San Jose,ip-api,,
+54.215.41.74:24574,US,San Jose,ip-api,,
+18.191.250.90:1083,US,Columbus,ip-api,,
+13.208.246.143:31257,JP,Osaka,hproxy,828,25.0
+15.152.38.117:40001,JP,Osaka,ip-api,,
+15.152.38.117:12437,JP,Osaka,ip-api,,
+15.152.38.117:3128,JP,Osaka,ip-api,,
+15.152.38.117:29011,JP,Osaka,ip-api,,
+3.21.247.154:10101,US,Columbus,hproxy,639,3.8
+15.152.38.117:36388,JP,Osaka,ip-api,,
+16.28.101.55:40182,ZA,Cape Town,hproxy,2639,3.0
+18.170.45.5:9595,GB,City of London,hproxy,1407,3.8
+18.166.56.240:4443,HK,,hproxy,1079,18.0
+16.52.81.236:31613,CA,Montreal,ip-api,,
+16.52.81.236:11111,CA,Montreal,ip-api,,
+54.198.140.56:55596,US,Ashburn,ip-api,,
+54.198.140.56:13476,US,Ashburn,hproxy,1341,5.2
+35.78.212.217:8087,JP,Tokyo,ip-api,,
+15.229.149.81:3128,BR,Sao Paulo,hproxy,1730,22.9
+44.200.234.67:49114,US,Ashburn,hproxy,5099,24.5
+15.217.107.97:8881,ES,Zaragoza,hproxy,619,3.8
+18.230.23.72:18995,BR,Sao Paulo,hproxy,3243,4.5
+63.180.203.233:2218,DE,Frankfurt am Main,hproxy,870,14.7
+13.208.246.143:33125,JP,Osaka,hproxy,1058,20.0
+78.14.19.3:8104,MX,Queretaro City,hproxy,1596,5.6
+40.177.104.199:37193,CA,Calgary,hproxy,387,1.9
+43.207.113.167:8890,JP,Tokyo,hproxy,3139,6.3
+16.51.53.116:8377,AU,Melbourne,hproxy,1358,11.1
+34.207.102.197:8070,US,Ashburn,hproxy,565,11.3
+78.12.246.160:50935,MX,Queretaro City,hproxy,615,9.4
+51.17.99.135:35760,IL,Tel Aviv,hproxy,1668,10.3
+34.229.190.39:5678,US,Ashburn,hproxy,5504,4.0
+47.129.105.10:41958,SG,Singapore,hproxy,5382,8.1
+18.163.182.106:47091,HK,Hong Kong,hproxy,5012,2.1
+18.191.250.90:14225,US,Columbus,hproxy,2489,3.4
+18.170.45.5:50310,GB,City of London,hproxy,2302,16.9
+108.137.124.195:3613,ID,Jakarta,hproxy,1334,6.8
+52.214.92.206:40445,IE,Dublin,hproxy,1690,3.3
+54.215.41.74:27055,US,San Jose,hproxy,1867,2.6
+16.28.29.244:58080,ZA,Cape Town,hproxy,1251,12.8
+43.207.141.180:24491,JP,Tokyo,hproxy,2059,5.9
+18.144.86.139:13999,US,San Jose,hproxy,752,3.8
+54.117.6.131:5121,KR,Incheon,hproxy,1226,12.2
+43.199.29.225:8104,HK,Hong Kong,hproxy,1929,4.7
+108.131.152.118:8771,IE,Dublin,hproxy,3561,1.0
+56.155.73.159:1085,JP,Osaka,hproxy,4757,9.8
+43.198.78.37:8103,HK,Hong Kong,hproxy,2715,17.8
+18.170.45.5:8443,GB,City of London,hproxy,4585,3.3
+51.94.221.175:8989,ES,Zaragoza,hproxy,2926,1.5
+18.188.168.99:45704,US,Columbus,hproxy,1907,9.2
+3.21.247.154:51017,US,Columbus,hproxy,1112,4.8
+15.217.107.97:21164,ES,Zaragoza,hproxy,814,20.4
+13.38.27.183:16427,FR,Paris,hproxy,4485,11.5
+56.112.93.245:24961,CA,Calgary,hproxy,3784,100.0
+34.229.190.39:35431,US,Ashburn,hproxy,501,2.3
+13.245.183.150:3491,ZA,Cape Town,hproxy,1665,2.7
+52.195.147.51:59836,JP,Tokyo,hproxy,6296,2.3
+16.174.124.173:35315,CA,Calgary,hproxy,207,13.1
+54.198.140.56:38678,US,Ashburn,hproxy,744,5.8
+98.81.204.137:38049,US,Ashburn,hproxy,588,9.8
+43.216.197.62:8081,MY,Kuala Lumpur,hproxy,1901,6.9
+56.228.13.15:6322,SE,Stockholm,ip-api,,

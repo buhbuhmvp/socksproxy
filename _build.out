@@ -1,0 +1,68 @@
+225 INFO: PyInstaller: 6.22.2, contrib hooks: 2026.7
+225 INFO: Python: 3.14.3
+259 INFO: Platform: Windows-10-10.0.19045-SP0
+259 INFO: Python environment: C:\Users\voodo\AppData\Local\Python\pythoncore-3.14-64
+270 INFO: Removing temporary files and cleaning cache in C:\Users\voodo\AppData\Local\pyinstaller
+548 INFO: Module search paths (PYTHONPATH):
+['F:\\Projects\\SocksProxy',
+ 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\python314.zip',
+ 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs',
+ 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib',
+ 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64',
+ 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages',
+ 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\win32',
+ 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\win32\\lib',
+ 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\pythonwin',
+ 'F:\\Projects\\SocksProxy']
+1584 INFO: checking Analysis
+1584 INFO: Building Analysis because Analysis-00.toc is non existent
+1584 INFO: Looking for Python shared library...
+1584 INFO: Using Python shared library: C:\Users\voodo\AppData\Local\Python\pythoncore-3.14-64\python314.dll
+1584 INFO: Running Analysis Analysis-00.toc
+1584 INFO: Target bytecode optimization level: 0
+1585 INFO: Initializing module dependency graph...
+1587 INFO: Initializing module graph hook caches...
+1613 INFO: Analyzing modules for base_library.zip ...
+3127 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\PyInstaller\\hooks'
+3155 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\PyInstaller\\hooks'
+4076 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\PyInstaller\\hooks'
+4641 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\PyInstaller\\hooks'
+5081 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\PyInstaller\\hooks'
+8564 INFO: Caching module dependency graph...
+8611 INFO: Analyzing F:\Projects\SocksProxy\socks_gui.py
+8655 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+8657 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+9201 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\PyInstaller\\hooks'
+9309 INFO: Processing module hooks (post-graph stage)...
+9313 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\PyInstaller\\hooks'
+9324 INFO: Performing binary vs. data reclassification (927 entries)
+9501 INFO: Looking for ctypes DLLs
+9507 INFO: Analyzing run-time hooks ...
+9509 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+9512 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\voodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+9536 INFO: Creating base_library.zip...
+9600 INFO: Looking for dynamic libraries
+9785 INFO: Extra DLL search directories (AddDllDirectory): []
+9785 INFO: Extra DLL search directories (PATH): []
+10490 INFO: Warnings written to F:\Projects\SocksProxy\build\SocksProxy\warn-SocksProxy.txt
+10514 INFO: Graph cross-reference written to F:\Projects\SocksProxy\build\SocksProxy\xref-SocksProxy.html
+10567 INFO: checking PYZ
+10568 INFO: Building PYZ because PYZ-00.toc is non existent
+10568 INFO: Building PYZ (ZlibArchive) F:\Projects\SocksProxy\build\SocksProxy\PYZ-00.pyz
+10741 INFO: Building PYZ (ZlibArchive) F:\Projects\SocksProxy\build\SocksProxy\PYZ-00.pyz completed successfully.
+10762 INFO: checking PKG
+10762 INFO: Building PKG because PKG-00.toc is non existent
+10762 INFO: Building PKG (CArchive) SocksProxy.pkg
+12892 INFO: Building PKG (CArchive) SocksProxy.pkg completed successfully.
+12920 INFO: Bootloader C:\Users\voodo\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+12920 INFO: checking EXE
+12920 INFO: Building EXE because EXE-00.toc is non existent
+12920 INFO: Building EXE from EXE-00.toc
+12921 INFO: Copying bootloader EXE to F:\Projects\SocksProxy\dist\SocksProxy.exe
+12979 INFO: Copying icon to EXE
+13029 INFO: Copying 0 resources to EXE
+13029 INFO: Embedding manifest in EXE
+13080 INFO: Appending PKG archive to EXE
+13480 INFO: Fixing EXE headers
+15578 INFO: Building EXE from EXE-00.toc completed successfully.
+15674 INFO: Build complete! The results are available in: F:\Projects\SocksProxy\dist

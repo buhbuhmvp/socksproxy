@@ -1,0 +1,112 @@
+{
+ "good": [
+  {
+   "name": "Syscallh00k/socks5",
+   "url": "https://raw.githubusercontent.com/Syscallh00k/proxy-list/main/socks5.txt",
+   "bytes": 2221764,
+   "proxies": 118696
+  },
+  {
+   "name": "proxyscrape-api",
+   "url": "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=socks5&timeout=10000&country=all",
+   "bytes": 40728,
+   "proxies": 2172
+  },
+  {
+   "name": "proxyscrape-v4",
+   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=socks5&proxy_format=ipport&format=text",
+   "bytes": 37359,
+   "proxies": 2000
+  },
+  {
+   "name": "jetkai/http",
+   "url": "https://raw.githubusercontent.com/jetkai/proxy-list/main/online-proxies/txt/proxies-http.txt",
+   "bytes": 34484,
+   "proxies": 1801
+  },
+  {
+   "name": "hproxy/socks5",
+   "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/socks5.txt",
+   "bytes": 29685,
+   "proxies": 1662
+  },
+  {
+   "name": "stormsia/socks5",
+   "url": "https://raw.githubusercontent.com/stormsia/proxy-list/main/socks5.txt",
+   "bytes": 15140,
+   "proxies": 568
+  },
+  {
+   "name": "jetkai/socks5",
+   "url": "https://raw.githubusercontent.com/jetkai/proxy-list/main/online-proxies/txt/proxies-socks5.txt",
+   "bytes": 8003,
+   "proxies": 405
+  }
+ ],
+ "failed": [
+  {
+   "name": "proxifly/socks5",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "proxifly/socks5.json",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "proxifly/all",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "ProxyScrape/socks5",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "ProxyScrape/all",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "haithamaouati/socks5",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "databay/socks5",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "roosterkid/socks5",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "clarketm/socks5",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "zanesense/proxies",
+   "why": "0 proxies parsed"
+  },
+  {
+   "name": "proxora-api",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "litport-api",
+   "why": "0 proxies parsed"
+  },
+  {
+   "name": "hproxy-api",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "proxymist-api",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "spys-socks",
+   "why": "0 proxies parsed"
+  },
+  {
+   "name": "free-proxy-list-net",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ]
+}

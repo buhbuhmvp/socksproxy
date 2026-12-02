@@ -1,0 +1,126 @@
+{
+ "sources": [
+  {
+   "name": "fyvri (existing)",
+   "bytes": 4079770,
+   "proxies": 221971,
+   "error": null
+  },
+  {
+   "name": "proxmint (existing)",
+   "bytes": 7102,
+   "proxies": 396,
+   "error": null
+  },
+  {
+   "name": "relayglass (existing)",
+   "bytes": 2214,
+   "proxies": 114,
+   "error": null
+  },
+  {
+   "name": "xyzs996 (existing)",
+   "bytes": 11476,
+   "proxies": 583,
+   "error": null
+  },
+  {
+   "name": "monosans (MIT)",
+   "bytes": 9562,
+   "proxies": 540,
+   "error": null
+  },
+  {
+   "name": "Syscallh00k (13 feeds)",
+   "bytes": 2221764,
+   "proxies": 118696,
+   "error": null
+  },
+  {
+   "name": "hproxy all.json",
+   "bytes": 11500144,
+   "proxies": 38026,
+   "error": null
+  },
+  {
+   "name": "hproxy all.csv",
+   "bytes": 2757829,
+   "proxies": 0,
+   "error": null
+  },
+  {
+   "name": "proxifly socks5",
+   "bytes": 0,
+   "proxies": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "proxifly all",
+   "bytes": 0,
+   "proxies": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "ProxyScrape socks5",
+   "bytes": 0,
+   "proxies": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "ProxyScrape all",
+   "bytes": 0,
+   "proxies": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "roosterkid SOCKS5",
+   "bytes": 0,
+   "proxies": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "roosterkid SOCKS5.txt",
+   "bytes": 472,
+   "proxies": 2,
+   "error": null
+  },
+  {
+   "name": "clarketm list",
+   "bytes": 7489,
+   "proxies": 400,
+   "error": null
+  },
+  {
+   "name": "stormsia socks5",
+   "bytes": 15140,
+   "proxies": 568,
+   "error": null
+  },
+  {
+   "name": "jetkai socks5",
+   "bytes": 8003,
+   "proxies": 405,
+   "error": null
+  },
+  {
+   "name": "jetkai http",
+   "bytes": 34484,
+   "proxies": 1801,
+   "error": null
+  },
+  {
+   "name": "proxyscrape v2",
+   "bytes": 40728,
+   "proxies": 2172,
+   "error": null
+  },
+  {
+   "name": "proxyscrape v4",
+   "bytes": 37359,
+   "proxies": 2000,
+   "error": null
+  }
+ ],
+ "total": 253221,
+ "multi_source": 124353
+}
